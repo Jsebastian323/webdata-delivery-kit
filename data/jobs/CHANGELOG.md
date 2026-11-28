@@ -2,6 +2,17 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-11-28 · 1099 postings · +123 new · -0 closed · ~0 changed
+
+**New**
+
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (CA, GB, US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (CA, GB, US)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 20 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 15 (AE, BR, DE, ES, ID, IL, NO, PL, ...)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 5 (GB, US)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Argentina) · 1 (AR)
+
 ## 2026-11-27 · 976 postings · +206 new · -192 closed · ~5 changed
 
 **New**
