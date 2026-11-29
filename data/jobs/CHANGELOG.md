@@ -2,6 +2,28 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-11-29 · 1132 postings · +198 new · -165 closed · ~1 changed
+
+**New**
+
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (CA, US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 23 (AT, BE, BG, CZ, DE, DK, EE, ES, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 20 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+
+**Closed**
+
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 24 (AT, BE, BG, CZ, DE, DK, EE, ES, ...)
+
+**Changed**
+
+- Mindrift (Toloka) · Paid At-Home Video Task for iPhone Pro Owners · 1 (US)
+
 ## 2026-11-28 · 1099 postings · +123 new · -0 closed · ~0 changed
 
 **New**
