@@ -2,6 +2,33 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-01 · 1207 postings · +107 new · -32 closed · ~4 changed
+
+**New**
+
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 36 (CA, US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 24 (CA, GB, US)
+
+**Closed**
+
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 24 (CA, GB, US)
+- Scale AI · Senior AI Product Manager · 1 (US)
+- Turing · Machine Learning / Data Engineer · 1 (BR, CO)
+- RWS (TrainAI) · AI Linguistic Quality Evaluator - Bengali (Singapore) · 1 (SG)
+- RWS (TrainAI) · Search Engine Evaluator - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - English (Australia) · 1 (AU)
+- RWS (TrainAI) · AI Linguistic Quality Evaluator - Malayalam (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Linguistic Quality Evaluator - Hindi (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Linguistic Quality Evaluator - Tamil (Singapore) · 1 (SG)
+
+**Changed**
+
+- Labelbox · Director of Marketing · 1 (US)
+- Scale AI · Engineering Manager, Frontier AI Infrastructure - Public Sector · 1 (US)
+- Scale AI · US Payroll Senior Specialist · 1 (US)
+- Scale AI · Enterprise Account Based Marketing Lead · 1 (US)
+
 ## 2026-11-29 · 1132 postings · +198 new · -165 closed · ~1 changed
 
 **New**
