@@ -2,6 +2,59 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-02 · 1306 postings · +162 new · -63 closed · ~17 changed
+
+**New**
+
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 39 (US)
+- Mindrift (Toloka) · Home Security Camera Owner - Freelance Video Contributor · 39 (US)
+- Mindrift (Toloka) · Arlo Camera Owner - Freelance AI Data Contributor · 39 (US)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 39 (US)
+- Labelbox · Cyber Security Intern (contract) · 1 (US)
+- Scale AI · Senior Quality Software Engineer, Agentic Applications · 1 (US)
+- Scale AI · HR Generalist · 1 (AE)
+- Scale AI · HR Ops Generalist · 1 (AE)
+- Scale AI · Vice President, Chief of Staff to the CEO · 1 (US)
+- Mindrift (Toloka) · Earn $3 per Clip from Your Arlo Camera · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 3 (CA, US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 3 (CA, US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 3 (CA, US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 3 (CA, US)
+- Scale AI · Senior Full-Stack Software Engineer, (Forward deployed), GPS · 1 (SA)
+- RWS (TrainAI) · Legal Annotators - Korean · 1 (KR)
+- RWS (TrainAI) · Legal Annotators - Italian · 1 (IT)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Swedish Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · 日本語ネイティブの方へ - ニューヨークで3日間の謝礼付き調査 ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Flexible Gig for Finnish Speakers - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Finnish Speakers from Finland - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Korean Speakers, Manhattan · 1 (US)
+- Mindrift (Toloka) · Estudo remunerado em Nova Iorque - Falantes nativos de português europeu · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Hebrew Speakers from Israel, Manhattan · 1 (US)
+- Mindrift (Toloka) · Native Italian Speakers from Italy - Paid 3-Day Study in NYC · 1 (US)
+- ... and 40 more families
+
+**Changed**
+
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 2 (IT, NL)
+- Scale AI · Engagement Manager, Public Sector · 1 (US)
+- Scale AI · Product Manager, Core Platform · 1 (US)
+- Scale AI · Engagement Manager, Public Sector (Midwest) · 1
+- Scale AI · Engagement Manager (Homeland Layered Defense), Public Sector · 1 (US)
+- Scale AI · Technical Program Manager (Homeland Layered Defense), Public Sector · 1 (US)
+- Scale AI · Technical Program Lead, Public Sector · 1 (US)
+- Turing · Forward Deployed AI Engineer · 1 (US)
+- RWS (TrainAI) · AI Data Specialist - Chinese (Mandarin or Cantonese) (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Data Specialist - Bengali (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Data Specialist - Malay (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Data Specialist - Tamil (Singapore) · 1 (SG)
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 1 (SE)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 1 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 1 (US)
+- ... and 1 more families
+
 ## 2026-12-01 · 1207 postings · +107 new · -32 closed · ~4 changed
 
 **New**
