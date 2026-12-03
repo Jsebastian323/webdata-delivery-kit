@@ -2,6 +2,50 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-03 · 1309 postings · +190 new · -187 closed · ~1 changed
+
+**New**
+
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Aust · 2 (US)
+- Scale AI · Staff Product Designer, Global Public Sector · 1 (GB)
+- Scale AI · Forward Deployed Product Manager, Enterprise · 1 (GB)
+- Scale AI · Executive Assistant, Enterprise GTM · 1 (US)
+- RWS (TrainAI) · Search Engine Evaluator - Indonesian (Indonesia) · 1 (ID)
+- Mindrift (Toloka) · Native Dutch Speakers from the Netherlands - Paid 3-Day Study in NYC · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Danish Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes of Conversation: Paid Research Study · 1 (US)
+- Mindrift (Toloka) · In-Person Research Session in Santa Clara · 1 (US)
+- Mindrift (Toloka) · Polish Speakers Wanted - Paid Smartphone Study, NYC · 1 (US)
+- Mindrift (Toloka) · Native European Portuguese Speakers - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Danish Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · Paid Study, Real Conversations: $110 for 90 Minutes · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Danish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Native Emirati Arabic Speakers - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- ... and 174 more families
+
+**Closed**
+
+- Scale AI · Contracts Lead · 1 (US)
+- Turing · Head of Platform Engineering, Enterprise AI · 1 (US)
+- RWS (TrainAI) · AI Data Specialist - Bengali (Singapore) · 1 (SG)
+- Mindrift (Toloka) · Betaald onderzoek in New York - Nederlandse moedertaalsprekers (USD 1.200-1.600) · 1 (US)
+- Mindrift (Toloka) · Paid Study for International Students - Native Finnish Speakers, NYC · 1 (US)
+- Mindrift (Toloka) · Paid In-Person Group Conversation Study: $110 · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native German Speakers from Austria, Manhattan · 1 (US)
+- Mindrift (Toloka) · Italian Translators and Swiss Native Speakers - Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Student Gig - Native German Speakers, Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Student Gig - Japanese Speakers, Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Paid Research Study: $110 for a 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · Native Swiss German Speakers - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Paid Study for International Students - Native Swedish Speakers from Sweden, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual German-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · 한국어 원어민 대상 - 뉴욕 3일 연구 참여, 사례비 $1,200-1,600 · 1 (US)
+- ... and 172 more families
+
+**Changed**
+
+- Scale AI · Engagement Manager, Public Sector (Miami, FL) · 1 (US)
+
 ## 2026-12-02 · 1306 postings · +162 new · -63 closed · ~17 changed
 
 **New**
