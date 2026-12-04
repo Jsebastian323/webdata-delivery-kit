@@ -2,6 +2,54 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-04 · 1299 postings · +229 new · -239 closed · ~5 changed
+
+**New**
+
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Research Participants Needed: One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Your Voice Matters: $110 for a 90-Minute Research Session · 3 (US)
+- Mindrift (Toloka) · Side Income: $110 for One In-Person Study Session (South Bay) · 3 (US)
+- Mindrift (Toloka) · Your Voice Matters: Paid 90-Minute Research Session · 3 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Get Paid for Your Time · 3 (US)
+- Mindrift (Toloka) · Take Part in a Paid In-Person Research Study: One Session · 3 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Walk Away With $110 · 3 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 3 (US)
+- Mindrift (Toloka) · Talk About Everyday Topics, Earn $110 in 90 Minutes · 3 (US)
+- Mindrift (Toloka) · Small-Group Conversation Study: $110 for One Visit · 3 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- ... and 78 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 21 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 21 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 21 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 21 (AE, BR, CA, DE, ES, GB, ID, IE, ...)
+- Mindrift (Toloka) · Take Part in a Paid 90-Minute In-Person Study · 3 (US)
+- Mindrift (Toloka) · Your Voice Matters: $110 for a 90-Minute Research Session · 3 (US)
+- Mindrift (Toloka) · Small-Group Conversation Study: $110 for One Visit · 3 (US)
+- Mindrift (Toloka) · Take Part in a Paid In-Person Research Study: One Session · 3 (US)
+- Mindrift (Toloka) · Talk About Everyday Topics, Earn $110 in 90 Minutes · 3 (US)
+- Mindrift (Toloka) · 90 Minutes of Conversation: Paid Research Study · 3 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Walk Away With $110 · 3 (US)
+- Mindrift (Toloka) · Side Income: $110 for One In-Person Study Session (South Bay) · 3 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Get Paid for Your Time · 3 (US)
+- Mindrift (Toloka) · Your Voice Matters: Paid 90-Minute Research Session · 3 (US)
+- ... and 92 more families
+
+**Changed**
+
+- Labelbox · Cyber Security Intern (contract) · 1 (US)
+- RWS (TrainAI) · AI Data Specialist - Chinese (Mandarin or Cantonese) (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Data Specialist - Malay (Singapore) · 1 (SG)
+- RWS (TrainAI) · AI Data Specialist - Spanish (LATAM) · 1 (AR, CO, MX)
+- RWS (TrainAI) · AI Data Specialist - Tamil (Singapore) · 1 (SG)
+
 ## 2026-12-03 · 1309 postings · +190 new · -187 closed · ~1 changed
 
 **New**
