@@ -2,6 +2,13 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-05 · 1297 postings · +0 new · -2 closed · ~0 changed
+
+**Closed**
+
+- Scale AI · Staff Full-Stack Software Engineer, (Forward Deployed), GPS · 1 (SA)
+- Scale AI · Global Procurement Analyst · 1 (MX)
+
 ## 2026-12-04 · 1299 postings · +229 new · -239 closed · ~5 changed
 
 **New**
