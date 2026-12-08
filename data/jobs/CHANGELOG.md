@@ -2,6 +2,45 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-08 · 1276 postings · +269 new · -290 closed · ~6 changed
+
+**New**
+
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 38 (BE, CA, DE, ES, FR, GB, GR, IN, ...)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 7 (US)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 2 (US)
+- Turing · AI Engagement Lead (Enterprise AI Daniel) · 1 (US)
+- Mindrift (Toloka) · Home Security Camera Owner - Freelance Video Contributor · 1 (US)
+- Mindrift (Toloka) · Adult with Health Insurance - Freelance AI Data Contributor · 1 (US)
+- Mindrift (Toloka) · Arlo Camera Owner - Freelance AI Data Contributor · 1 (US)
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 39 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 39 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 39 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 39 (US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 38 (BE, CA, DE, ES, FR, GB, GR, IN, ...)
+- Scale AI · GTM Business Operations Associate · 1 (GB)
+- Turing · Software Engineer · 1 (IN)
+
+**Changed**
+
+- Scale AI · Systems Engineering Integration & Test Lead, Public Sector · 1 (US)
+- Scale AI · Web Designer, Brand Web Experience · 1 (US)
+- Turing · Associate Research Partner, Frontier AI · 1 (US)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 1 (CH)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 1 (US)
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 1 (US)
+
 ## 2026-12-06 · 1297 postings · +0 new · -0 closed · ~0 changed
 
 ## 2026-12-05 · 1297 postings · +0 new · -2 closed · ~0 changed
