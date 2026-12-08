@@ -2,6 +2,51 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-08 · 1295 postings · +184 new · -165 closed · ~2 changed
+
+**New**
+
+- Mindrift (Toloka) · Home Security Camera Owner - Freelance Video Contributor · 41 (US)
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 40 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 34 (US)
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 31 (AG, AL, AR, BA, BB, BG, BO, BR, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 16 (AL, BA, BG, CL, CY, CZ, EE, ES, ...)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 9 (AT, BG, CZ, DK, EE, FI, HR, HU, ...)
+- Invisible Technologies · VP of Engineering, Data Labs · 1 (US)
+- Scale AI · Program Manager, Ethics & Compliance · 1 (US)
+- Scale AI · Account Executive, Federal Civilian · 1 (US)
+- Scale AI · Site Reliability Engineer, Infrastructure & Security · 1 (US)
+- RWS (TrainAI) · AI Language Evaluators - Malay (Indonesia) · 1 (ID)
+- RWS (TrainAI) · AI Language Evaluators - Arabic (Jordan) · 1 (JO)
+- RWS (TrainAI) · AI Language Evaluators - Arabic (Saudi Arabia) · 1 (SA)
+- RWS (TrainAI) · AI Language Evaluators - Malay (Malaysia) · 1 (MY)
+- RWS (TrainAI) · AI Language Evaluators - Spanish (Dominican Republic) · 1 (DO)
+- ... and 4 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 47 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Home Security Camera Owner - Freelance Video Contributor · 41 (US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 9 (AT, BG, CZ, DK, EE, FI, HR, HU, ...)
+- Invisible Technologies · Director of Engineering, Data Labs · 1 (US)
+- Scale AI · Engagement Manager, Public Sector (Midwest) · 1
+- Turing · Field Engineer, AI Labs · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes of Conversation: Paid Research Study · 1 (US)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Danish Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · Research Participants Needed: One 90-Minute Session · 1 (US)
+- Mindrift (Toloka) · Native Emirati Arabic Speakers - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Earn $110 in 90 Minutes: In-Person Research Study, South Bay · 1 (US)
+- Mindrift (Toloka) · Paid Research Study: One Visit, No Preparation Needed · 1 (US)
+- Mindrift (Toloka) · Paid Group Discussion Study: $110 for 90 Minutes · 1 (US)
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Switzerland · 1 (US)
+- Mindrift (Toloka) · Get Paid to Share Your Opinion: One 90-Minute In-Person Session · 1 (US)
+- ... and 56 more families
+
+**Changed**
+
+- Scale AI · Infrastructure Software Engineer, Enterprise GenAI · 1 (US)
+- Turing · Associate Research Partner, Frontier AI · 1 (US)
+
 ## 2026-12-08 · 1276 postings · +269 new · -290 closed · ~6 changed
 
 **New**
