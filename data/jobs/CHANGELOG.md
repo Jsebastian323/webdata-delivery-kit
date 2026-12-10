@@ -2,6 +2,52 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-10 · 1296 postings · +250 new · -249 closed · ~3 changed
+
+**New**
+
+- Mindrift (Toloka) · Arlo Camera Owner - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 15 (AG, BB, BO, BR, BS, BZ, CO, CR, ...)
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Austria · 2 (US)
+- Scale AI · Product Operations Lead · 1 (US)
+- Scale AI · Growth Strategy & Operations Manager · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Flemish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Swedish Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from the UAE - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Polish Translators and Native Speakers - Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Side Income for Portuguese Speakers - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Swiss German Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · Italian Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from Saudi Arabia - Paid Study Participant, NYC · 1 (US)
+- ... and 100 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Arlo Camera Owner - Freelance AI Data Contributor · 41 (US)
+- RWS (TrainAI) · AI Voice Recording Contributor - Arabic (Gulf) · 3 (BH, KW, QA)
+- RWS (TrainAI) · AI Voice Recording Contributor - Mandarin Chinese (Singapore) · 3 (GB, SG, US)
+- RWS (TrainAI) · AI Voice Recording Contributor - Simplified Chinese · 2 (ID, US)
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Aust · 2 (US)
+- Invisible Technologies · People Experience Manager · 1 (US)
+- Scale AI · Enterprise Pricing Manager · 1 (US)
+- Scale AI · Site Reliability Engineer, Infrastructure & Security · 1 (US)
+- RWS (TrainAI) · AI Voice Recording Contributor - Spanish (Puerto Rico) · 1 (US)
+- RWS (TrainAI) · AI Voice Recording Contributor - Arabic (Morocco) · 1 (MA)
+- RWS (TrainAI) · AI Voice Recording Contributor - French (Canada) · 1 (CA)
+- RWS (TrainAI) · AI Voice Recording Contributor - Mandarin Chinese (Taiwan) · 1 (US)
+- RWS (TrainAI) · AI Voice Recording Contributor - English (Australia) · 1 (AU)
+- ... and 108 more families
+
+**Changed**
+
+- Scale AI · Site Reliability Engineer, AI Systems · 1 (QA)
+- Scale AI · Executive Assistant, Enterprise · 1 (US)
+- Scale AI · Program Manager, Ethics & Compliance · 1 (US)
+
 ## 2026-12-08 · 1295 postings · +184 new · -165 closed · ~2 changed
 
 **New**
