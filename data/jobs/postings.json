@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:32:47+00:00",
+  "generated_at": "2026-12-11T04:27:50+00:00",
   "boards": [
     "workable:toloka-ai",
     "workable:huggingface",
@@ -12,12 +12,12 @@
   ],
   "postings": [
     {
-      "key": "workable:toloka-ai:5E3C1C1DAE",
+      "key": "workable:toloka-ai:C9EA2D4D50",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "5E3C1C1DAE",
+      "posting_id": "C9EA2D4D50",
       "title": "$100 Half-Day Paid Study - Home & DIY Tasks, Los Angeles",
-      "url": "https://apply.workable.com/j/5E3C1C1DAE",
+      "url": "https://apply.workable.com/j/C9EA2D4D50",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -25,7 +25,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "739ee1904d48",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -537,12 +537,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0165458C6F",
+      "key": "workable:toloka-ai:C400CA94A0",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0165458C6F",
+      "posting_id": "C400CA94A0",
       "title": "$200 for One Day - In-Person Household Tasks Study, LA",
-      "url": "https://apply.workable.com/j/0165458C6F",
+      "url": "https://apply.workable.com/j/C400CA94A0",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -550,7 +550,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "f46896d20676",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -562,12 +562,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C204998CC5",
+      "key": "workable:toloka-ai:6182706667",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C204998CC5",
+      "posting_id": "6182706667",
       "title": "$200/Day: In-Person Study in Los Angeles",
-      "url": "https://apply.workable.com/j/C204998CC5",
+      "url": "https://apply.workable.com/j/6182706667",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -575,7 +575,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "20b9f60a2283",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -2966,12 +2966,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8FA2D8D934",
+      "key": "workable:toloka-ai:0F052A2BFD",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8FA2D8D934",
+      "posting_id": "0F052A2BFD",
       "title": "Earn $200 in One Day - Household Tasks Study, LA",
-      "url": "https://apply.workable.com/j/8FA2D8D934",
+      "url": "https://apply.workable.com/j/0F052A2BFD",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -2979,7 +2979,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "cd1a99a6132e",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -2991,12 +2991,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:6825D10839",
+      "key": "workable:toloka-ai:33273A7BE9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "6825D10839",
+      "posting_id": "33273A7BE9",
       "title": "Earn $200/Day: In-Person Study in Los Angeles",
-      "url": "https://apply.workable.com/j/6825D10839",
+      "url": "https://apply.workable.com/j/33273A7BE9",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -3004,7 +3004,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "8fa254c60d59",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -3066,156 +3066,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FC331D454B",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "FC331D454B",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/FC331D454B",
-      "location": "United States; Sioux Falls, United States; Rapid City, United States; Aberdeen, United States; Brookings, United States; Watertown, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:694C1125FC",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "694C1125FC",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/694C1125FC",
-      "location": "United States; Charleston, United States; Columbia, United States; North Charleston, United States; Mount Pleasant, United States; Rock Hill, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:93519F9D64",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "93519F9D64",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/93519F9D64",
-      "location": "United States; Providence, United States; Warwick, United States; Cranston, United States; Pawtucket, United States; East Providence, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:5671E0F386",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "5671E0F386",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/5671E0F386",
-      "location": "United States; Philadelphia, United States; Pittsburgh, United States; Allentown, United States; Reading, United States; Erie, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:1E5885D7C8",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "1E5885D7C8",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/1E5885D7C8",
-      "location": "United States; Oklahoma City, United States; Tulsa, United States; Norman, United States; Broken Arrow, United States; Edmond, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:5D2504E4D7",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "5D2504E4D7",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/5D2504E4D7",
-      "location": "United States; Fargo, United States; Bismarck, United States; Grand Forks, United States; Minot, United States; West Fargo, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:10F0CDDAC1",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -3223,31 +3073,6 @@
       "title": "Earn $70 Recording Videos at Home for AI",
       "url": "https://apply.workable.com/j/10F0CDDAC1",
       "location": "United States; Charlotte, United States; Raleigh, United States; Greensboro, United States; Durham, United States; Winston-Salem, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:D4C6BCBC53",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "D4C6BCBC53",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/D4C6BCBC53",
-      "location": "United States; New York, United States; Buffalo, United States; Yonkers, United States; Rochester, United States; Syracuse, United States",
       "countries": [
         "US"
       ],
@@ -3316,56 +3141,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:E9805CD2A5",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "E9805CD2A5",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/E9805CD2A5",
-      "location": "United States; Jackson, United States; Gulfport, United States; Southaven, United States; Biloxi, United States; Hattiesburg, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:AFE2A7F123",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "AFE2A7F123",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/AFE2A7F123",
-      "location": "United States; Detroit, United States; Grand Rapids, United States; Warren, United States; Sterling Heights, United States; Ann Arbor, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:65CE5297D2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -3373,56 +3148,6 @@
       "title": "Earn $70 Recording Videos at Home for AI",
       "url": "https://apply.workable.com/j/65CE5297D2",
       "location": "United States; Louisville, United States; Lexington, United States; Bowling Green, United States; Owensboro, United States; Covington, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:8D5823BCF0",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "8D5823BCF0",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/8D5823BCF0",
-      "location": "United States; Des Moines, United States; Cedar Rapids, United States; Davenport, United States; Sioux City, United States; Iowa City, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:2A0A920339",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "2A0A920339",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/2A0A920339",
-      "location": "United States; Boise, United States; Meridian, United States; Nampa, United States; Idaho Falls, United States; Caldwell, United States",
       "countries": [
         "US"
       ],
@@ -3498,81 +3223,6 @@
       "title": "Earn $70 Recording Videos at Home for AI",
       "url": "https://apply.workable.com/j/75F1247306",
       "location": "United States; Huntsville, United States; Birmingham, United States; Montgomery, United States; Mobile, United States; Tuscaloosa, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:5A3E6236BD",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "5A3E6236BD",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/5A3E6236BD",
-      "location": "United States; Virginia Beach, United States; Chesapeake, United States; Norfolk, United States; Richmond, United States; Newport News, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:6D1CF563E6",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "6D1CF563E6",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/6D1CF563E6",
-      "location": "United States; Milwaukee, United States; Madison, United States; Green Bay, United States; Kenosha, United States; Racine, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:50FC4782EF",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "50FC4782EF",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/50FC4782EF",
-      "location": "United States; Cheyenne, United States; Casper, United States; Laramie, United States; Gillette, United States; Rock Springs, United States",
       "countries": [
         "US"
       ],
@@ -4116,31 +3766,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:51D1F1259A",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "51D1F1259A",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/51D1F1259A",
-      "location": "Finland; Helsinki, Finland; Espoo, Finland; Tampere, Finland; Vantaa, Finland; Oulu, Finland",
-      "countries": [
-        "FI"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:E01BE0CE3E",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -4150,31 +3775,6 @@
       "location": "Ireland; Dublin, Ireland; Cork, Ireland; Limerick, Ireland; Galway, Ireland; Waterford, Ireland",
       "countries": [
         "IE"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "f0c40a39ee80",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:80E3C48006",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "80E3C48006",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "url": "https://apply.workable.com/j/80E3C48006",
-      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
-      "countries": [
-        "SK"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -4549,12 +4149,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:BF10B10AA3",
+      "key": "workable:toloka-ai:12095BF0EF",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "BF10B10AA3",
+      "posting_id": "12095BF0EF",
       "title": "Everyday Household Tasks Study (Los Angeles)",
-      "url": "https://apply.workable.com/j/BF10B10AA3",
+      "url": "https://apply.workable.com/j/12095BF0EF",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4562,7 +4162,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "c0485041fa7f",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4574,12 +4174,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:3201C936DC",
+      "key": "workable:toloka-ai:F653784FAB",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "3201C936DC",
+      "posting_id": "F653784FAB",
       "title": "Everyday Tasks Research Study - Paid, Los Angeles",
-      "url": "https://apply.workable.com/j/3201C936DC",
+      "url": "https://apply.workable.com/j/F653784FAB",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4587,7 +4187,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "50319ecd9108",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4749,12 +4349,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:D590834CDE",
+      "key": "workable:toloka-ai:C6E89E7D6A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "D590834CDE",
+      "posting_id": "C6E89E7D6A",
       "title": "Flexible One-Day Paid Study - San Marino, CA",
-      "url": "https://apply.workable.com/j/D590834CDE",
+      "url": "https://apply.workable.com/j/C6E89E7D6A",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4762,7 +4362,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "5c735e7b93f2",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4774,12 +4374,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:845625B9C6",
+      "key": "workable:toloka-ai:AEA3F61144",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "845625B9C6",
+      "posting_id": "AEA3F61144",
       "title": "Flexible Paid Study - Mornings, Evenings or Weekends, $200, LA",
-      "url": "https://apply.workable.com/j/845625B9C6",
+      "url": "https://apply.workable.com/j/AEA3F61144",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4787,7 +4387,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "dca7aaf8a038",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4799,12 +4399,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:127D7ECF5D",
+      "key": "workable:toloka-ai:D4DAFFD479",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "127D7ECF5D",
+      "posting_id": "D4DAFFD479",
       "title": "Freelance Gig - $200 Paid Study, Los Angeles",
-      "url": "https://apply.workable.com/j/127D7ECF5D",
+      "url": "https://apply.workable.com/j/D4DAFFD479",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4812,7 +4412,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "6510922fa859",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4824,12 +4424,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FD0C67D54F",
+      "key": "workable:toloka-ai:6B27B32BAE",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "FD0C67D54F",
+      "posting_id": "6B27B32BAE",
       "title": "Freelance Research Participant - Home & DIY Tasks, LA",
-      "url": "https://apply.workable.com/j/FD0C67D54F",
+      "url": "https://apply.workable.com/j/6B27B32BAE",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -4837,7 +4437,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "e070e7744581",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -4999,12 +4599,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:72A5E756CE",
+      "key": "workable:toloka-ai:1E93DE2356",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "72A5E756CE",
+      "posting_id": "1E93DE2356",
       "title": "Get Paid $200 for Everyday Household Tasks - LA Study",
-      "url": "https://apply.workable.com/j/72A5E756CE",
+      "url": "https://apply.workable.com/j/1E93DE2356",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -5012,7 +4612,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "8eb30c6cc7eb",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -5024,12 +4624,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:AB7FD53793",
+      "key": "workable:toloka-ai:5C4A029A7F",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "AB7FD53793",
+      "posting_id": "5C4A029A7F",
       "title": "Get Paid for Everyday Tasks - In-Person Research Study, LA",
-      "url": "https://apply.workable.com/j/AB7FD53793",
+      "url": "https://apply.workable.com/j/5C4A029A7F",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -5037,7 +4637,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "570ed1410437",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -5099,12 +4699,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:F041E1C141",
+      "key": "workable:toloka-ai:1CE07C3228",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "F041E1C141",
+      "posting_id": "1CE07C3228",
       "title": "Half-Day or Full-Day Paid Study - $100-$200, Los Angeles",
-      "url": "https://apply.workable.com/j/F041E1C141",
+      "url": "https://apply.workable.com/j/1CE07C3228",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -5112,7 +4712,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "3793158da105",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -5124,12 +4724,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:E467CFBE28",
+      "key": "workable:toloka-ai:E25B484F27",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "E467CFBE28",
+      "posting_id": "E25B484F27",
       "title": "Half-Day Paid Study Available - Los Angeles",
-      "url": "https://apply.workable.com/j/E467CFBE28",
+      "url": "https://apply.workable.com/j/E25B484F27",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -5137,7 +4737,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "729d5f7c5933",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -10349,12 +9949,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FDB66585D6",
+      "key": "workable:toloka-ai:AC7E53D625",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "FDB66585D6",
+      "posting_id": "AC7E53D625",
       "title": "Household Tasks Study Participant - $200 per Session, Los Angeles",
-      "url": "https://apply.workable.com/j/FDB66585D6",
+      "url": "https://apply.workable.com/j/AC7E53D625",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -10362,7 +9962,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "3e0b96280cfd",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -10374,12 +9974,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:84CB1B325F",
+      "key": "workable:toloka-ai:4D82C62F06",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "84CB1B325F",
+      "posting_id": "4D82C62F06",
       "title": "In-Person Paid Study - Everyday Home Tasks, Mid-City LA",
-      "url": "https://apply.workable.com/j/84CB1B325F",
+      "url": "https://apply.workable.com/j/4D82C62F06",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -10387,7 +9987,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "35570cb71054",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -11503,31 +11103,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:3706550A9F",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "3706550A9F",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/3706550A9F",
-      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
-      "countries": [
-        "SK"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:14ABA60B95",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -11562,31 +11137,6 @@
       "location": "Finland; Helsinki, Finland; Espoo, Finland; Tampere, Finland; Vantaa, Finland; Oulu, Finland",
       "countries": [
         "FI"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:C1EA48C658",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "C1EA48C658",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/C1EA48C658",
-      "location": "Denmark; Copenhagen, Denmark; Aarhus, Denmark; Odense, Denmark; Aalborg, Denmark; Esbjerg, Denmark",
-      "countries": [
-        "DK"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -11662,31 +11212,6 @@
       "location": "Hungary; Budapest, Hungary; Debrecen, Hungary; Szeged, Hungary; Miskolc, Hungary; Pécs, Hungary",
       "countries": [
         "HU"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:7E7E34FE09",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "7E7E34FE09",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/7E7E34FE09",
-      "location": "Czechia; Prague, Czechia; Brno, Czechia; Ostrava, Czechia; Plzeň, Czechia; Liberec, Czechia",
-      "countries": [
-        "CZ"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -12103,56 +11628,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:43DEF90DC8",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "43DEF90DC8",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/43DEF90DC8",
-      "location": "United States; Cheyenne, United States; Casper, United States; Laramie, United States; Gillette, United States; Rock Springs, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:F6285726E4",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "F6285726E4",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/F6285726E4",
-      "location": "United States; Milwaukee, United States; Madison, United States; Green Bay, United States; Kenosha, United States; Racine, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:A0F62E9005",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -12228,56 +11703,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:E1E2548FA7",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "E1E2548FA7",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/E1E2548FA7",
-      "location": "United States; Boise, United States; Meridian, United States; Nampa, United States; Idaho Falls, United States; Caldwell, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:785DF6CA00",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "785DF6CA00",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/785DF6CA00",
-      "location": "United States; Des Moines, United States; Cedar Rapids, United States; Davenport, United States; Sioux City, United States; Iowa City, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:EB5DA8C1CD",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -12303,56 +11728,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:31DA2B98F1",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "31DA2B98F1",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/31DA2B98F1",
-      "location": "United States; Detroit, United States; Grand Rapids, United States; Warren, United States; Sterling Heights, United States; Ann Arbor, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:702DA53DE3",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "702DA53DE3",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/702DA53DE3",
-      "location": "United States; Minneapolis, United States; Saint Paul, United States; Rochester, United States; Duluth, United States; Bloomington, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:BDD31DC05D",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -12360,31 +11735,6 @@
       "title": "iPhone Video Data Collection - Paid Task ($70)",
       "url": "https://apply.workable.com/j/BDD31DC05D",
       "location": "United States; Jackson, United States; Gulfport, United States; Southaven, United States; Biloxi, United States; Hattiesburg, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:6E2F0A7F5C",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "6E2F0A7F5C",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/6E2F0A7F5C",
-      "location": "United States; Kansas City, United States; St. Louis, United States; Springfield, United States; Columbia, United States; Independence, United States",
       "countries": [
         "US"
       ],
@@ -12478,31 +11828,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:500491DDA0",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "500491DDA0",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/500491DDA0",
-      "location": "United States; Sioux Falls, United States; Rapid City, United States; Aberdeen, United States; Brookings, United States; Watertown, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:9C4DCFFC93",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -12535,81 +11860,6 @@
       "title": "iPhone Video Data Collection - Paid Task ($70)",
       "url": "https://apply.workable.com/j/BFB6EF3610",
       "location": "United States; Providence, United States; Warwick, United States; Cranston, United States; Pawtucket, United States; East Providence, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:F9CFEE9300",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "F9CFEE9300",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/F9CFEE9300",
-      "location": "United States; Philadelphia, United States; Pittsburgh, United States; Allentown, United States; Reading, United States; Erie, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:147A5D9F1C",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "147A5D9F1C",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/147A5D9F1C",
-      "location": "United States; Oklahoma City, United States; Tulsa, United States; Norman, United States; Broken Arrow, United States; Edmond, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "23e5011f0a1f",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:EBA0392210",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "EBA0392210",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "url": "https://apply.workable.com/j/EBA0392210",
-      "location": "United States; Fargo, United States; Bismarck, United States; Grand Forks, United States; Minot, United States; West Fargo, United States",
       "countries": [
         "US"
       ],
@@ -14103,12 +13353,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FF3574B9DF",
+      "key": "workable:toloka-ai:B6FE9E47DD",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "FF3574B9DF",
+      "posting_id": "B6FE9E47DD",
       "title": "One-Day Paid Research Study - $200, Mid-City LA",
-      "url": "https://apply.workable.com/j/FF3574B9DF",
+      "url": "https://apply.workable.com/j/B6FE9E47DD",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14116,7 +13366,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "0d0f06702e21",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -14328,12 +13578,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0DF67CBBC9",
+      "key": "workable:toloka-ai:316814AEC7",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0DF67CBBC9",
+      "posting_id": "316814AEC7",
       "title": "Paid DIY & Home Improvement Study - Los Angeles",
-      "url": "https://apply.workable.com/j/0DF67CBBC9",
+      "url": "https://apply.workable.com/j/316814AEC7",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14341,7 +13591,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "f9e43104baad",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -14453,12 +13703,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:F6914B264C",
+      "key": "workable:toloka-ai:267F1715F1",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "F6914B264C",
+      "posting_id": "267F1715F1",
       "title": "Paid Home Tasks Study - In-Person, Los Angeles",
-      "url": "https://apply.workable.com/j/F6914B264C",
+      "url": "https://apply.workable.com/j/267F1715F1",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14466,7 +13716,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "532a24c4183d",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -14528,12 +13778,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FB10D74428",
+      "key": "workable:toloka-ai:106A232E29",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "FB10D74428",
+      "posting_id": "106A232E29",
       "title": "Paid In-Person Study Near Pasadena - San Marino, CA",
-      "url": "https://apply.workable.com/j/FB10D74428",
+      "url": "https://apply.workable.com/j/106A232E29",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14541,7 +13791,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "473ba134f55c",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -14857,12 +14107,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8134EC7BFE",
+      "key": "workable:toloka-ai:5B9EA08BCC",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8134EC7BFE",
+      "posting_id": "5B9EA08BCC",
       "title": "Paid Research Study in Los Angeles - $200 per Session",
-      "url": "https://apply.workable.com/j/8134EC7BFE",
+      "url": "https://apply.workable.com/j/5B9EA08BCC",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14870,7 +14120,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "baa75b0274d5",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -14957,12 +14207,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:F4EB3952BA",
+      "key": "workable:toloka-ai:73A7AAD4C5",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "F4EB3952BA",
+      "posting_id": "73A7AAD4C5",
       "title": "Paid Research Study Participant - Los Angeles",
-      "url": "https://apply.workable.com/j/F4EB3952BA",
+      "url": "https://apply.workable.com/j/73A7AAD4C5",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -14970,7 +14220,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "3f85592a9c33",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15157,12 +14407,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:359962C064",
+      "key": "workable:toloka-ai:31A310CF20",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "359962C064",
+      "posting_id": "31A310CF20",
       "title": "Paid Study for DIY Enthusiasts - Los Angeles",
-      "url": "https://apply.workable.com/j/359962C064",
+      "url": "https://apply.workable.com/j/31A310CF20",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15170,7 +14420,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "d08a90c9d5f9",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15182,12 +14432,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8ABC333B9D",
+      "key": "workable:toloka-ai:3E91E5B072",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8ABC333B9D",
+      "posting_id": "3E91E5B072",
       "title": "Paid Study for Hands-On People - Los Angeles",
-      "url": "https://apply.workable.com/j/8ABC333B9D",
+      "url": "https://apply.workable.com/j/3E91E5B072",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15195,7 +14445,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "e743d0cc7345",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15411,12 +14661,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8275F5C127",
+      "key": "workable:toloka-ai:311350478C",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8275F5C127",
+      "posting_id": "311350478C",
       "title": "Paid Study in San Marino, CA - $200 per Session",
-      "url": "https://apply.workable.com/j/8275F5C127",
+      "url": "https://apply.workable.com/j/311350478C",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15424,7 +14674,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "2b9e081e8f2c",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15436,12 +14686,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:A9B36837FF",
+      "key": "workable:toloka-ai:C3B7722768",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "A9B36837FF",
+      "posting_id": "C3B7722768",
       "title": "Paid Study Participant - $200 per Day, San Marino / Mid-City LA",
-      "url": "https://apply.workable.com/j/A9B36837FF",
+      "url": "https://apply.workable.com/j/C3B7722768",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15449,7 +14699,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "0ab0d281d91e",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15461,12 +14711,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8D9F9DA1AC",
+      "key": "workable:toloka-ai:196BED1ED5",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8D9F9DA1AC",
+      "posting_id": "196BED1ED5",
       "title": "Paid Study with Wearable Camera - Household Tasks, LA",
-      "url": "https://apply.workable.com/j/8D9F9DA1AC",
+      "url": "https://apply.workable.com/j/196BED1ED5",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15474,7 +14724,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "e43fab76c085",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15586,12 +14836,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:7DFD8BDDF9",
+      "key": "workable:toloka-ai:3A99A4DFE8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "7DFD8BDDF9",
+      "posting_id": "3A99A4DFE8",
       "title": "Paid Video Recording Study - Everyday Tasks, $200, LA",
-      "url": "https://apply.workable.com/j/7DFD8BDDF9",
+      "url": "https://apply.workable.com/j/3A99A4DFE8",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -15599,7 +14849,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "1a4a919eaae2",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -15759,6 +15009,35 @@
       "hours_per_week": null,
       "evidence": {},
       "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:A252484232",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "A252484232",
+      "title": "POV Video Creator for AI - Film Your Everyday Tasks",
+      "url": "https://apply.workable.com/j/A252484232",
+      "location": "South Africa",
+      "countries": [
+        "ZA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "8a32ececd602",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
     },
     {
       "key": "workable:toloka-ai:2C61BA931A",
@@ -16819,6 +16098,383 @@
       }
     },
     {
+      "key": "workable:toloka-ai:6A13925D31",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "6A13925D31",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/6A13925D31",
+      "location": "Turkey; Istanbul, Turkey; Ankara, Turkey; İzmir, Turkey; Bursa, Turkey; Antalya, Turkey",
+      "countries": [
+        "TR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:58B341A655",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "58B341A655",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/58B341A655",
+      "location": "Ukraine; Kyiv, Ukraine; Lviv, Ukraine; Odesa, Ukraine",
+      "countries": [
+        "UA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:9D4D8C4CC8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9D4D8C4CC8",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/9D4D8C4CC8",
+      "location": "South Africa; Johannesburg, South Africa; Cape Town, South Africa; Durban, South Africa; Pretoria, South Africa; Gqeberha, South Africa",
+      "countries": [
+        "ZA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:72689EFA40",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "72689EFA40",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/72689EFA40",
+      "location": "Kazakhstan; Almaty, Kazakhstan; Astana, Kazakhstan; Shymkent, Kazakhstan; Karaganda, Kazakhstan; Aktobe, Kazakhstan",
+      "countries": [
+        "KZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:67AED487EC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "67AED487EC",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/67AED487EC",
+      "location": "Georgia; Tbilisi, Georgia; Batumi, Georgia; Kutaisi, Georgia; Rustavi, Georgia; Gori, Georgia",
+      "countries": [
+        "GE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:D54B3DA79B",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "D54B3DA79B",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/D54B3DA79B",
+      "location": "Armenia; Yerevan, Armenia; Gyumri, Armenia; Vanadzor, Armenia; Vagharshapat, Armenia; Abovyan, Armenia",
+      "countries": [
+        "AM"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:5DA27E2CEF",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "5DA27E2CEF",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/5DA27E2CEF",
+      "location": "Italy; Rome, Italy; Milan, Italy; Naples, Italy; Turin, Italy; Palermo, Italy",
+      "countries": [
+        "IT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:FA6D196B04",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "FA6D196B04",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/FA6D196B04",
+      "location": "Turkey; Istanbul, Turkey; Ankara, Turkey; İzmir, Turkey; Bursa, Turkey; Antalya, Turkey",
+      "countries": [
+        "TR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:E637E9093D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "E637E9093D",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/E637E9093D",
+      "location": "Ukraine; Kyiv, Ukraine; Odesa, Ukraine",
+      "countries": [
+        "UA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:3CE355B389",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3CE355B389",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/3CE355B389",
+      "location": "South Africa; Johannesburg, South Africa; Cape Town, South Africa; Durban, South Africa; Pretoria, South Africa; Gqeberha, South Africa",
+      "countries": [
+        "ZA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:0AD35B7616",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "0AD35B7616",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/0AD35B7616",
+      "location": "Kazakhstan; Almaty, Kazakhstan; Astana, Kazakhstan; Shymkent, Kazakhstan; Karaganda, Kazakhstan; Aktobe, Kazakhstan",
+      "countries": [
+        "KZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:982060A21C",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "982060A21C",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/982060A21C",
+      "location": "Georgia; Tbilisi, Georgia; Batumi, Georgia; Kutaisi, Georgia; Rustavi, Georgia; Gori, Georgia",
+      "countries": [
+        "GE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:8F32001716",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8F32001716",
+      "title": "Record POV videos at home, flexible schedule",
+      "url": "https://apply.workable.com/j/8F32001716",
+      "location": "Armenia; Yerevan, Armenia; Gyumri, Armenia; Vanadzor, Armenia; Vagharshapat, Armenia; Abovyan, Armenia",
+      "countries": [
+        "AM"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "b3d746fa7547",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
       "key": "workable:toloka-ai:B4116EE5F2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -17753,6 +17409,180 @@
       }
     },
     {
+      "key": "workable:toloka-ai:5B3185C432",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "5B3185C432",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/5B3185C432",
+      "location": "Turkey; Istanbul, Turkey; Ankara, Turkey; İzmir, Turkey; Bursa, Turkey; Antalya, Turkey",
+      "countries": [
+        "TR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:535919B6B3",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "535919B6B3",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/535919B6B3",
+      "location": "Ukraine; Kyiv, Ukraine; Lviv, Ukraine; Odesa, Ukraine",
+      "countries": [
+        "UA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:14EF53D4EC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "14EF53D4EC",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/14EF53D4EC",
+      "location": "South Africa; Johannesburg, South Africa; Cape Town, South Africa; Durban, South Africa; Pretoria, South Africa; Gqeberha, South Africa",
+      "countries": [
+        "ZA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:B2D0431B95",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B2D0431B95",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/B2D0431B95",
+      "location": "Kazakhstan; Almaty, Kazakhstan; Astana, Kazakhstan; Shymkent, Kazakhstan; Karaganda, Kazakhstan; Aktobe, Kazakhstan",
+      "countries": [
+        "KZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:689798A65F",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "689798A65F",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/689798A65F",
+      "location": "Georgia; Tbilisi, Georgia; Batumi, Georgia; Kutaisi, Georgia; Rustavi, Georgia; Gori, Georgia",
+      "countries": [
+        "GE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:2BF0EC1D7D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "2BF0EC1D7D",
+      "title": "Record POV Videos with Your Phone",
+      "url": "https://apply.workable.com/j/2BF0EC1D7D",
+      "location": "Armenia; Yerevan, Armenia; Gyumri, Armenia; Vanadzor, Armenia; Vagharshapat, Armenia; Abovyan, Armenia",
+      "countries": [
+        "AM"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "bee73c51b2c6",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
       "key": "workable:toloka-ai:44FE138FF1",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -17778,131 +17608,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:7F534D95BE",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "7F534D95BE",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/7F534D95BE",
-      "location": "United States; Charleston, United States; Columbia, United States; North Charleston, United States; Mount Pleasant, United States; Rock Hill, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:934B6CDA96",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "934B6CDA96",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/934B6CDA96",
-      "location": "United States; Providence, United States; Warwick, United States; Cranston, United States; Pawtucket, United States; East Providence, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:C32CD1BCEC",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "C32CD1BCEC",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/C32CD1BCEC",
-      "location": "United States; Philadelphia, United States; Pittsburgh, United States; Allentown, United States; Reading, United States; Erie, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:28B5A1BFB1",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "28B5A1BFB1",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/28B5A1BFB1",
-      "location": "United States; Oklahoma City, United States; Tulsa, United States; Norman, United States; Broken Arrow, United States; Edmond, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:655BB3E343",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "655BB3E343",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/655BB3E343",
-      "location": "United States; Fargo, United States; Bismarck, United States; Grand Forks, United States; Minot, United States; West Fargo, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:5B8D98C960",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -17910,56 +17615,6 @@
       "title": "Record Videos at Home for AI - $70 One-Time Task",
       "url": "https://apply.workable.com/j/5B8D98C960",
       "location": "United States; Charlotte, United States; Raleigh, United States; Greensboro, United States; Durham, United States; Winston-Salem, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:E6ABCC8287",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "E6ABCC8287",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/E6ABCC8287",
-      "location": "New York, United States; United States; Buffalo, United States; Yonkers, United States; Rochester, United States; Syracuse, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:D55B803932",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "D55B803932",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/D55B803932",
-      "location": "United States; Billings, United States; Missoula, United States; Great Falls, United States; Bozeman, United States; Butte, United States",
       "countries": [
         "US"
       ],
@@ -18016,31 +17671,6 @@
         "LT",
         "LV",
         "SI"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:48DFEC8478",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "48DFEC8478",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/48DFEC8478",
-      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
-      "countries": [
-        "SK"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -18166,56 +17796,6 @@
       "location": "Austria; Vienna, Austria; Graz, Austria; Linz, Austria; Salzburg, Austria; Innsbruck, Austria",
       "countries": [
         "AT"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:9722B2F46A",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "9722B2F46A",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/9722B2F46A",
-      "location": "Hungary; Budapest, Hungary; Debrecen, Hungary; Szeged, Hungary; Miskolc, Hungary; Pécs, Hungary",
-      "countries": [
-        "HU"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-07",
-      "family_id": "1e011e2b66b2",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:6FAB308928",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "6FAB308928",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "url": "https://apply.workable.com/j/6FAB308928",
-      "location": "Czechia; Prague, Czechia; Brno, Czechia; Ostrava, Czechia; Plzeň, Czechia; Liberec, Czechia",
-      "countries": [
-        "CZ"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -18961,31 +18541,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:1F4ECF6097",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "1F4ECF6097",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/1F4ECF6097",
-      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
-      "countries": [
-        "SK"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:82E2EECDB2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -19020,31 +18575,6 @@
       "location": "Finland; Helsinki, Finland; Espoo, Finland; Tampere, Finland; Vantaa, Finland; Oulu, Finland",
       "countries": [
         "FI"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:565D46DA14",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "565D46DA14",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/565D46DA14",
-      "location": "Denmark; Copenhagen, Denmark; Aarhus, Denmark; Odense, Denmark; Aalborg, Denmark; Esbjerg, Denmark",
-      "countries": [
-        "DK"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -19120,31 +18650,6 @@
       "location": "Hungary; Budapest, Hungary; Debrecen, Hungary; Szeged, Hungary; Miskolc, Hungary; Pécs, Hungary",
       "countries": [
         "HU"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:C6F1C7C646",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "C6F1C7C646",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/C6F1C7C646",
-      "location": "Czechia; Prague, Czechia; Brno, Czechia; Ostrava, Czechia; Plzeň, Czechia; Liberec, Czechia",
-      "countries": [
-        "CZ"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -19270,31 +18775,6 @@
       "location": "Romania; Bucharest, Romania; Cluj-Napoca, Romania; Timișoara, Romania; Iași, Romania; Constanța, Romania",
       "countries": [
         "RO"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "97540bbcc4c1aaf5275187a0635a27e94ff99660",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:B8DE6C9DE9",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "B8DE6C9DE9",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/B8DE6C9DE9",
-      "location": "Netherlands; Amsterdam, Netherlands; Rotterdam, Netherlands; The Hague, Netherlands; Utrecht, Netherlands; Eindhoven, Netherlands",
-      "countries": [
-        "NL"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -19561,81 +19041,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:157810A6BB",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "157810A6BB",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/157810A6BB",
-      "location": "United States; Cheyenne, United States; Casper, United States; Laramie, United States; Gillette, United States; Rock Springs, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:374F625EF2",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "374F625EF2",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/374F625EF2",
-      "location": "United States; Milwaukee, United States; Madison, United States; Green Bay, United States; Kenosha, United States; Racine, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:9F8EA24321",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "9F8EA24321",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/9F8EA24321",
-      "location": "United States; Virginia Beach, United States; Chesapeake, United States; Norfolk, United States; Richmond, United States; Newport News, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:64BE68C6F9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -19686,81 +19091,6 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0D81BB52DF",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "0D81BB52DF",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/0D81BB52DF",
-      "location": "United States; Louisville, United States; Lexington, United States; Bowling Green, United States; Owensboro, United States; Covington, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:914637B8A7",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "914637B8A7",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/914637B8A7",
-      "location": "United States; Detroit, United States; Grand Rapids, United States; Warren, United States; Sterling Heights, United States; Ann Arbor, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:84AF62B275",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "84AF62B275",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/84AF62B275",
-      "location": "United States; Jackson, United States; Gulfport, United States; Southaven, United States; Biloxi, United States; Hattiesburg, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "workable:toloka-ai:AC224F0D29",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -19768,156 +19098,6 @@
       "title": "Record Videos at Home with Your iPhone - Get $70",
       "url": "https://apply.workable.com/j/AC224F0D29",
       "location": "United States; Kansas City, United States; St. Louis, United States; Springfield, United States; Columbia, United States; Independence, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:A3642B23FD",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "A3642B23FD",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/A3642B23FD",
-      "location": "New York, United States; United States; Buffalo, United States; Yonkers, United States; Rochester, United States; Syracuse, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:BEAE0A4160",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "BEAE0A4160",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/BEAE0A4160",
-      "location": "United States; Charlotte, United States; Raleigh, United States; Greensboro, United States; Durham, United States; Winston-Salem, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:65607AE969",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "65607AE969",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/65607AE969",
-      "location": "United States; Fargo, United States; Bismarck, United States; Grand Forks, United States; Minot, United States; West Fargo, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:5A8325D159",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "5A8325D159",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/5A8325D159",
-      "location": "United States; Philadelphia, United States; Pittsburgh, United States; Allentown, United States; Reading, United States; Erie, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:66A4F0B7DC",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "66A4F0B7DC",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/66A4F0B7DC",
-      "location": "United States; Providence, United States; Warwick, United States; Cranston, United States; Pawtucket, United States; East Providence, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-08",
-      "family_id": "eee3104583c3",
-      "description_sha1": "45c0af59bb939bfa507fbd366eaa09b4733f8a60",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:6F5F1CC1E6",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "6F5F1CC1E6",
-      "title": "Record Videos at Home with Your iPhone - Get $70",
-      "url": "https://apply.workable.com/j/6F5F1CC1E6",
-      "location": "United States; Sioux Falls, United States; Rapid City, United States; Aberdeen, United States; Brookings, United States; Watertown, United States",
       "countries": [
         "US"
       ],
@@ -19959,6 +19139,1143 @@
       "hours_per_week": null,
       "evidence": {},
       "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:37D8253675",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "37D8253675",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/37D8253675",
+      "location": "Italy; Rome, Italy; Milan, Italy; Naples, Italy; Turin, Italy; Palermo, Italy",
+      "countries": [
+        "IT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:3E7C4889DD",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3E7C4889DD",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/3E7C4889DD",
+      "location": "Spain; Madrid, Spain; Barcelona, Spain; València, Spain; Seville, Spain; Zaragoza, Spain",
+      "countries": [
+        "ES"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:88AA4F561B",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "88AA4F561B",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/88AA4F561B",
+      "location": "Poland; Warsaw, Poland; Kraków, Poland; Wrocław, Poland; Łódź, Poland; Poznań, Poland",
+      "countries": [
+        "PL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:9AE8A700CC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9AE8A700CC",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/9AE8A700CC",
+      "location": "Romania; Bucharest, Romania; Cluj-Napoca, Romania; Timișoara, Romania; Iași, Romania; Constanța, Romania",
+      "countries": [
+        "RO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:EEF2843BEC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "EEF2843BEC",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/EEF2843BEC",
+      "location": "Portugal; Lisbon, Portugal; Porto, Portugal; Braga, Portugal; Coimbra, Portugal; Funchal, Portugal",
+      "countries": [
+        "PT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:C3AFFE6207",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "C3AFFE6207",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/C3AFFE6207",
+      "location": "Greece; Athens, Greece; Thessaloniki, Greece; Patras, Greece; Heraklion, Greece; Larissa, Greece",
+      "countries": [
+        "GR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:A7A8FF4804",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "A7A8FF4804",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/A7A8FF4804",
+      "location": "Czechia; Prague, Czechia; Brno, Czechia; Ostrava, Czechia; Plzeň, Czechia; Liberec, Czechia",
+      "countries": [
+        "CZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:C81FE67551",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "C81FE67551",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/C81FE67551",
+      "location": "Hungary; Budapest, Hungary; Debrecen, Hungary; Szeged, Hungary; Miskolc, Hungary; Pécs, Hungary",
+      "countries": [
+        "HU"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:123ADA4E2E",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "123ADA4E2E",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/123ADA4E2E",
+      "location": "Bulgaria; Sofia, Bulgaria; Plovdiv, Bulgaria; Varna, Bulgaria; Burgas, Bulgaria; Ruse, Bulgaria",
+      "countries": [
+        "BG"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:06FAEA7293",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "06FAEA7293",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/06FAEA7293",
+      "location": "Serbia; Belgrade, Serbia; Novi Sad, Serbia; Niš, Serbia; Kragujevac, Serbia; Subotica, Serbia",
+      "countries": [
+        "RS"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:63825D4FA3",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "63825D4FA3",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/63825D4FA3",
+      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
+      "countries": [
+        "SK"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:B805ABFE1D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B805ABFE1D",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/B805ABFE1D",
+      "location": "Croatia; Zagreb, Croatia; Split, Croatia; Rijeka, Croatia; Osijek, Croatia; Zadar, Croatia",
+      "countries": [
+        "HR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:AD8D70AFC4",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "AD8D70AFC4",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/AD8D70AFC4",
+      "location": "Estonia; Latvia; Lithuania; Slovenia; Cyprus; Malta",
+      "countries": [
+        "CY",
+        "EE",
+        "LT",
+        "LV",
+        "MT",
+        "SI"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:B2F7677D89",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B2F7677D89",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/B2F7677D89",
+      "location": "Albania; Bosnia and Herzegovina; Montenegro; North Macedonia; Moldova",
+      "countries": [
+        "AL",
+        "BA",
+        "MD",
+        "ME",
+        "MK"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:A378762799",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "A378762799",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/A378762799",
+      "location": "Mexico; Guadalajara, Mexico; Monterrey, Mexico; Puebla, Mexico; Tijuana, Mexico",
+      "countries": [
+        "MX"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:FE1635082E",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "FE1635082E",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/FE1635082E",
+      "location": "Chile; Santiago, Chile; Valparaíso, Chile; Concepción, Chile; Antofagasta, Chile; La Serena, Chile",
+      "countries": [
+        "CL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:1636ABCD49",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "1636ABCD49",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/1636ABCD49",
+      "location": "Guatemala; Guatemala City, Guatemala; Mixco, Guatemala; Villa Nueva, Guatemala; Quetzaltenango, Guatemala; Escuintla, Guatemala",
+      "countries": [
+        "GT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:616444E900",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "616444E900",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/616444E900",
+      "location": "Antigua and Barbuda; Bahamas; Barbados; Saint Kitts and Nevis; Saint Lucia; Saint Vincent and the Grenadines",
+      "countries": [
+        "AG",
+        "BB",
+        "BS",
+        "KN",
+        "LC",
+        "VC"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:5062A3B43B",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "5062A3B43B",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/5062A3B43B",
+      "location": "Fiji; Papua New Guinea; Samoa; Solomon Islands; Tonga; Vanuatu",
+      "countries": [
+        "FJ",
+        "PG",
+        "SB",
+        "TO",
+        "VU",
+        "WS"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:536943E01A",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "536943E01A",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/536943E01A",
+      "location": "Kiribati; Marshall Islands; Micronesia, Federated States of; Nauru; Palau; Tuvalu",
+      "countries": [
+        "FM",
+        "KI",
+        "MH",
+        "NR",
+        "PW",
+        "TV"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:4F1CCF87B5",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "4F1CCF87B5",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/4F1CCF87B5",
+      "location": "Brazil; São Paulo, Brazil; Rio de Janeiro, Brazil; Brasília, Brazil; Salvador, Brazil",
+      "countries": [
+        "BR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:37ED58DC32",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "37ED58DC32",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/37ED58DC32",
+      "location": "Costa Rica; Panama; Uruguay; Trinidad and Tobago",
+      "countries": [
+        "CR",
+        "PA",
+        "TT",
+        "UY"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:9B702B2069",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9B702B2069",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/9B702B2069",
+      "location": "Argentina; Buenos Aires, Argentina; Rosario, Argentina; La Plata, Argentina",
+      "countries": [
+        "AR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:750CB83A4D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "750CB83A4D",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/750CB83A4D",
+      "location": "Colombia; Medellín, Colombia; Cali, Colombia; Barranquilla, Colombia; Cartagena, Colombia",
+      "countries": [
+        "CO"
+      ],
+      "remote": true,
+      "open_to_colombia": true,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:E4BC11454A",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "E4BC11454A",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/E4BC11454A",
+      "location": "Peru; Lima, Peru; Arequipa, Peru; Trujillo, Peru; Chiclayo, Peru; Piura, Peru",
+      "countries": [
+        "PE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:973A2C7281",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "973A2C7281",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/973A2C7281",
+      "location": "Venezuela, Bolivarian Republic of; Caracas, Venezuela, Bolivarian Republic of; Maracaibo, Venezuela, Bolivarian Republic of; Valencia, Venezuela, Bolivarian Republic of; Barquisimeto, Venezuela, Bolivarian Republic of; Maracay, Venezuela, Bolivarian Republic of",
+      "countries": [
+        "VE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:766D9A668B",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "766D9A668B",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/766D9A668B",
+      "location": "Ecuador; Guayaquil, Ecuador; Quito, Ecuador; Cuenca, Ecuador; Santo Domingo, Ecuador; Machala, Ecuador",
+      "countries": [
+        "EC"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:6C2E96E337",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "6C2E96E337",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/6C2E96E337",
+      "location": "Bolivia, Plurinational State of; Santa Cruz de la Sierra, Bolivia, Plurinational State of; El Alto, Bolivia, Plurinational State of; La Paz, Bolivia, Plurinational State of; Cochabamba, Bolivia, Plurinational State of; Sucre, Bolivia, Plurinational State of",
+      "countries": [
+        "BO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:7E8B0C5FF9",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "7E8B0C5FF9",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/7E8B0C5FF9",
+      "location": "Dominican Republic; Santo Domingo, Dominican Republic; Santiago de los Caballeros, Dominican Republic; San Pedro de Macorís, Dominican Republic; La Romana, Dominican Republic; San Cristóbal, Dominican Republic",
+      "countries": [
+        "DO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:F9CF803211",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "F9CF803211",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/F9CF803211",
+      "location": "Honduras; El Salvador; Nicaragua; Paraguay",
+      "countries": [
+        "HN",
+        "NI",
+        "PY",
+        "SV"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:7E97FD87BB",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "7E97FD87BB",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/7E97FD87BB",
+      "location": "Jamaica; Haiti; Dominica; Grenada",
+      "countries": [
+        "DM",
+        "GD",
+        "HT",
+        "JM"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:003D9B27E0",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "003D9B27E0",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/003D9B27E0",
+      "location": "Belize; Guyana; Suriname",
+      "countries": [
+        "BZ",
+        "GY",
+        "SR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:E997E86BEC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "E997E86BEC",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/E997E86BEC",
+      "location": "Turkey; Istanbul, Turkey; Ankara, Turkey; İzmir, Turkey; Bursa, Turkey; Antalya, Turkey",
+      "countries": [
+        "TR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:4EC59E4D0C",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "4EC59E4D0C",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/4EC59E4D0C",
+      "location": "Ukraine; Kyiv, Ukraine",
+      "countries": [
+        "UA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:ECB6773CF8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "ECB6773CF8",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/ECB6773CF8",
+      "location": "South Africa; Johannesburg, South Africa; Cape Town, South Africa; Durban North, South Africa; Pretoria, South Africa; Gqeberha, South Africa",
+      "countries": [
+        "ZA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:9D91A9B951",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9D91A9B951",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/9D91A9B951",
+      "location": "Kazakhstan; Almaty, Kazakhstan; Astana, Kazakhstan; Shymkent, Kazakhstan; Karaganda, Kazakhstan; Aktobe, Kazakhstan",
+      "countries": [
+        "KZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:0A47E6BD6A",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "0A47E6BD6A",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/0A47E6BD6A",
+      "location": "Georgia; Tbilisi, Georgia; Batumi, Georgia; Kutaisi, Georgia; Rustavi, Georgia; Gori, Georgia",
+      "countries": [
+        "GE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:B744FA3923",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B744FA3923",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/B744FA3923",
+      "location": "Armenia; Yerevan, Armenia; Gyumri, Armenia; Vanadzor, Armenia; Vagharshapat, Armenia; Abovyan, Armenia",
+      "countries": [
+        "AM"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-10",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
     },
     {
       "key": "workable:toloka-ai:CAE2490253",
@@ -20186,12 +20503,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:205F54546A",
+      "key": "workable:toloka-ai:20F28F61EF",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "205F54546A",
+      "posting_id": "20F28F61EF",
       "title": "Short-Term Paid Study - Home & DIY Tasks, Los Angeles",
-      "url": "https://apply.workable.com/j/205F54546A",
+      "url": "https://apply.workable.com/j/20F28F61EF",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -20199,7 +20516,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "35c6ffa904e7",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -20590,12 +20907,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:7010333605",
+      "key": "workable:toloka-ai:1F47E11B5F",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "7010333605",
+      "posting_id": "1F47E11B5F",
       "title": "Side Income Opportunity - $200 Paid Study in Los Angeles",
-      "url": "https://apply.workable.com/j/7010333605",
+      "url": "https://apply.workable.com/j/1F47E11B5F",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -20603,7 +20920,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "c55cc2020e31",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -23594,12 +23911,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:20299F207B",
+      "key": "workable:toloka-ai:8ACAD79E93",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "20299F207B",
+      "posting_id": "8ACAD79E93",
       "title": "Weekend Paid Study in LA - Up to $200 per Session",
-      "url": "https://apply.workable.com/j/20299F207B",
+      "url": "https://apply.workable.com/j/8ACAD79E93",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -23607,7 +23924,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "6fb19e6a45e0",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -23619,12 +23936,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:72A4703DB2",
+      "key": "workable:toloka-ai:2857C2FD50",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "72A4703DB2",
+      "posting_id": "2857C2FD50",
       "title": "Weekend Paid Study Opportunity - Los Angeles",
-      "url": "https://apply.workable.com/j/72A4703DB2",
+      "url": "https://apply.workable.com/j/2857C2FD50",
       "location": "Los Angeles, United States",
       "countries": [
         "US"
@@ -23632,7 +23949,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-04",
+      "published": "2026-12-10",
       "family_id": "b20bc9c5461f",
       "description_sha1": "644f655b2bd963bdcc0621743279d4245e4f6350",
       "min_years": null,
@@ -31759,81 +32076,6 @@
       }
     },
     {
-      "key": "lever:rws:05cf5e09-ea7d-461d-b880-3814a7ceac93",
-      "source": "lever",
-      "company": "RWS (TrainAI)",
-      "posting_id": "05cf5e09-ea7d-461d-b880-3814a7ceac93",
-      "title": "AI Voice Recording Contributor - Mandarin Chinese (Hong Kong)",
-      "url": "https://jobs.lever.co/rws/05cf5e09-ea7d-461d-b880-3814a7ceac93",
-      "location": "Kuala Lumpur; Petaling Jaya; Shah Alam; Subang Jaya; Klang; Johor Bahru; George Town; Ipoh; Melaka; Seremban; Kuching; Kota Kinabalu; Miri; Sibu; Batu Pahat",
-      "countries": [
-        "MY"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Temporary/Contract",
-      "published": "2026-11-05",
-      "family_id": "d3fea229b90a",
-      "description_sha1": "19d8e263f7410e517934cd413549e10dc8fcd815",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "lever:rws:6443b34b-0822-408c-b715-f0391dc2c1af",
-      "source": "lever",
-      "company": "RWS (TrainAI)",
-      "posting_id": "6443b34b-0822-408c-b715-f0391dc2c1af",
-      "title": "AI Voice Recording Contributor - Mandarin Chinese (Hong Kong)",
-      "url": "https://jobs.lever.co/rws/6443b34b-0822-408c-b715-f0391dc2c1af",
-      "location": "New York City, New York; San Francisco, California; Los Angeles, California; San Jose, California; Seattle, Washington; Bellevue, Washington; Boston, Massachusetts",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Temporary/Contract",
-      "published": "2026-11-16",
-      "family_id": "d3fea229b90a",
-      "description_sha1": "a75902b78ec6518cd87d7a90dd5c8d933340f680",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "lever:rws:7172733d-5767-4c31-82ff-19e38556002c",
-      "source": "lever",
-      "company": "RWS (TrainAI)",
-      "posting_id": "7172733d-5767-4c31-82ff-19e38556002c",
-      "title": "AI Voice Recording Contributor - Mandarin Chinese (Hong Kong)",
-      "url": "https://jobs.lever.co/rws/7172733d-5767-4c31-82ff-19e38556002c",
-      "location": "London; Manchester; Birmingham; Reading; Milton Keynes; Leeds; Liverpool",
-      "countries": [
-        "GB"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Temporary/Contract",
-      "published": "2026-11-16",
-      "family_id": "d3fea229b90a",
-      "description_sha1": "51da7c3afa029e6cdee70576a4db5e550eb20f11",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "lever:rws:baa16896-baeb-4896-897c-ee1c3b020830",
       "source": "lever",
       "company": "RWS (TrainAI)",
@@ -32997,6 +33239,35 @@
       }
     },
     {
+      "key": "lever:rws:60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
+      "title": "Search Engine Evaluator - English (Australia)",
+      "url": "https://jobs.lever.co/rws/60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
+      "location": "Melbourne; Brisbane; Perth, Western Australia; Adelaide; Canberra; Sydney; Gold Coast; Newcastle, New South Wales",
+      "countries": [
+        "AU"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "58ebca77cc37",
+      "description_sha1": "055bb71f9730aed08a0617e8ee31bdf5cf9517ce",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
       "key": "lever:rws:6f8b2719-8e7b-4dd7-b4e4-5510da989354",
       "source": "lever",
       "company": "RWS (TrainAI)",
@@ -33579,6 +33850,35 @@
       }
     },
     {
+      "key": "lever:rws:08656502-13c0-4cfa-826f-2a2b3976939d",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "08656502-13c0-4cfa-826f-2a2b3976939d",
+      "title": "Search Engine Evaluator - Marathi (India)",
+      "url": "https://jobs.lever.co/rws/08656502-13c0-4cfa-826f-2a2b3976939d",
+      "location": "Mumbai; Nagpur; Pune; Maharashtra; New Delhi; Goa; Vadodara; Surat",
+      "countries": [
+        "IN"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "626cfa89bd03",
+      "description_sha1": "81be204800b3b687165a4897674ccd9ac61e4a0f",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
       "key": "lever:rws:5f8c12c7-a72c-4c9c-bbb9-557ad98bacf1",
       "source": "lever",
       "company": "RWS (TrainAI)",
@@ -33682,6 +33982,35 @@
       "published": "2024-10-14",
       "family_id": "6faf607156fc",
       "description_sha1": "c27894f341cb1ce904c049c221df2d9f17ba06ae",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
+      "key": "lever:rws:71b45d5b-c17f-49f6-b523-9eab28324667",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "71b45d5b-c17f-49f6-b523-9eab28324667",
+      "title": "Search Engine Evaluator - Spanish (Argentina)",
+      "url": "https://jobs.lever.co/rws/71b45d5b-c17f-49f6-b523-9eab28324667",
+      "location": "Buenos Aires; Cordoba; Mendoza; Rosario; Mar del Plata; Salta; Santa Fe; San Miguel de Tucuman",
+      "countries": [
+        "AR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "4b4b57a01f2c",
+      "description_sha1": "ccf3e0ddbabf9b9f0cd20b27efeafbe6ed806740",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -33812,6 +34141,64 @@
       }
     },
     {
+      "key": "lever:rws:1d37af16-344b-40df-acba-9deafa8f2e64",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "1d37af16-344b-40df-acba-9deafa8f2e64",
+      "title": "Search Engine Evaluator - Tamil (India)",
+      "url": "https://jobs.lever.co/rws/1d37af16-344b-40df-acba-9deafa8f2e64",
+      "location": "Tamil Nadu; Karnataka; Kerala; Telangana; Andra Pradesh; Bangalore; Mysore",
+      "countries": [
+        "IN"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "317bbbc3edf8",
+      "description_sha1": "9de8582090ec6837f45efeb1493a8cafbf5657ee",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
+      "key": "lever:rws:9166bb88-48a8-4f37-8345-ecc382e13a7a",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "9166bb88-48a8-4f37-8345-ecc382e13a7a",
+      "title": "Search Engine Evaluator - Telugu (India)",
+      "url": "https://jobs.lever.co/rws/9166bb88-48a8-4f37-8345-ecc382e13a7a",
+      "location": "New Delhi",
+      "countries": [
+        "IN"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "61316512dfbc",
+      "description_sha1": "2495c38d2553df9b522758c73e11cc715dfe7331",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
       "key": "lever:rws:67840119-acb3-47d9-b7f1-37f77e719c9d",
       "source": "lever",
       "company": "RWS (TrainAI)",
@@ -33858,6 +34245,35 @@
       "published": "2026-10-02",
       "family_id": "b3f1765eabaf",
       "description_sha1": "ac74c0927d2a35d0e662b941a8c719fcc898c701",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": "5",
+      "evidence": {
+        "hours_per_week": "Commit to a minimum of 5 hours per week, maximum of 20 hours per week."
+      },
+      "extracted_by": {
+        "hours_per_week": "rules"
+      }
+    },
+    {
+      "key": "lever:rws:79718852-d99d-4bd3-8206-6a1c13469c66",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "79718852-d99d-4bd3-8206-6a1c13469c66",
+      "title": "Search Engine Evaluator - Vietnamese (Vietnam)",
+      "url": "https://jobs.lever.co/rws/79718852-d99d-4bd3-8206-6a1c13469c66",
+      "location": "Hanoi; Hue; Ho Chi Minh City; Bien Hoa; Can Tho; Hai Phong; Da Nang; Ho Chi Minh",
+      "countries": [
+        "VN"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-10-02",
+      "family_id": "0a447715bb70",
+      "description_sha1": "127e1fdc59dd202e6321eefe31f43a152827cb6a",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,

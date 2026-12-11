@@ -2,6 +2,46 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-11 · 1301 postings · +97 new · -92 closed · ~0 changed
+
+**New**
+
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 7 (AM, GE, IT, KZ, TR, UA, ZA)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 6 (AM, GE, KZ, TR, UA, ZA)
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 6 (AM, GE, KZ, TR, UA, ZA)
+- RWS (TrainAI) · Search Engine Evaluator - Marathi (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - English (Australia) · 1 (AU)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Argentina) · 1 (AR)
+- RWS (TrainAI) · Search Engine Evaluator - Vietnamese (Vietnam) · 1 (VN)
+- RWS (TrainAI) · Search Engine Evaluator - Telugu (India) · 1 (IN)
+- Mindrift (Toloka) · Earn $200 in One Day - Household Tasks Study, LA · 1 (US)
+- Mindrift (Toloka) · Paid In-Person Study Near Pasadena - San Marino, CA · 1 (US)
+- Mindrift (Toloka) · Everyday Household Tasks Study (Los Angeles) · 1 (US)
+- Mindrift (Toloka) · Paid Study with Wearable Camera - Household Tasks, LA · 1 (US)
+- Mindrift (Toloka) · Half-Day or Full-Day Paid Study - $100-$200, Los Angeles · 1 (US)
+- ... and 29 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 16 (CZ, DK, NL, SK, US)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 16 (FI, SK, US)
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 14 (CZ, DK, SK, US)
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 10 (CZ, HU, SK, US)
+- RWS (TrainAI) · AI Voice Recording Contributor - Mandarin Chinese (Hong Kong) · 3 (GB, MY, US)
+- Mindrift (Toloka) · $200 for One Day - In-Person Household Tasks Study, LA · 1 (US)
+- Mindrift (Toloka) · Paid DIY & Home Improvement Study - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Freelance Gig - $200 Paid Study, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Weekend Paid Study in LA - Up to $200 per Session · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Home & DIY Tasks, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Everyday Tasks Research Study - Paid, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Paid Study for DIY Enthusiasts - Los Angeles · 1 (US)
+- Mindrift (Toloka) · $100 Half-Day Paid Study - Home & DIY Tasks, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Earn $200/Day: In-Person Study in Los Angeles · 1 (US)
+- Mindrift (Toloka) · Side Income Opportunity - $200 Paid Study in Los Angeles · 1 (US)
+- ... and 23 more families
+
 ## 2026-12-10 · 1296 postings · +250 new · -249 closed · ~3 changed
 
 **New**
