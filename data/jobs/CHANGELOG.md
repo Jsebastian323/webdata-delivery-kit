@@ -2,6 +2,38 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-13 · 1197 postings · +64 new · -133 closed · ~0 changed
+
+**New**
+
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 17 (BR, CA, DE, GB, IE, IL, NO, PL, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 16 (AE, CA, CH, DE, ES, ID, IE, IL, ...)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 1 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 1 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Tagalog Speakers · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Bilingual Spanish · 1 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 1 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Record Videos at Home for AI - $70 One-Time Task · 37 (AT, BE, BG, CA, DE, DK, EE, ES, ...)
+- Mindrift (Toloka) · iPhone Video Data Collection - Paid Task ($70) · 33 (AT, BE, BG, CA, DE, EE, ES, FI, ...)
+- Mindrift (Toloka) · Earn $70 Recording Videos at Home for AI · 31 (AT, BE, BG, CA, CZ, DE, DK, EE, ...)
+- Mindrift (Toloka) · Record Videos at Home with Your iPhone - Get $70 · 24 (AT, BE, BG, CA, DE, EE, ES, FI, ...)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 1 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 1 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 1 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Tagalog Speakers · 1 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 1 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 1 (US)
+
 ## 2026-12-12 · 1266 postings · +175 new · -210 closed · ~3 changed
 
 **New**
