@@ -2,6 +2,8 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-14 · 1197 postings · +0 new · -0 closed · ~0 changed
+
 ## 2026-12-13 · 1197 postings · +64 new · -133 closed · ~0 changed
 
 **New**
