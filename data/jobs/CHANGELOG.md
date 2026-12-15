@@ -2,6 +2,30 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-15 · 1142 postings · +29 new · -84 closed · ~1 changed
+
+**New**
+
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 21 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 3 (US)
+- Scale AI · Staff FullStack Software Engineer, (Forward Deployed), GPS · 1 (QA)
+- Scale AI · Head of Solutions Engineering, EMEA · 1 (AE, QA)
+- Scale AI · Strategic Finance Manager, Corporate · 1 (US)
+- Scale AI · Senior Engineering Manager, Security Foundations · 1 (US)
+- Scale AI · Senior Cost Accountant · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 38 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 3 (US)
+- Scale AI · Software Engineer - New Grad · 1 (GB)
+- Scale AI · Director of Partner Marketing · 1 (US)
+
+**Changed**
+
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (United States) · 1 (MX, US)
+
 ## 2026-12-14 · 1197 postings · +0 new · -0 closed · ~0 changed
 
 ## 2026-12-13 · 1197 postings · +64 new · -133 closed · ~0 changed
