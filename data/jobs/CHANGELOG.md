@@ -2,6 +2,64 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-16 · 1202 postings · +119 new · -59 closed · ~49 changed
+
+**New**
+
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 38 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 19 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 6 (US)
+- Scale AI · Senior Full-Stack Software Engineer (Defense), GPS · 1 (QA)
+- Mindrift (Toloka) · Arabic Speakers from Saudi Arabia - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Side Income for Arabic Speakers from the UAE - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Arabic Speakers from the UAE, Manhattan · 1 (US)
+- Mindrift (Toloka) · Arabic Translators and Saudi Native Speakers - Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from the UAE - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Undersøgelse i New York - For personer med dansk som modersmål, 1.200-1.600 USD · 1 (US)
+- Mindrift (Toloka) · Emirati Arabic Speakers Wanted - Paid Smartphone Study, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Arabic-English Participant from the UAE - Paid UX Study · 1 (US)
+- Mindrift (Toloka) · Side Income for Arabic Speakers from Saudi Arabia - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Danish Language Study in NYC · 1 (US)
+- ... and 4 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 38 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 6 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 3 (US)
+- Scale AI · Director, Business Finance · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from the UAE - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from Saudi Arabia - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Side Income for Arabic Speakers from Saudi Arabia - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Arabic Translators and Emirati Native Speakers - Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · دراسة مدفوعة في نيويورك لمتحدثي العربية من الإمارات (1,200-1,600$) · 1 (US)
+- Mindrift (Toloka) · Arabic Translators and Saudi Native Speakers - Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Arabic Speakers from the UAE, Manhattan · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Danish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Arabic-English Participant from the UAE - Paid UX Study · 1 (US)
+- Mindrift (Toloka) · Emirati Arabic Speakers Wanted - Paid Smartphone Study, NYC · 1 (US)
+- Mindrift (Toloka) · Danish Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+
+**Changed**
+
+- Scale AI · Global Head of Workplace · 1 (US)
+- Scale AI · AI Policy Lead · 1 (US)
+- Scale AI · Account Executive, Federal Civilian · 1 (US)
+- RWS (TrainAI) · Search Engine Evaluator - Kannada (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - French (Switzerland) · 1 (CH)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Spain) · 1 (ES)
+- RWS (TrainAI) · Search Engine Evaluator - Marathi (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Bengali (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Chinese Simplified (USA) · 1 (US)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Mexico) · 1 (MX)
+- RWS (TrainAI) · Search Engine Evaluator - Dutch (Netherlands) · 1 (NL)
+- RWS (TrainAI) · Search Engine Evaluator - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Portuguese (Brazil) · 1 (BR)
+- RWS (TrainAI) · Search Engine Evaluator - Italian (Italy) · 1 (IT)
+- RWS (TrainAI) · Search Engine Evaluator - Italian (Switzerland) · 1 (CH)
+- ... and 34 more families
+
 ## 2026-12-15 · 1142 postings · +29 new · -84 closed · ~1 changed
 
 **New**
