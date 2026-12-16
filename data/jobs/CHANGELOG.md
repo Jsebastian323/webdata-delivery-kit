@@ -2,6 +2,65 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-16 · 878 postings · +77 new · -401 closed · ~25 changed
+
+**New**
+
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Austria · 2 (US)
+- Invisible Technologies · Account Lead - Private Equity · 1 (GB)
+- Mindrift (Toloka) · Bilingual Polish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Flemish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Italian Speakers from Switzerland - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Swedish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Japanese Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Japanese Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Austrian German Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Native Swiss German Speakers - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Finnish Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Flexible Gig for French Speakers - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for German Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Portuguese Speakers from Portugal - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Native Swedish Speakers from Sweden - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- ... and 61 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Home Security Camera Owner - Freelance Video Contributor · 41 (US)
+- Mindrift (Toloka) · Arlo Camera Owner - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Homeowner with an Outdoor Camera - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Video Doorbell Owner - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 40 (US)
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Austria · 2 (US)
+- Scale AI · Strategic Projects Lead, Cyber · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Flemish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Swedish Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Italian Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Finnish Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Bilingual Korean-English Participant - Paid UX Study, New York · 1 (US)
+- ... and 66 more families
+
+**Changed**
+
+- RWS (TrainAI) · Search Engine Evaluator - French (Switzerland) · 1 (CH)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Spain) · 1 (ES)
+- RWS (TrainAI) · Search Engine Evaluator - Bengali (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Chinese Simplified (USA) · 1 (US)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Mexico) · 1 (MX)
+- RWS (TrainAI) · Search Engine Evaluator - Dutch (Netherlands) · 1 (NL)
+- RWS (TrainAI) · Search Engine Evaluator - Portuguese (Brazil) · 1 (BR)
+- RWS (TrainAI) · Search Engine Evaluator - Italian (Italy) · 1 (IT)
+- RWS (TrainAI) · Search Engine Evaluator - German (Austria) · 1 (AT)
+- RWS (TrainAI) · Search Engine Evaluator - French (Belgium) · 1 (BE)
+- RWS (TrainAI) · Search Engine Evaluator - Indonesian (Indonesia) · 1 (ID)
+- RWS (TrainAI) · Search Engine Evaluator - Dutch (Belgium) · 1 (BE)
+- RWS (TrainAI) · Search Engine Evaluator - English (Australia) · 1 (AU)
+- RWS (TrainAI) · Search Engine Evaluator - Danish (Denmark) · 1 (DK)
+- RWS (TrainAI) · Search Engine Evaluator - Chinese Simplified (Canada) · 1 (CA)
+- ... and 10 more families
+
 ## 2026-12-16 · 1202 postings · +119 new · -59 closed · ~49 changed
 
 **New**
