@@ -2,6 +2,65 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-17 · 874 postings · +34 new · -38 closed · ~18 changed
+
+**New**
+
+- Invisible Technologies · Junior Enterprise Account Lead · 1
+- Mindrift (Toloka) · $200 for One Day - In-Person Household Tasks Study, LA · 1 (US)
+- Mindrift (Toloka) · Household Tasks Study Participant - $200 per Session, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Paid Study in San Marino, CA - $200 per Session · 1 (US)
+- Mindrift (Toloka) · Paid Video Recording Study - Everyday Tasks, $200, LA · 1 (US)
+- Mindrift (Toloka) · Paid Study with Wearable Camera - Household Tasks, LA · 1 (US)
+- Mindrift (Toloka) · Freelance Research Participant - Home & DIY Tasks, LA · 1 (US)
+- Mindrift (Toloka) · Flexible One-Day Paid Study - San Marino, CA · 1 (US)
+- Mindrift (Toloka) · Paid Study for Hands-On People - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Flexible Paid Study - Mornings, Evenings or Weekends, $200, LA · 1 (US)
+- Mindrift (Toloka) · Paid DIY & Home Improvement Study - Los Angeles · 1 (US)
+- Mindrift (Toloka) · One-Day Paid Research Study - $200, Mid-City LA · 1 (US)
+- Mindrift (Toloka) · Paid Home Tasks Study - In-Person, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Everyday Household Tasks Study (Los Angeles) · 1 (US)
+- Mindrift (Toloka) · $200/Day: In-Person Study in Los Angeles · 1 (US)
+- ... and 19 more families
+
+**Closed**
+
+- Scale AI · DevOps Engineer, GPS · 1 (QA)
+- Scale AI · Staff Frontier Agents Engineer (Forward Deployed Engineering) · 1 (US)
+- Scale AI · GenAI Compliance Operations & Programs Associate · 1 (MX)
+- Scale AI · Field Marketing & Events Manager · 1 (US)
+- Mindrift (Toloka) · Earn $200 in One Day - Household Tasks Study, LA · 1 (US)
+- Mindrift (Toloka) · Paid In-Person Study Near Pasadena - San Marino, CA · 1 (US)
+- Mindrift (Toloka) · Everyday Household Tasks Study (Los Angeles) · 1 (US)
+- Mindrift (Toloka) · Paid Study with Wearable Camera - Household Tasks, LA · 1 (US)
+- Mindrift (Toloka) · Half-Day or Full-Day Paid Study - $100-$200, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Get Paid $200 for Everyday Household Tasks - LA Study · 1 (US)
+- Mindrift (Toloka) · Side Income Opportunity - $200 Paid Study in Los Angeles · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Home & DIY Tasks, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Paid Home Tasks Study - In-Person, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Weekend Paid Study Opportunity - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Paid Study in San Marino, CA - $200 per Session · 1 (US)
+- ... and 23 more families
+
+**Changed**
+
+- Scale AI · Public Sector Lead, Central & Local Government · 1 (GB)
+- RWS (TrainAI) · Search Engine Evaluator - Kannada (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Marathi (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Italian (Switzerland) · 1 (CH)
+- RWS (TrainAI) · Search Engine Evaluator - Norwegian (Norway) · 1 (NO)
+- RWS (TrainAI) · Search Engine Evaluator - Thai (Thailand) · 1 (TH)
+- RWS (TrainAI) · Search Engine Evaluator - Spanish (Argentina) · 1 (AR)
+- RWS (TrainAI) · Search Engine Evaluator - Vietnamese (Vietnam) · 1 (VN)
+- RWS (TrainAI) · Search Engine Evaluator - Hebrew (Israel) · 1 (IL)
+- RWS (TrainAI) · Search Engine Evaluator - Odia (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Gujarati (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Ukrainian (Ukraine) · 1 (UA)
+- RWS (TrainAI) · Search Engine Evaluator - Telugu (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Polish (Poland) · 1 (PL)
+- ... and 3 more families
+
 ## 2026-12-16 · 878 postings · +77 new · -401 closed · ~25 changed
 
 **New**

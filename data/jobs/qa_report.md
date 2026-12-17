@@ -1,16 +1,16 @@
 # QA report: remote AI-data jobs tracker
 
-**READY** · 878 rows delivered (878 collected) · generated 2026-12-16T20:19:28+00:00
+**READY** · 874 rows delivered (874 collected) · generated 2026-12-17T17:14:21+00:00
 
 | Check | Result | Detail |
 |---|---|---|
-| schema | PASS | 878 rows valid |
+| schema | PASS | 874 rows valid |
 | unique key | PASS | key = key |
 | fetch failures | PASS | 0 request(s) failed after retries |
 | every board answered | PASS | 8/8 boards |
 | no board went silent | PASS | no board dropped to zero |
 | evidence is verbatim | PASS | every extracted value quotes its posting |
-| location resolved | PASS | 867/878 postings have a country or region |
+| location resolved | PASS | 863/874 postings have a country or region |
 
 ## Field fill rates
 
@@ -23,30 +23,30 @@
 | title | 100.0% |
 | url | 100.0% |
 | location | 100.0% |
-| countries | 98.6% |
-| remote | 74.8% |
+| countries | 98.5% |
+| remote | 75.2% |
 | open_to_colombia | 98.7% |
-| employment_type | 74.0% |
+| employment_type | 74.3% |
 | published | 100.0% |
 | family_id | 100.0% |
 | description_sha1 | 100.0% |
-| min_years | 15.7% |
+| min_years | 15.4% |
 | english_level | 21.6% |
 | pay_usd_hour_max | 0.8% |
 | pay_usd_year_max | 3.3% |
-| hours_per_week | 12.4% |
-| evidence | 46.9% |
-| extracted_by | 46.9% |
+| hours_per_week | 12.5% |
+| evidence | 46.8% |
+| extracted_by | 46.8% |
 
 ## Fetch
 
-8 requests · 0 retries · 0 failures · status {200: 8} · 1.6 s · 4.9 req/s
+8 requests · 0 retries · 0 failures · status {200: 8} · 1.6 s · 5.1 req/s
 
 ## Notes
 
-- per board: greenhouse:invisibletech 19, greenhouse:labelbox 15, greenhouse:scaleai 164, greenhouse:turing 30, lever:rws 131, workable:huggingface 7, workable:toloka-ai 512
-- 878 postings in 563 families; 392 distinct descriptions
-- open to Colombia: yes 8, unclear 11, no 859
-- rules found (per distinct description): min_years 136, english_level 35, pay_usd_hour_max 6, pay_usd_year_max 25, hours_per_week 109
+- per board: greenhouse:invisibletech 20, greenhouse:labelbox 15, greenhouse:scaleai 160, greenhouse:turing 30, lever:rws 131, workable:huggingface 7, workable:toloka-ai 511
+- 874 postings in 560 families; 389 distinct descriptions
+- open to Colombia: yes 9, unclear 11, no 854
+- rules found (per distinct description): min_years 133, english_level 34, pay_usd_hour_max 6, pay_usd_year_max 25, hours_per_week 109
 - LLM: off (no OPENROUTER_API_KEY or --no-llm)
-- since last snapshot: +77 new, -401 closed, ~25 changed
+- since last snapshot: +34 new, -38 closed, ~18 changed
