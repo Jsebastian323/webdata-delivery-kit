@@ -2,6 +2,50 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-18 · 1013 postings · +174 new · -35 closed · ~7 changed
+
+**New**
+
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 3 (AE, CH, ID)
+- Scale AI · European Enterprise Lead · 1 (GB)
+- Turing · Staff Forward Deployed Engineer · 1 (US)
+- Turing · Principal AI Engineer · 1 (US)
+- RWS (TrainAI) · AI Language Evaluators - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · AI Language Evaluators - French (Canada) · 1 (CA)
+- RWS (TrainAI) · Brazilian Portuguese - Politics Subject Matter Expert (SME) · 1 (BR)
+- Mindrift (Toloka) · US Adult with Insurance Card - Freelance AI Data Contributor · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Scale AI · ML Research Engineer, ML Systems · 1 (US)
+- Scale AI · Tech Lead Manager- MLRE, ML Systems · 1 (US)
+- Scale AI · Forward Deployed Product Manager, Enterprise · 1 (US)
+- Scale AI · Product Manager, Core Platform · 1 (US)
+- Scale AI · Senior Manager, Research Scientist · 1 (US)
+- Scale AI · Software Engineering Intern (Summer 2027) · 1 (US)
+- Scale AI · Software Engineer, Public Sector - New Grad · 1 (US)
+- Scale AI · Global Head of Workplace · 1 (US)
+- Turing · Forward Deployed AI Engineer · 1 (US)
+- Turing · Sr. Director, AI Ecosystem Partnerships · 1 (US)
+- Turing · Strategic Account Director, Enterprise AI (CPG) · 1 (US)
+- Hugging Face · Senior Software Engineer, Bot Detection (Client-Side & Signals) - US Remote · 1 (US)
+- Hugging Face · Senior Software Engineer, Bot Detection (Client-Side & Signals) - EMEA Remote · 1 (FR)
+
+**Changed**
+
+- Invisible Technologies · Enterprise Solutions Manager - Data Labs · 1 (GB, US)
+- Invisible Technologies · Enterprise Solutions Manager · 1 (GB, US)
+- Invisible Technologies · Senior Enterprise Solutions Manager · 1 (US)
+- Invisible Technologies · Junior Enterprise Account Lead · 1 (GB)
+- Labelbox · Staff ML Engineer, Agent Training & Environments · 1 (US)
+- Scale AI · Frontier Data Strategist · 1 (US)
+- Scale AI · Head of AI Policy · 1 (US)
+
 ## 2026-12-17 · 874 postings · +34 new · -38 closed · ~18 changed
 
 **New**
