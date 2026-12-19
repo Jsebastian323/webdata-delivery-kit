@@ -2,6 +2,55 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-19 · 1005 postings · +216 new · -224 closed · ~17 changed
+
+**New**
+
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 34 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 23 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 20 (AM, AR, BO, BR, BZ, CO, CR, DM, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 19 (BR, CA, DE, ES, GB, IE, IL, NO, ...)
+- Turing · Forward Deployed Engineer · 2 (IN)
+
+**Closed**
+
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Labelbox · Forward Deployed Engineering Manager · 1 (US)
+- Scale AI · Subcontracts Manager, Public Sector · 1 (US)
+- Turing · Forward-Deployed AI Engineer · 1 (IN)
+- Turing · Engineering Manager · 1 (BR, CO)
+- Turing · Senior DevOps & Infrastructure Engineer · 1
+- Turing · Platform Engineer - Enterprise AI · 1 (US)
+
+**Changed**
+
+- Invisible Technologies · Account Lead, Private Equity · 1 (GB)
+- Scale AI · Machine Learning Engineer, Public Sector · 1 (US)
+- Scale AI · Product Manager of AI Applications, Global Public Sector · 1 (SA)
+- Scale AI · Head of Solutions Engineering, EMEA · 1 (AE, QA, SA)
+- Scale AI · Senior Machine Learning Engineer, Public Sector · 1 (US)
+- Scale AI · Engineering Manager, Customer Platform (GenAI) · 1 (US)
+- Turing · Forward Deployed Engineer · 1 (IN)
+- RWS (TrainAI) · AI Language Evaluators - Malay (Indonesia) · 1 (ID)
+- RWS (TrainAI) · AI Language Evaluators - Tamil (India) · 1 (IN)
+- RWS (TrainAI) · AI Language Evaluators - Arabic (Jordan) · 1 (JO)
+- RWS (TrainAI) · AI Language Evaluators - Arabic (Saudi Arabia) · 1 (SA)
+- RWS (TrainAI) · AI Language Evaluators - Malay (Malaysia) · 1 (MY)
+- RWS (TrainAI) · AI Language Evaluators - Spanish (Dominican Republic) · 1 (DO, US)
+- RWS (TrainAI) · AI Language Evaluators - French (Canada) · 1 (CA)
+- RWS (TrainAI) · AI Language Evaluators - Arabic (Morocco) · 1 (MA)
+- ... and 2 more families
+
 ## 2026-12-18 · 1013 postings · +174 new · -35 closed · ~7 changed
 
 **New**
