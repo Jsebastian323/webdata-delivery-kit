@@ -2,6 +2,51 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-20 · 1027 postings · +134 new · -112 closed · ~2 changed
+
+**New**
+
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 18 (AG, AL, BA, BB, BG, BS, CL, CY, ...)
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 4 (ES, IT, PL, RO)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 3 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 3 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 3 (US)
+- Mindrift (Toloka) · 90 Minutes of Conversation: Paid Research Study · 2 (US)
+- Mindrift (Toloka) · Easy $110: Take Part in a 90-Minute In-Person Study · 2 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Walk Away With $110 · 2 (US)
+- Mindrift (Toloka) · Earn $110 in 90 Minutes: In-Person Research Study, South Bay · 2 (US)
+- Mindrift (Toloka) · Talk About Everyday Topics, Earn $110 in 90 Minutes · 2 (US)
+- ... and 37 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 3 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 3 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 3 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · One Session, $110: Join Our In-Person Research Study · 2 (US)
+- Mindrift (Toloka) · $110 Paid Group Conversation Study in Santa Clara · 2 (US)
+- Mindrift (Toloka) · Paid Research Study: One Visit, No Preparation Needed · 2 (US)
+- Mindrift (Toloka) · Earn $110 in 90 Minutes: Paid Research Study · 2 (US)
+- Mindrift (Toloka) · Paid Focus Group in Santa Clara: $110 for 90 Minutes · 2 (US)
+- Mindrift (Toloka) · Paid Research Study in South Bay: $110 for 90 Minutes · 2 (US)
+- Mindrift (Toloka) · Get Paid to Share Your Opinion: One 90-Minute In-Person Session · 2 (US)
+- ... and 35 more families
+
+**Changed**
+
+- Scale AI · Software Engineer, Enterprise AI · 1 (US)
+- Scale AI · Infrastructure Software Engineer, Enterprise GenAI · 1 (US)
+
 ## 2026-12-19 · 1005 postings · +216 new · -224 closed · ~17 changed
 
 **New**

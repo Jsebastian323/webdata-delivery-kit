@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:56:13+00:00",
+  "generated_at": "2026-12-20T16:11:59+00:00",
   "boards": [
     "workable:toloka-ai",
     "workable:huggingface",
@@ -37,37 +37,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:72A028034B",
+      "key": "workable:toloka-ai:9A83C030ED",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "72A028034B",
+      "posting_id": "9A83C030ED",
       "title": "$110 for 90 Minutes of Conversation: Paid Research Study",
-      "url": "https://apply.workable.com/j/72A028034B",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "b0aa7a7f9e97",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:B36C7A4D0E",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "B36C7A4D0E",
-      "title": "$110 for 90 Minutes of Conversation: Paid Research Study",
-      "url": "https://apply.workable.com/j/B36C7A4D0E",
+      "url": "https://apply.workable.com/j/9A83C030ED",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -75,7 +50,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "b0aa7a7f9e97",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -87,12 +62,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:3931E66FCF",
+      "key": "workable:toloka-ai:D497E39860",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "3931E66FCF",
-      "title": "$110 for 90 Minutes: Paid Study - Arabic Speakers",
-      "url": "https://apply.workable.com/j/3931E66FCF",
+      "posting_id": "D497E39860",
+      "title": "$110 for 90 Minutes of Conversation: Paid Research Study",
+      "url": "https://apply.workable.com/j/D497E39860",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -100,7 +75,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "b0aa7a7f9e97",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:BF5E348834",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "BF5E348834",
+      "title": "$110 for 90 Minutes: Paid Study - Arabic Speakers",
+      "url": "https://apply.workable.com/j/BF5E348834",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "fc59cf7e2dc9",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -112,12 +112,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:3984A269CD",
+      "key": "workable:toloka-ai:53AB8B23A7",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "3984A269CD",
+      "posting_id": "53AB8B23A7",
       "title": "$110 for 90 Minutes: Paid Study - Armenian Speakers",
-      "url": "https://apply.workable.com/j/3984A269CD",
+      "url": "https://apply.workable.com/j/53AB8B23A7",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -125,7 +125,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "5e1c3b1612ba",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -137,12 +137,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:BF8F783AF7",
+      "key": "workable:toloka-ai:D9944579EE",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "BF8F783AF7",
+      "posting_id": "D9944579EE",
       "title": "$110 for 90 Minutes: Paid Study - Bilingual Spanish",
-      "url": "https://apply.workable.com/j/BF8F783AF7",
+      "url": "https://apply.workable.com/j/D9944579EE",
       "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
@@ -150,7 +150,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "0637f6e96833",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -162,12 +162,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:DADF004868",
+      "key": "workable:toloka-ai:4356389DC4",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "DADF004868",
+      "posting_id": "4356389DC4",
       "title": "$110 for 90 Minutes: Paid Study - Farsi Speakers",
-      "url": "https://apply.workable.com/j/DADF004868",
+      "url": "https://apply.workable.com/j/4356389DC4",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -175,7 +175,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "f4bedc28909c",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -187,12 +187,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:1651CE336C",
+      "key": "workable:toloka-ai:A8D8D75596",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "1651CE336C",
+      "posting_id": "A8D8D75596",
       "title": "$110 for 90 Minutes: Paid Study - French Speakers",
-      "url": "https://apply.workable.com/j/1651CE336C",
+      "url": "https://apply.workable.com/j/A8D8D75596",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -200,7 +200,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "cd003ea43596",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -212,12 +212,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:EA749BA0CD",
+      "key": "workable:toloka-ai:CF2AB8B6E8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "EA749BA0CD",
+      "posting_id": "CF2AB8B6E8",
       "title": "$110 for 90 Minutes: Paid Study - Hindi, Punjabi, Telugu or Tamil Speakers",
-      "url": "https://apply.workable.com/j/EA749BA0CD",
+      "url": "https://apply.workable.com/j/CF2AB8B6E8",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -225,7 +225,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "9c6fc7379498",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -237,12 +237,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:B8B6294B6C",
+      "key": "workable:toloka-ai:8A92AEAAF6",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "B8B6294B6C",
+      "posting_id": "8A92AEAAF6",
       "title": "$110 for 90 Minutes: Paid Study - Japanese Speakers",
-      "url": "https://apply.workable.com/j/B8B6294B6C",
+      "url": "https://apply.workable.com/j/8A92AEAAF6",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -250,7 +250,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "cda66e773981",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -287,12 +287,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0856C17724",
+      "key": "workable:toloka-ai:A5E63072E9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0856C17724",
+      "posting_id": "A5E63072E9",
       "title": "$110 for 90 Minutes: Paid Study - Portuguese, German or Italian Speakers",
-      "url": "https://apply.workable.com/j/0856C17724",
+      "url": "https://apply.workable.com/j/A5E63072E9",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -300,7 +300,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "feafc44108f0",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -312,12 +312,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:BE73F3E6C2",
+      "key": "workable:toloka-ai:F23B81F579",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "BE73F3E6C2",
+      "posting_id": "F23B81F579",
       "title": "$110 for 90 Minutes: Paid Study - Tagalog Speakers",
-      "url": "https://apply.workable.com/j/BE73F3E6C2",
+      "url": "https://apply.workable.com/j/F23B81F579",
       "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
@@ -325,7 +325,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "68ef23bb4495",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -362,12 +362,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:74DC73C5FB",
+      "key": "workable:toloka-ai:CFF63971E6",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "74DC73C5FB",
+      "posting_id": "CFF63971E6",
       "title": "$110 for One Visit: Paid Research Study, No Preparation Needed",
-      "url": "https://apply.workable.com/j/74DC73C5FB",
+      "url": "https://apply.workable.com/j/CFF63971E6",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "46ba63be8b24",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:A3A2320FE4",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "A3A2320FE4",
+      "title": "$110 for One Visit: Paid Research Study, No Preparation Needed",
+      "url": "https://apply.workable.com/j/A3A2320FE4",
       "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
@@ -375,7 +400,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-03",
+      "published": "2026-12-20",
       "family_id": "46ba63be8b24",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -387,12 +412,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:3D8612AD89",
+      "key": "workable:toloka-ai:A02E3D399B",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "3D8612AD89",
+      "posting_id": "A02E3D399B",
       "title": "$110 for One Visit: Paid Research Study, No Preparation Needed",
-      "url": "https://apply.workable.com/j/3D8612AD89",
+      "url": "https://apply.workable.com/j/A02E3D399B",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "46ba63be8b24",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:79F94D1006",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "79F94D1006",
+      "title": "$110 One-Time Paid Study - No Experience Needed (Santa Clara)",
+      "url": "https://apply.workable.com/j/79F94D1006",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -400,57 +450,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "46ba63be8b24",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:4BC9095937",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "4BC9095937",
-      "title": "$110 for One Visit: Paid Research Study, No Preparation Needed",
-      "url": "https://apply.workable.com/j/4BC9095937",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-12",
-      "family_id": "46ba63be8b24",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:CDD5E66348",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "CDD5E66348",
-      "title": "$110 One-Time Paid Study - No Experience Needed (Santa Clara)",
-      "url": "https://apply.workable.com/j/CDD5E66348",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "78f8268e5b3f",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -462,20 +462,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:FA766003B0",
+      "key": "workable:toloka-ai:1AA46DB019",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "FA766003B0",
+      "posting_id": "1AA46DB019",
       "title": "$110 One-Time Paid Study - No Experience Needed (Santa Clara)",
-      "url": "https://apply.workable.com/j/FA766003B0",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/1AA46DB019",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "78f8268e5b3f",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -487,20 +487,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:469E609351",
+      "key": "workable:toloka-ai:44227AE8E5",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "469E609351",
+      "posting_id": "44227AE8E5",
       "title": "$110 Paid Group Conversation Study in Santa Clara",
-      "url": "https://apply.workable.com/j/469E609351",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/44227AE8E5",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "78a40939d38a",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -512,20 +512,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0F55E91708",
+      "key": "workable:toloka-ai:EFA9A1A29A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0F55E91708",
+      "posting_id": "EFA9A1A29A",
       "title": "$110 Paid Group Conversation Study in Santa Clara",
-      "url": "https://apply.workable.com/j/0F55E91708",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/EFA9A1A29A",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "78a40939d38a",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -587,20 +587,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:97147A00D1",
+      "key": "workable:toloka-ai:442B8C7CBD",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "97147A00D1",
+      "posting_id": "442B8C7CBD",
       "title": "90 Minutes of Conversation: Paid Research Study",
-      "url": "https://apply.workable.com/j/97147A00D1",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/442B8C7CBD",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "c9aa6645db6a",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -612,20 +612,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:687FEF1093",
+      "key": "workable:toloka-ai:036DDCCFB9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "687FEF1093",
+      "posting_id": "036DDCCFB9",
       "title": "90 Minutes of Conversation: Paid Research Study",
-      "url": "https://apply.workable.com/j/687FEF1093",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/036DDCCFB9",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "c9aa6645db6a",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -1741,37 +1741,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:557E2C572C",
+      "key": "workable:toloka-ai:8DBA081D83",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "557E2C572C",
+      "posting_id": "8DBA081D83",
       "title": "Daytime Paid Research Session - $110, Santa Clara",
-      "url": "https://apply.workable.com/j/557E2C572C",
-      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-04",
-      "family_id": "a8d4227e41b6",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:FD17AB6A08",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "FD17AB6A08",
-      "title": "Daytime Paid Research Session - $110, Santa Clara",
-      "url": "https://apply.workable.com/j/FD17AB6A08",
+      "url": "https://apply.workable.com/j/8DBA081D83",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -1779,7 +1754,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "a8d4227e41b6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -1791,12 +1766,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:2121EADD3B",
+      "key": "workable:toloka-ai:1E765CE005",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "2121EADD3B",
+      "posting_id": "1E765CE005",
       "title": "Daytime Paid Research Session - $110, Santa Clara",
-      "url": "https://apply.workable.com/j/2121EADD3B",
+      "url": "https://apply.workable.com/j/1E765CE005",
+      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "a8d4227e41b6",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:C7C5DAE6A8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "C7C5DAE6A8",
+      "title": "Daytime Paid Research Session - $110, Santa Clara",
+      "url": "https://apply.workable.com/j/C7C5DAE6A8",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -1804,7 +1804,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "a8d4227e41b6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -1866,37 +1866,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:A8745BB47E",
+      "key": "workable:toloka-ai:0F32555C55",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "A8745BB47E",
+      "posting_id": "0F32555C55",
       "title": "Earn $110 in 90 Minutes: In-Person Research Study, South Bay",
-      "url": "https://apply.workable.com/j/A8745BB47E",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "6c5d1960edfe",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:C3B5C3C430",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "C3B5C3C430",
-      "title": "Earn $110 in 90 Minutes: In-Person Research Study, South Bay",
-      "url": "https://apply.workable.com/j/C3B5C3C430",
+      "url": "https://apply.workable.com/j/0F32555C55",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -1904,7 +1879,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6c5d1960edfe",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -1916,12 +1891,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:1685146FDA",
+      "key": "workable:toloka-ai:DFA0D6B7CE",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "1685146FDA",
-      "title": "Earn $110 in 90 Minutes: Paid Research Study",
-      "url": "https://apply.workable.com/j/1685146FDA",
+      "posting_id": "DFA0D6B7CE",
+      "title": "Earn $110 in 90 Minutes: In-Person Research Study, South Bay",
+      "url": "https://apply.workable.com/j/DFA0D6B7CE",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -1929,7 +1904,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "6c5d1960edfe",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:679C705486",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "679C705486",
+      "title": "Earn $110 in 90 Minutes: Paid Research Study",
+      "url": "https://apply.workable.com/j/679C705486",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "0be79aacaea6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -1941,20 +1941,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:DBE62B8746",
+      "key": "workable:toloka-ai:24A0D2CFB2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "DBE62B8746",
+      "posting_id": "24A0D2CFB2",
       "title": "Earn $110 in 90 Minutes: Paid Research Study",
-      "url": "https://apply.workable.com/j/DBE62B8746",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/24A0D2CFB2",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "0be79aacaea6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2220,20 +2220,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:A805FB47CE",
+      "key": "workable:toloka-ai:07726EA2EF",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "A805FB47CE",
+      "posting_id": "07726EA2EF",
       "title": "Easy $110: Take Part in a 90-Minute In-Person Study",
-      "url": "https://apply.workable.com/j/A805FB47CE",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/07726EA2EF",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "9022ee440193",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2245,20 +2245,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:A644577E23",
+      "key": "workable:toloka-ai:A976DC7D0F",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "A644577E23",
+      "posting_id": "A976DC7D0F",
       "title": "Easy $110: Take Part in a 90-Minute In-Person Study",
-      "url": "https://apply.workable.com/j/A644577E23",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/A976DC7D0F",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "9022ee440193",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2724,37 +2724,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:32F4035A42",
+      "key": "workable:toloka-ai:E9D1DA82B8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "32F4035A42",
+      "posting_id": "E9D1DA82B8",
       "title": "Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/32F4035A42",
-      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-03",
-      "family_id": "1e4c4b204fab",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:825B65644C",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "825B65644C",
-      "title": "Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/825B65644C",
+      "url": "https://apply.workable.com/j/E9D1DA82B8",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -2762,7 +2737,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "1e4c4b204fab",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2774,12 +2749,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:38E0926DD0",
+      "key": "workable:toloka-ai:9BA6EFC665",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "38E0926DD0",
+      "posting_id": "9BA6EFC665",
       "title": "Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/38E0926DD0",
+      "url": "https://apply.workable.com/j/9BA6EFC665",
+      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "1e4c4b204fab",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:2F0F875AE8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "2F0F875AE8",
+      "title": "Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session",
+      "url": "https://apply.workable.com/j/2F0F875AE8",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -2787,7 +2787,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "1e4c4b204fab",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2849,37 +2849,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:32C6F57B66",
+      "key": "workable:toloka-ai:E5BF844B95",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "32C6F57B66",
+      "posting_id": "E5BF844B95",
       "title": "Get Paid to Share Your Opinion: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/32C6F57B66",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "6bf09a214458",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:6B5A62D578",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "6B5A62D578",
-      "title": "Get Paid to Share Your Opinion: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/6B5A62D578",
+      "url": "https://apply.workable.com/j/E5BF844B95",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -2887,7 +2862,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6bf09a214458",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -2899,22 +2874,22 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:41973E50AE",
+      "key": "workable:toloka-ai:6C824B5FC9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "41973E50AE",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/41973E50AE",
-      "location": "Mexico; Mexico City, Mexico; Guadalajara, Mexico; Monterrey, Mexico; Puebla, Mexico; Tijuana, Mexico",
+      "posting_id": "6C824B5FC9",
+      "title": "Get Paid to Share Your Opinion: One 90-Minute In-Person Session",
+      "url": "https://apply.workable.com/j/6C824B5FC9",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
-        "MX"
+        "US"
       ],
-      "remote": true,
+      "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "published": "2026-12-20",
+      "family_id": "6bf09a214458",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -2924,412 +2899,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:7F6AE2C1E0",
+      "key": "workable:toloka-ai:0FBFE3210C",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "7F6AE2C1E0",
+      "posting_id": "0FBFE3210C",
       "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/7F6AE2C1E0",
-      "location": "Colombia; Bogotá, Colombia; Medellín, Colombia; Cali, Colombia; Barranquilla, Colombia; Cartagena, Colombia",
-      "countries": [
-        "CO"
-      ],
-      "remote": true,
-      "open_to_colombia": true,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:32FFE250C3",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "32FFE250C3",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/32FFE250C3",
-      "location": "Argentina; Buenos Aires, Argentina; Córdoba, Argentina; Rosario, Argentina; Mendoza, Argentina; La Plata, Argentina",
-      "countries": [
-        "AR"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:B0DEBF4056",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "B0DEBF4056",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/B0DEBF4056",
-      "location": "Spain; Madrid, Spain; Barcelona, Spain; València, Spain; Seville, Spain; Zaragoza, Spain",
-      "countries": [
-        "ES"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:B1BA358203",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "B1BA358203",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/B1BA358203",
-      "location": "Peru; Lima, Peru; Arequipa, Peru; Trujillo, Peru; Chiclayo, Peru; Piura, Peru",
-      "countries": [
-        "PE"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:918A37579B",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "918A37579B",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/918A37579B",
-      "location": "Venezuela, Bolivarian Republic of; Caracas, Venezuela, Bolivarian Republic of; Maracaibo, Venezuela, Bolivarian Republic of; Valencia, Venezuela, Bolivarian Republic of; Barquisimeto, Venezuela, Bolivarian Republic of; Maracay, Venezuela, Bolivarian Republic of",
-      "countries": [
-        "VE"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:ACD3D14AF0",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "ACD3D14AF0",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/ACD3D14AF0",
-      "location": "Chile; Santiago, Chile; Valparaíso, Chile; Concepción, Chile; Antofagasta, Chile; La Serena, Chile",
-      "countries": [
-        "CL"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:D5F10EAE1C",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "D5F10EAE1C",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/D5F10EAE1C",
-      "location": "Ecuador; Guayaquil, Ecuador; Quito, Ecuador; Cuenca, Ecuador; Santo Domingo, Ecuador; Machala, Ecuador",
-      "countries": [
-        "EC"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:F6D7011772",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "F6D7011772",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/F6D7011772",
-      "location": "Guatemala; Guatemala City, Guatemala; Mixco, Guatemala; Villa Nueva, Guatemala; Quetzaltenango, Guatemala; Escuintla, Guatemala",
-      "countries": [
-        "GT"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:3C8F33C115",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "3C8F33C115",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/3C8F33C115",
-      "location": "Bolivia, Plurinational State of; Santa Cruz de la Sierra, Bolivia, Plurinational State of; El Alto, Bolivia, Plurinational State of; La Paz, Bolivia, Plurinational State of; Cochabamba, Bolivia, Plurinational State of; Sucre, Bolivia, Plurinational State of",
-      "countries": [
-        "BO"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:DCEF3806B1",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "DCEF3806B1",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/DCEF3806B1",
-      "location": "Dominican Republic; Santo Domingo, Dominican Republic; Santiago de los Caballeros, Dominican Republic; San Pedro de Macorís, Dominican Republic; La Romana, Dominican Republic; San Cristóbal, Dominican Republic",
-      "countries": [
-        "DO"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:869B5E82AC",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "869B5E82AC",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/869B5E82AC",
-      "location": "Honduras; Tegucigalpa, Honduras; San Pedro Sula, Honduras; Choloma, Honduras; La Ceiba, Honduras; El Progreso, Honduras",
-      "countries": [
-        "HN"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:88040232BE",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "88040232BE",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/88040232BE",
-      "location": "Paraguay; Asunción, Paraguay; Ciudad del Este, Paraguay; San Lorenzo, Paraguay; Luque, Paraguay; Capiatá, Paraguay",
-      "countries": [
-        "PY"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:0E65F4FDCE",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "0E65F4FDCE",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/0E65F4FDCE",
-      "location": "Nicaragua; Managua, Nicaragua; León, Nicaragua; Masaya, Nicaragua; Matagalpa, Nicaragua; Chinandega, Nicaragua",
-      "countries": [
-        "NI"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:3828AE6AAE",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "3828AE6AAE",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/3828AE6AAE",
-      "location": "El Salvador; San Salvador, El Salvador; Santa Ana, El Salvador; San Miguel, El Salvador; Soyapango, El Salvador; Mejicanos, El Salvador",
-      "countries": [
-        "SV"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:21A0F352E2",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "21A0F352E2",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/21A0F352E2",
-      "location": "Costa Rica; San José, Costa Rica; Alajuela, Costa Rica; Cartago, Costa Rica; Heredia, Costa Rica",
-      "countries": [
-        "CR"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:7C0FDE533B",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "7C0FDE533B",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/7C0FDE533B",
-      "location": "Panama; Panama City, Panama; San Miguelito, Panama; Colón, Panama; David, Panama; La Chorrera, Panama",
-      "countries": [
-        "PA"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "166768e91e04",
-      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:7AD2BEB83A",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "7AD2BEB83A",
-      "title": "Graba videos POV desde casa - Freelance remoto",
-      "url": "https://apply.workable.com/j/7AD2BEB83A",
+      "url": "https://apply.workable.com/j/0FBFE3210C",
       "location": "Uruguay; Montevideo, Uruguay; Salto, Uruguay; Paysandú, Uruguay; Las Piedras, Uruguay; Rivera, Uruguay",
       "countries": [
         "UY"
@@ -3337,7 +2912,432 @@
       "remote": true,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:2E9EB92720",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "2E9EB92720",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/2E9EB92720",
+      "location": "Panama; Panama City, Panama; San Miguelito, Panama; Colón, Panama; David, Panama; La Chorrera, Panama",
+      "countries": [
+        "PA"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:822B4D5D83",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "822B4D5D83",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/822B4D5D83",
+      "location": "Costa Rica; San José, Costa Rica; Alajuela, Costa Rica; Cartago, Costa Rica; Heredia, Costa Rica",
+      "countries": [
+        "CR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:DE30F68EF8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "DE30F68EF8",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/DE30F68EF8",
+      "location": "El Salvador; San Salvador, El Salvador; Santa Ana, El Salvador; San Miguel, El Salvador; Soyapango, El Salvador; Mejicanos, El Salvador",
+      "countries": [
+        "SV"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:6A69553C05",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "6A69553C05",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/6A69553C05",
+      "location": "Nicaragua; Managua, Nicaragua; León, Nicaragua; Masaya, Nicaragua; Matagalpa, Nicaragua; Chinandega, Nicaragua",
+      "countries": [
+        "NI"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:8115365915",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8115365915",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/8115365915",
+      "location": "Paraguay; Asunción, Paraguay; Ciudad del Este, Paraguay; San Lorenzo, Paraguay; Luque, Paraguay; Capiatá, Paraguay",
+      "countries": [
+        "PY"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:22545A9F84",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "22545A9F84",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/22545A9F84",
+      "location": "Honduras; Tegucigalpa, Honduras; San Pedro Sula, Honduras; Choloma, Honduras; La Ceiba, Honduras; El Progreso, Honduras",
+      "countries": [
+        "HN"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:BF2CD59031",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "BF2CD59031",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/BF2CD59031",
+      "location": "Dominican Republic; Santo Domingo, Dominican Republic; Santiago de los Caballeros, Dominican Republic; San Pedro de Macorís, Dominican Republic; La Romana, Dominican Republic; San Cristóbal, Dominican Republic",
+      "countries": [
+        "DO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:9DEE2076C3",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9DEE2076C3",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/9DEE2076C3",
+      "location": "Bolivia, Plurinational State of; Santa Cruz de la Sierra, Bolivia, Plurinational State of; El Alto, Bolivia, Plurinational State of; La Paz, Bolivia, Plurinational State of; Cochabamba, Bolivia, Plurinational State of; Sucre, Bolivia, Plurinational State of",
+      "countries": [
+        "BO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:E08C439DDC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "E08C439DDC",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/E08C439DDC",
+      "location": "Guatemala; Guatemala City, Guatemala; Mixco, Guatemala; Villa Nueva, Guatemala; Quetzaltenango, Guatemala; Escuintla, Guatemala",
+      "countries": [
+        "GT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:BDF6074D65",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "BDF6074D65",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/BDF6074D65",
+      "location": "Ecuador; Guayaquil, Ecuador; Quito, Ecuador; Cuenca, Ecuador; Santo Domingo, Ecuador; Machala, Ecuador",
+      "countries": [
+        "EC"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:8FAD58352E",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8FAD58352E",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/8FAD58352E",
+      "location": "Chile; Santiago, Chile; Valparaíso, Chile; Concepción, Chile; Antofagasta, Chile; La Serena, Chile",
+      "countries": [
+        "CL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:BC08975422",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "BC08975422",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/BC08975422",
+      "location": "Venezuela, Bolivarian Republic of; Caracas, Venezuela, Bolivarian Republic of; Maracaibo, Venezuela, Bolivarian Republic of; Valencia, Venezuela, Bolivarian Republic of; Barquisimeto, Venezuela, Bolivarian Republic of; Maracay, Venezuela, Bolivarian Republic of",
+      "countries": [
+        "VE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:8DA41B10AE",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8DA41B10AE",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/8DA41B10AE",
+      "location": "Peru; Lima, Peru; Arequipa, Peru; Trujillo, Peru; Chiclayo, Peru; Piura, Peru",
+      "countries": [
+        "PE"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:54B5FAA574",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "54B5FAA574",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/54B5FAA574",
+      "location": "Spain; Madrid, Spain; Barcelona, Spain; València, Spain; Seville, Spain; Zaragoza, Spain",
+      "countries": [
+        "ES"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:3E767477BE",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3E767477BE",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/3E767477BE",
+      "location": "Argentina; Buenos Aires, Argentina; Córdoba, Argentina; Rosario, Argentina; Mendoza, Argentina; La Plata, Argentina",
+      "countries": [
+        "AR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:5311D474B0",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "5311D474B0",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/5311D474B0",
+      "location": "Colombia; Bogotá, Colombia; Medellín, Colombia; Cali, Colombia; Barranquilla, Colombia; Cartagena, Colombia",
+      "countries": [
+        "CO"
+      ],
+      "remote": true,
+      "open_to_colombia": true,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "166768e91e04",
+      "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:940DB2D435",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "940DB2D435",
+      "title": "Graba videos POV desde casa - Freelance remoto",
+      "url": "https://apply.workable.com/j/940DB2D435",
+      "location": "Mexico; Mexico City, Mexico; Guadalajara, Mexico; Monterrey, Mexico; Puebla, Mexico; Tijuana, Mexico",
+      "countries": [
+        "MX"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
       "family_id": "166768e91e04",
       "description_sha1": "b650fc10cede773d84062ce8f0105e82bf4f79b5",
       "min_years": null,
@@ -6549,20 +6549,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:960646E37D",
+      "key": "workable:toloka-ai:CCBF0EA36E",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "960646E37D",
+      "posting_id": "CCBF0EA36E",
       "title": "In-Person Research Session in Santa Clara",
-      "url": "https://apply.workable.com/j/960646E37D",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/CCBF0EA36E",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "4f8aae721b27",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -6574,20 +6574,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:86A8E9BC62",
+      "key": "workable:toloka-ai:D38079BE2A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "86A8E9BC62",
+      "posting_id": "D38079BE2A",
       "title": "In-Person Research Session in Santa Clara",
-      "url": "https://apply.workable.com/j/86A8E9BC62",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/D38079BE2A",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "4f8aae721b27",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -8974,20 +8974,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:E2DADBF617",
+      "key": "workable:toloka-ai:241F4F2AF5",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "E2DADBF617",
+      "posting_id": "241F4F2AF5",
       "title": "One Session, $110: Join Our In-Person Research Study",
-      "url": "https://apply.workable.com/j/E2DADBF617",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/241F4F2AF5",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "e10a54f3d3f9",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -8999,20 +8999,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0307727D46",
+      "key": "workable:toloka-ai:53D15EC1DA",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0307727D46",
+      "posting_id": "53D15EC1DA",
       "title": "One Session, $110: Join Our In-Person Research Study",
-      "url": "https://apply.workable.com/j/0307727D46",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/53D15EC1DA",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "e10a54f3d3f9",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9049,37 +9049,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:D42DA1B487",
+      "key": "workable:toloka-ai:7BB145DB7D",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "D42DA1B487",
+      "posting_id": "7BB145DB7D",
       "title": "One-Time Paid Research Session in Santa Clara Valley",
-      "url": "https://apply.workable.com/j/D42DA1B487",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "61968edab2a2",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:51EF158C6B",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "51EF158C6B",
-      "title": "One-Time Paid Research Session in Santa Clara Valley",
-      "url": "https://apply.workable.com/j/51EF158C6B",
+      "url": "https://apply.workable.com/j/7BB145DB7D",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -9087,7 +9062,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "61968edab2a2",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9099,12 +9074,62 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:4AD3693447",
+      "key": "workable:toloka-ai:E8819565E7",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "4AD3693447",
+      "posting_id": "E8819565E7",
+      "title": "One-Time Paid Research Session in Santa Clara Valley",
+      "url": "https://apply.workable.com/j/E8819565E7",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "61968edab2a2",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:6FC3E5FE1D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "6FC3E5FE1D",
       "title": "Paid Conversation Study: $110 for a Single 90-Minute Session",
-      "url": "https://apply.workable.com/j/4AD3693447",
+      "url": "https://apply.workable.com/j/6FC3E5FE1D",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "7984ac8faa4a",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:AD41B572EE",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "AD41B572EE",
+      "title": "Paid Conversation Study: $110 for a Single 90-Minute Session",
+      "url": "https://apply.workable.com/j/AD41B572EE",
       "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
@@ -9112,7 +9137,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-03",
+      "published": "2026-12-20",
       "family_id": "7984ac8faa4a",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9124,12 +9149,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C29F6E0B41",
+      "key": "workable:toloka-ai:B646564721",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C29F6E0B41",
+      "posting_id": "B646564721",
       "title": "Paid Conversation Study: $110 for a Single 90-Minute Session",
-      "url": "https://apply.workable.com/j/C29F6E0B41",
+      "url": "https://apply.workable.com/j/B646564721",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "7984ac8faa4a",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:3CBC4EE1FF",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3CBC4EE1FF",
+      "title": "Paid Conversation Study: Single 90-Minute Session",
+      "url": "https://apply.workable.com/j/3CBC4EE1FF",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -9137,57 +9187,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "7984ac8faa4a",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:CCC5E4C658",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "CCC5E4C658",
-      "title": "Paid Conversation Study: $110 for a Single 90-Minute Session",
-      "url": "https://apply.workable.com/j/CCC5E4C658",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-12",
-      "family_id": "7984ac8faa4a",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:FB181E88F8",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "FB181E88F8",
-      "title": "Paid Conversation Study: Single 90-Minute Session",
-      "url": "https://apply.workable.com/j/FB181E88F8",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6a7aef7c2e82",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9199,20 +9199,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:399C28E51E",
+      "key": "workable:toloka-ai:CA7B2F0B82",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "399C28E51E",
+      "posting_id": "CA7B2F0B82",
       "title": "Paid Conversation Study: Single 90-Minute Session",
-      "url": "https://apply.workable.com/j/399C28E51E",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/CA7B2F0B82",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6a7aef7c2e82",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9249,37 +9249,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:84EE00EA6A",
+      "key": "workable:toloka-ai:F9AC0D50DC",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "84EE00EA6A",
+      "posting_id": "F9AC0D50DC",
       "title": "Paid Focus Group in Santa Clara: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/84EE00EA6A",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "6cc2cf1f18f5",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:27EF6274E7",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "27EF6274E7",
-      "title": "Paid Focus Group in Santa Clara: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/27EF6274E7",
+      "url": "https://apply.workable.com/j/F9AC0D50DC",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -9287,7 +9262,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6cc2cf1f18f5",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9299,12 +9274,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:82B586B273",
+      "key": "workable:toloka-ai:117EB9A38B",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "82B586B273",
-      "title": "Paid Group Discussion Study: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/82B586B273",
+      "posting_id": "117EB9A38B",
+      "title": "Paid Focus Group in Santa Clara: $110 for 90 Minutes",
+      "url": "https://apply.workable.com/j/117EB9A38B",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -9312,7 +9287,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "6cc2cf1f18f5",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:8A3FD8F053",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8A3FD8F053",
+      "title": "Paid Group Discussion Study: $110 for 90 Minutes",
+      "url": "https://apply.workable.com/j/8A3FD8F053",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "6d9a80cb6576",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9324,20 +9324,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:CA8AA9CDEB",
+      "key": "workable:toloka-ai:ACC6D84657",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "CA8AA9CDEB",
+      "posting_id": "ACC6D84657",
       "title": "Paid Group Discussion Study: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/CA8AA9CDEB",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/ACC6D84657",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "6d9a80cb6576",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9374,20 +9374,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:952DBE7EF4",
+      "key": "workable:toloka-ai:214A72F56A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "952DBE7EF4",
+      "posting_id": "214A72F56A",
       "title": "Paid In-Person Group Conversation Study: $110",
-      "url": "https://apply.workable.com/j/952DBE7EF4",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/214A72F56A",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "30315f232fa4",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9399,20 +9399,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:47607B8BAF",
+      "key": "workable:toloka-ai:60751CE126",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "47607B8BAF",
+      "posting_id": "60751CE126",
       "title": "Paid In-Person Group Conversation Study: $110",
-      "url": "https://apply.workable.com/j/47607B8BAF",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/60751CE126",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "30315f232fa4",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9778,20 +9778,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:E0CB5B55C0",
+      "key": "workable:toloka-ai:774F3AD2D1",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "E0CB5B55C0",
+      "posting_id": "774F3AD2D1",
       "title": "Paid Research Study in South Bay: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/E0CB5B55C0",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/774F3AD2D1",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "0f01b53def3d",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9803,20 +9803,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:2FEBDB2F3A",
+      "key": "workable:toloka-ai:E9AC5EA971",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "2FEBDB2F3A",
+      "posting_id": "E9AC5EA971",
       "title": "Paid Research Study in South Bay: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/2FEBDB2F3A",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/E9AC5EA971",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "0f01b53def3d",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9878,37 +9878,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C7385D05F9",
+      "key": "workable:toloka-ai:F568A80291",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C7385D05F9",
+      "posting_id": "F568A80291",
       "title": "Paid Research Study: $110 for a 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/C7385D05F9",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "5d9746c217fe",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:A3AA052741",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "A3AA052741",
-      "title": "Paid Research Study: $110 for a 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/A3AA052741",
+      "url": "https://apply.workable.com/j/F568A80291",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -9916,7 +9891,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "5d9746c217fe",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9928,12 +9903,62 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:DAB464FA94",
+      "key": "workable:toloka-ai:389852FA6A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "DAB464FA94",
+      "posting_id": "389852FA6A",
+      "title": "Paid Research Study: $110 for a 90-Minute In-Person Session",
+      "url": "https://apply.workable.com/j/389852FA6A",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "5d9746c217fe",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:3F94B3F0E0",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3F94B3F0E0",
       "title": "Paid Research Study: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/DAB464FA94",
+      "url": "https://apply.workable.com/j/3F94B3F0E0",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "fff922d16531",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:236203E4F4",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "236203E4F4",
+      "title": "Paid Research Study: One 90-Minute In-Person Session",
+      "url": "https://apply.workable.com/j/236203E4F4",
       "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
@@ -9941,7 +9966,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-03",
+      "published": "2026-12-20",
       "family_id": "fff922d16531",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -9953,12 +9978,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:0BB2915871",
+      "key": "workable:toloka-ai:64B5204CFA",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0BB2915871",
+      "posting_id": "64B5204CFA",
       "title": "Paid Research Study: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/0BB2915871",
+      "url": "https://apply.workable.com/j/64B5204CFA",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "fff922d16531",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:B052C9D7FC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B052C9D7FC",
+      "title": "Paid Research Study: One Visit, No Preparation Needed",
+      "url": "https://apply.workable.com/j/B052C9D7FC",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -9966,57 +10016,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "fff922d16531",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:1A7DF2FCA4",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "1A7DF2FCA4",
-      "title": "Paid Research Study: One 90-Minute In-Person Session",
-      "url": "https://apply.workable.com/j/1A7DF2FCA4",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-12",
-      "family_id": "fff922d16531",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:1403B00084",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "1403B00084",
-      "title": "Paid Research Study: One Visit, No Preparation Needed",
-      "url": "https://apply.workable.com/j/1403B00084",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "84f379b0bcca",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10028,20 +10028,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:49125935B2",
+      "key": "workable:toloka-ai:1507E1ED32",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "49125935B2",
+      "posting_id": "1507E1ED32",
       "title": "Paid Research Study: One Visit, No Preparation Needed",
-      "url": "https://apply.workable.com/j/49125935B2",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/1507E1ED32",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "84f379b0bcca",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10278,37 +10278,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:BD35EE9EE2",
+      "key": "workable:toloka-ai:CCE994870E",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "BD35EE9EE2",
+      "posting_id": "CCE994870E",
       "title": "Paid Study, Real Conversations: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/BD35EE9EE2",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "0aadeb659587",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:EFC729F481",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "EFC729F481",
-      "title": "Paid Study, Real Conversations: $110 for 90 Minutes",
-      "url": "https://apply.workable.com/j/EFC729F481",
+      "url": "https://apply.workable.com/j/CCE994870E",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -10316,7 +10291,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "0aadeb659587",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10328,12 +10303,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C6816DFD75",
+      "key": "workable:toloka-ai:B0FB3B0A75",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C6816DFD75",
-      "title": "Paid Study, Real Conversations: 90 Minutes",
-      "url": "https://apply.workable.com/j/C6816DFD75",
+      "posting_id": "B0FB3B0A75",
+      "title": "Paid Study, Real Conversations: $110 for 90 Minutes",
+      "url": "https://apply.workable.com/j/B0FB3B0A75",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -10341,7 +10316,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "0aadeb659587",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:8006D91ABF",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8006D91ABF",
+      "title": "Paid Study, Real Conversations: 90 Minutes",
+      "url": "https://apply.workable.com/j/8006D91ABF",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "fe29c6fb86ae",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10353,20 +10353,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:AB736F5FF0",
+      "key": "workable:toloka-ai:2EA7D831B8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "AB736F5FF0",
+      "posting_id": "2EA7D831B8",
       "title": "Paid Study, Real Conversations: 90 Minutes",
-      "url": "https://apply.workable.com/j/AB736F5FF0",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/2EA7D831B8",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "fe29c6fb86ae",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10511,37 +10511,12 @@
       }
     },
     {
-      "key": "workable:toloka-ai:6174F23EC5",
+      "key": "workable:toloka-ai:81A18EC4E6",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "6174F23EC5",
+      "posting_id": "81A18EC4E6",
       "title": "Quick and Simple: $110 for a 90-Minute Conversation Study",
-      "url": "https://apply.workable.com/j/6174F23EC5",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "8d1c5ea342ca",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:AB5850839C",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "AB5850839C",
-      "title": "Quick and Simple: $110 for a 90-Minute Conversation Study",
-      "url": "https://apply.workable.com/j/AB5850839C",
+      "url": "https://apply.workable.com/j/81A18EC4E6",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -10549,7 +10524,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "8d1c5ea342ca",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10561,12 +10536,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:F29714A320",
+      "key": "workable:toloka-ai:D844AB56B4",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "F29714A320",
-      "title": "Quick and Simple: Paid 90-Minute Conversation Study",
-      "url": "https://apply.workable.com/j/F29714A320",
+      "posting_id": "D844AB56B4",
+      "title": "Quick and Simple: $110 for a 90-Minute Conversation Study",
+      "url": "https://apply.workable.com/j/D844AB56B4",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -10574,7 +10549,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "8d1c5ea342ca",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:64E13BF0D5",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "64E13BF0D5",
+      "title": "Quick and Simple: Paid 90-Minute Conversation Study",
+      "url": "https://apply.workable.com/j/64E13BF0D5",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "5826a6a5f325",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -10586,20 +10586,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:96BF4CC1FC",
+      "key": "workable:toloka-ai:1641642464",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "96BF4CC1FC",
+      "posting_id": "1641642464",
       "title": "Quick and Simple: Paid 90-Minute Conversation Study",
-      "url": "https://apply.workable.com/j/96BF4CC1FC",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/1641642464",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "5826a6a5f325",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -11612,6 +11612,122 @@
       "location": "Portugal; Lisbon, Portugal; Porto, Portugal; Braga, Portugal; Coimbra, Portugal; Funchal, Portugal",
       "countries": [
         "PT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:4DA1E011AB",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "4DA1E011AB",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/4DA1E011AB",
+      "location": "Romania; Bucharest, Romania; Cluj-Napoca, Romania; Timișoara, Romania; Iași, Romania; Constanța, Romania",
+      "countries": [
+        "RO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:F6A2638DD1",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "F6A2638DD1",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/F6A2638DD1",
+      "location": "Poland; Warsaw, Poland; Kraków, Poland; Wrocław, Poland; Łódź, Poland; Poznań, Poland",
+      "countries": [
+        "PL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:08C2265BB6",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "08C2265BB6",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/08C2265BB6",
+      "location": "Spain; Madrid, Spain; Barcelona, Spain; València, Spain; Seville, Spain; Zaragoza, Spain",
+      "countries": [
+        "ES"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "4c42019af0c8",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:9D9AEA1DF3",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9D9AEA1DF3",
+      "title": "Record First-Person Videos of Everyday Tasks",
+      "url": "https://apply.workable.com/j/9D9AEA1DF3",
+      "location": "Italy; Rome, Italy; Milan, Italy; Naples, Italy; Turin, Italy; Palermo, Italy",
+      "countries": [
+        "IT"
       ],
       "remote": true,
       "open_to_colombia": false,
@@ -14507,37 +14623,548 @@
       }
     },
     {
-      "key": "workable:toloka-ai:69DC332628",
+      "key": "workable:toloka-ai:8D798DD7E5",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "69DC332628",
-      "title": "Research Participants Needed: $110 for One 90-Minute Session",
-      "url": "https://apply.workable.com/j/69DC332628",
-      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
+      "posting_id": "8D798DD7E5",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/8D798DD7E5",
+      "location": "Antigua and Barbuda; Bahamas; Barbados; Saint Kitts and Nevis; Saint Lucia; Saint Vincent and the Grenadines",
       "countries": [
-        "US"
+        "AG",
+        "BB",
+        "BS",
+        "KN",
+        "LC",
+        "VC"
       ],
-      "remote": false,
+      "remote": true,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-03",
-      "family_id": "66ea2010c4d7",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
       "min_years": null,
-      "english_level": null,
+      "english_level": "fluent",
       "pay_usd_hour_max": null,
       "pay_usd_year_max": null,
       "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
     },
     {
-      "key": "workable:toloka-ai:0195F8D2A6",
+      "key": "workable:toloka-ai:0FF2D0CC0F",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "0195F8D2A6",
+      "posting_id": "0FF2D0CC0F",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/0FF2D0CC0F",
+      "location": "Guatemala; Guatemala City, Guatemala; Mixco, Guatemala; Villa Nueva, Guatemala; Quetzaltenango, Guatemala; Escuintla, Guatemala",
+      "countries": [
+        "GT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:070B3DB0AA",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "070B3DB0AA",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/070B3DB0AA",
+      "location": "Chile; Santiago, Chile; Valparaíso, Chile; Concepción, Chile; Antofagasta, Chile; La Serena, Chile",
+      "countries": [
+        "CL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:7DBBB851C9",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "7DBBB851C9",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/7DBBB851C9",
+      "location": "Mexico; Guadalajara, Mexico; Monterrey, Mexico; Puebla, Mexico; Tijuana, Mexico",
+      "countries": [
+        "MX"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:BDD9ECCFB6",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "BDD9ECCFB6",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/BDD9ECCFB6",
+      "location": "Albania; Bosnia and Herzegovina; Montenegro; North Macedonia; Moldova",
+      "countries": [
+        "AL",
+        "BA",
+        "MD",
+        "ME",
+        "MK"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:F3D2220DC0",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "F3D2220DC0",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/F3D2220DC0",
+      "location": "Estonia; Latvia; Lithuania; Slovenia; Cyprus; Malta",
+      "countries": [
+        "CY",
+        "EE",
+        "LT",
+        "LV",
+        "MT",
+        "SI"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:CD3FEAF0F9",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "CD3FEAF0F9",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/CD3FEAF0F9",
+      "location": "Croatia; Zagreb, Croatia; Split, Croatia; Rijeka, Croatia; Osijek, Croatia; Zadar, Croatia",
+      "countries": [
+        "HR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:71DA1DB5A6",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "71DA1DB5A6",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/71DA1DB5A6",
+      "location": "Slovakia; Bratislava, Slovakia; Košice, Slovakia; Prešov, Slovakia; Žilina, Slovakia; Nitra, Slovakia",
+      "countries": [
+        "SK"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:869AF36757",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "869AF36757",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/869AF36757",
+      "location": "Serbia; Belgrade, Serbia; Novi Sad, Serbia; Niš, Serbia; Kragujevac, Serbia; Subotica, Serbia",
+      "countries": [
+        "RS"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:2D47775576",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "2D47775576",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/2D47775576",
+      "location": "Bulgaria; Sofia, Bulgaria; Plovdiv, Bulgaria; Varna, Bulgaria; Burgas, Bulgaria; Ruse, Bulgaria",
+      "countries": [
+        "BG"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:38A3F15712",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "38A3F15712",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/38A3F15712",
+      "location": "Hungary; Budapest, Hungary; Debrecen, Hungary; Szeged, Hungary; Miskolc, Hungary; Pécs, Hungary",
+      "countries": [
+        "HU"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:F659B395CA",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "F659B395CA",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/F659B395CA",
+      "location": "Czechia; Prague, Czechia; Brno, Czechia; Ostrava, Czechia; Plzeň, Czechia; Liberec, Czechia",
+      "countries": [
+        "CZ"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:26E6170E49",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "26E6170E49",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/26E6170E49",
+      "location": "Greece; Athens, Greece; Thessaloniki, Greece; Patras, Greece; Heraklion, Greece; Larissa, Greece",
+      "countries": [
+        "GR"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:B6A7D2F734",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B6A7D2F734",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/B6A7D2F734",
+      "location": "Portugal; Lisbon, Portugal; Porto, Portugal; Braga, Portugal; Coimbra, Portugal; Funchal, Portugal",
+      "countries": [
+        "PT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:2F0A7B8521",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "2F0A7B8521",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/2F0A7B8521",
+      "location": "Romania; Bucharest, Romania; Cluj-Napoca, Romania; Timișoara, Romania; Iași, Romania; Constanța, Romania",
+      "countries": [
+        "RO"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:951FA4F9C7",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "951FA4F9C7",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/951FA4F9C7",
+      "location": "Poland; Warsaw, Poland; Kraków, Poland; Wrocław, Poland; Łódź, Poland; Poznań, Poland",
+      "countries": [
+        "PL"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:7BA3A45052",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "7BA3A45052",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/7BA3A45052",
+      "location": "Spain; Madrid, Spain; Barcelona, Spain; València, Spain; Seville, Spain; Zaragoza, Spain",
+      "countries": [
+        "ES"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:3BAB7F2E0D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3BAB7F2E0D",
+      "title": "Remote POV video recording, choose your own hours",
+      "url": "https://apply.workable.com/j/3BAB7F2E0D",
+      "location": "Italy; Rome, Italy; Milan, Italy; Naples, Italy; Turin, Italy; Palermo, Italy",
+      "countries": [
+        "IT"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-19",
+      "family_id": "42d5fa2b7783",
+      "description_sha1": "8ef2ca1c8ccb1de023ffff1cf9187ab05dfeedb6",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "english_level": "Fluent English or Spanish and the ability to describe your actions in full sentences."
+      },
+      "extracted_by": {
+        "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:6D40EDA22B",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "6D40EDA22B",
       "title": "Research Participants Needed: $110 for One 90-Minute Session",
-      "url": "https://apply.workable.com/j/0195F8D2A6",
+      "url": "https://apply.workable.com/j/6D40EDA22B",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -14545,7 +15172,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "66ea2010c4d7",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -14557,20 +15184,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:DD576E4E3E",
+      "key": "workable:toloka-ai:30B5B158E9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "DD576E4E3E",
+      "posting_id": "30B5B158E9",
       "title": "Research Participants Needed: $110 for One 90-Minute Session",
-      "url": "https://apply.workable.com/j/DD576E4E3E",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/30B5B158E9",
+      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "66ea2010c4d7",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -14582,12 +15209,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C9739796F9",
+      "key": "workable:toloka-ai:ECF125AC60",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C9739796F9",
-      "title": "Research Participants Needed: One 90-Minute Session",
-      "url": "https://apply.workable.com/j/C9739796F9",
+      "posting_id": "ECF125AC60",
+      "title": "Research Participants Needed: $110 for One 90-Minute Session",
+      "url": "https://apply.workable.com/j/ECF125AC60",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -14595,7 +15222,32 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
+      "family_id": "66ea2010c4d7",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:95708D78B3",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "95708D78B3",
+      "title": "Research Participants Needed: One 90-Minute Session",
+      "url": "https://apply.workable.com/j/95708D78B3",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
       "family_id": "43e98899ef5b",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -14607,20 +15259,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:626C39970C",
+      "key": "workable:toloka-ai:280ACC99A2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "626C39970C",
+      "posting_id": "280ACC99A2",
       "title": "Research Participants Needed: One 90-Minute Session",
-      "url": "https://apply.workable.com/j/626C39970C",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/280ACC99A2",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "43e98899ef5b",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -14632,37 +15284,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:542DEAF07A",
+      "key": "workable:toloka-ai:2689064792",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "542DEAF07A",
+      "posting_id": "2689064792",
       "title": "Research Participants Wanted in South Bay: $110",
-      "url": "https://apply.workable.com/j/542DEAF07A",
-      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-03",
-      "family_id": "69644212dd4d",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:174D17CC09",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "174D17CC09",
-      "title": "Research Participants Wanted in South Bay: $110",
-      "url": "https://apply.workable.com/j/174D17CC09",
+      "url": "https://apply.workable.com/j/2689064792",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -14670,7 +15297,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "69644212dd4d",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -14682,12 +15309,37 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:365A335D0C",
+      "key": "workable:toloka-ai:D451505D3A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "365A335D0C",
+      "posting_id": "D451505D3A",
       "title": "Research Participants Wanted in South Bay: $110",
-      "url": "https://apply.workable.com/j/365A335D0C",
+      "url": "https://apply.workable.com/j/D451505D3A",
+      "location": "San Mateo, United States; Union City, United States; Hayward, United States; San Francisco, United States; Oakland, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "69644212dd4d",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:3E18803CEC",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3E18803CEC",
+      "title": "Research Participants Wanted in South Bay: $110",
+      "url": "https://apply.workable.com/j/3E18803CEC",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -14695,7 +15347,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-12",
+      "published": "2026-12-20",
       "family_id": "69644212dd4d",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15007,20 +15659,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:55A37AAE9E",
+      "key": "workable:toloka-ai:37D93065CE",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "55A37AAE9E",
+      "posting_id": "37D93065CE",
       "title": "Side Income: $110 for One In-Person Study Session (South Bay)",
-      "url": "https://apply.workable.com/j/55A37AAE9E",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/37D93065CE",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "3edfc89766e6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15032,20 +15684,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:5287D56820",
+      "key": "workable:toloka-ai:E6C2A04C50",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "5287D56820",
+      "posting_id": "E6C2A04C50",
       "title": "Side Income: $110 for One In-Person Study Session (South Bay)",
-      "url": "https://apply.workable.com/j/5287D56820",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/E6C2A04C50",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "3edfc89766e6",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15057,20 +15709,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:6A9150BA97",
+      "key": "workable:toloka-ai:F6C69AF578",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "6A9150BA97",
+      "posting_id": "F6C69AF578",
       "title": "Small-Group Conversation Study: $110 for One Visit",
-      "url": "https://apply.workable.com/j/6A9150BA97",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/F6C69AF578",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "95b768a6e131",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15082,20 +15734,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:55E8145D9F",
+      "key": "workable:toloka-ai:66BE550265",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "55E8145D9F",
+      "posting_id": "66BE550265",
       "title": "Small-Group Conversation Study: $110 for One Visit",
-      "url": "https://apply.workable.com/j/55E8145D9F",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/66BE550265",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "95b768a6e131",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15107,37 +15759,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:8EFE38D877",
+      "key": "workable:toloka-ai:8288868D10",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "8EFE38D877",
+      "posting_id": "8288868D10",
       "title": "Spend 90 Minutes With Us, Get Paid for Your Time",
-      "url": "https://apply.workable.com/j/8EFE38D877",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "f7868fd73bb1",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:D06BED3274",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "D06BED3274",
-      "title": "Spend 90 Minutes With Us, Get Paid for Your Time",
-      "url": "https://apply.workable.com/j/D06BED3274",
+      "url": "https://apply.workable.com/j/8288868D10",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -15145,7 +15772,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "f7868fd73bb1",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15157,20 +15784,45 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:BDAE5A4908",
+      "key": "workable:toloka-ai:8D917A759A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "BDAE5A4908",
+      "posting_id": "8D917A759A",
+      "title": "Spend 90 Minutes With Us, Get Paid for Your Time",
+      "url": "https://apply.workable.com/j/8D917A759A",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "f7868fd73bb1",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:B4BD097382",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B4BD097382",
       "title": "Spend 90 Minutes With Us, Walk Away With $110",
-      "url": "https://apply.workable.com/j/BDAE5A4908",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/B4BD097382",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "3a5e4f8edbd3",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15182,20 +15834,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:D4AABCBA2F",
+      "key": "workable:toloka-ai:0D592B09E2",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "D4AABCBA2F",
+      "posting_id": "0D592B09E2",
       "title": "Spend 90 Minutes With Us, Walk Away With $110",
-      "url": "https://apply.workable.com/j/D4AABCBA2F",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/0D592B09E2",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "3a5e4f8edbd3",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15407,20 +16059,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:DCF0BE14B4",
+      "key": "workable:toloka-ai:14B850EB50",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "DCF0BE14B4",
+      "posting_id": "14B850EB50",
       "title": "Take Part in a Paid 90-Minute In-Person Study",
-      "url": "https://apply.workable.com/j/DCF0BE14B4",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/14B850EB50",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "40135d067ae5",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15432,20 +16084,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:C4A11449C3",
+      "key": "workable:toloka-ai:52946CFA81",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "C4A11449C3",
+      "posting_id": "52946CFA81",
       "title": "Take Part in a Paid 90-Minute In-Person Study",
-      "url": "https://apply.workable.com/j/C4A11449C3",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/52946CFA81",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "40135d067ae5",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15457,37 +16109,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:6FD72C1228",
+      "key": "workable:toloka-ai:7FAC0EBA48",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "6FD72C1228",
+      "posting_id": "7FAC0EBA48",
       "title": "Take Part in a Paid In-Person Research Study: One Session",
-      "url": "https://apply.workable.com/j/6FD72C1228",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": false,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-11",
-      "family_id": "17ff33c3b031",
-      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:70A65DE7DE",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "70A65DE7DE",
-      "title": "Take Part in a Paid In-Person Research Study: One Session",
-      "url": "https://apply.workable.com/j/70A65DE7DE",
+      "url": "https://apply.workable.com/j/7FAC0EBA48",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -15495,7 +16122,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "17ff33c3b031",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15507,20 +16134,45 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:B0B26D1E26",
+      "key": "workable:toloka-ai:12DCB2B989",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "B0B26D1E26",
+      "posting_id": "12DCB2B989",
+      "title": "Take Part in a Paid In-Person Research Study: One Session",
+      "url": "https://apply.workable.com/j/12DCB2B989",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": false,
+      "open_to_colombia": false,
+      "employment_type": "Part-time",
+      "published": "2026-12-20",
+      "family_id": "17ff33c3b031",
+      "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:0F41A4C0E4",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "0F41A4C0E4",
       "title": "Talk About Everyday Topics, Earn $110 in 90 Minutes",
-      "url": "https://apply.workable.com/j/B0B26D1E26",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/0F41A4C0E4",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "ee0781707895",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -15532,20 +16184,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:75339E8E44",
+      "key": "workable:toloka-ai:D15B93AAE9",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "75339E8E44",
+      "posting_id": "D15B93AAE9",
       "title": "Talk About Everyday Topics, Earn $110 in 90 Minutes",
-      "url": "https://apply.workable.com/j/75339E8E44",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/D15B93AAE9",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "ee0781707895",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -16807,12 +17459,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:7EBE033395",
+      "key": "workable:toloka-ai:C016282519",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "7EBE033395",
+      "posting_id": "C016282519",
       "title": "Weekday Paid Focus Group - $110, Santa Clara",
-      "url": "https://apply.workable.com/j/7EBE033395",
+      "url": "https://apply.workable.com/j/C016282519",
       "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
@@ -16820,7 +17472,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "811fb3d2d124",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -16882,20 +17534,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:68CD1501DB",
+      "key": "workable:toloka-ai:FE9B5FE081",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "68CD1501DB",
+      "posting_id": "FE9B5FE081",
       "title": "Your Voice Matters: $110 for a 90-Minute Research Session",
-      "url": "https://apply.workable.com/j/68CD1501DB",
-      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
+      "url": "https://apply.workable.com/j/FE9B5FE081",
+      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "94988cac68b4",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -16907,20 +17559,20 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:B01D2B385E",
+      "key": "workable:toloka-ai:8D680A80B8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "B01D2B385E",
+      "posting_id": "8D680A80B8",
       "title": "Your Voice Matters: $110 for a 90-Minute Research Session",
-      "url": "https://apply.workable.com/j/B01D2B385E",
-      "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
+      "url": "https://apply.workable.com/j/8D680A80B8",
+      "location": "San Jose, United States; Santa Clara, United States; Sunnyvale, United States; Cupertino, United States; Mountain View, United States",
       "countries": [
         "US"
       ],
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "94988cac68b4",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -16957,12 +17609,12 @@
       "extracted_by": {}
     },
     {
-      "key": "workable:toloka-ai:B1335AB1D0",
+      "key": "workable:toloka-ai:01F6EEC2B8",
       "source": "workable",
       "company": "Mindrift (Toloka)",
-      "posting_id": "B1335AB1D0",
+      "posting_id": "01F6EEC2B8",
       "title": "Your Voice Matters: Paid 90-Minute Research Session",
-      "url": "https://apply.workable.com/j/B1335AB1D0",
+      "url": "https://apply.workable.com/j/01F6EEC2B8",
       "location": "Campbell, United States; Milpitas, United States; Palo Alto, United States; Fremont, United States; Redwood City, United States",
       "countries": [
         "US"
@@ -16970,7 +17622,7 @@
       "remote": false,
       "open_to_colombia": false,
       "employment_type": "Part-time",
-      "published": "2026-12-11",
+      "published": "2026-12-20",
       "family_id": "9526742e9e76",
       "description_sha1": "2cb47bfecf00c715d6865b3f81366965975128fa",
       "min_years": null,
@@ -18682,7 +19334,7 @@
       "employment_type": null,
       "published": "2026-02-23",
       "family_id": "f0cf1b2aac46",
-      "description_sha1": "6f2acfad6348ac9b553aec80d4ac4291dbee3574",
+      "description_sha1": "2c4757d30924d83e5699426bca522ab3bda89ae7",
       "min_years": 2,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -19028,6 +19680,35 @@
       }
     },
     {
+      "key": "greenhouse:scaleai:4650514005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4650514005",
+      "title": "Product Manager of AI Applications, Global Public Sector",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4650514005",
+      "location": "Riyadh, Saudi Arabia",
+      "countries": [
+        "SA"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-01-16",
+      "family_id": "c9edd589ac8c",
+      "description_sha1": "9f637524a608d1e7c851066844decc08e55720e4",
+      "min_years": 4,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "min_years": "4+ years of experience building products with specific experience within the last 1-2 years building AI-powered products"
+      },
+      "extracted_by": {
+        "min_years": "rules"
+      }
+    },
+    {
       "key": "greenhouse:scaleai:4589749005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -19045,35 +19726,6 @@
       "published": "2025-09-03",
       "family_id": "c9edd589ac8c",
       "description_sha1": "ff57a60e7ec9690f550d104a2964170db68756ad",
-      "min_years": 4,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {
-        "min_years": "4+ years of experience building products with specific experience within the last 1-2 years building AI-powered products"
-      },
-      "extracted_by": {
-        "min_years": "rules"
-      }
-    },
-    {
-      "key": "greenhouse:scaleai:4650514005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4650514005",
-      "title": "Product Manager of AI Applications, Global Public Sector",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4650514005",
-      "location": "Riyadh, Saudi Arabia",
-      "countries": [
-        "SA"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-01-16",
-      "family_id": "c9edd589ac8c",
-      "description_sha1": "9f637524a608d1e7c851066844decc08e55720e4",
       "min_years": 4,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -19359,6 +20011,29 @@
       "extracted_by": {}
     },
     {
+      "key": "greenhouse:scaleai:4751149005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4751149005",
+      "title": "Senior Applied AI Engineer",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+      "location": "Kuwait City, Kuwait",
+      "countries": [],
+      "remote": null,
+      "open_to_colombia": null,
+      "employment_type": null,
+      "published": "2026-11-10",
+      "family_id": "1e834e83225e",
+      "description_sha1": "f6a4ecdbe3f79d31dad7ce84bbecb70a19e02a32",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
       "key": "greenhouse:scaleai:4751081005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -19375,29 +20050,6 @@
       "published": "2026-11-04",
       "family_id": "1e834e83225e",
       "description_sha1": "dd9673b63baa987e2d324e51bf7ddaf0ed484031",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "greenhouse:scaleai:4751149005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4751149005",
-      "title": "Senior Applied AI Engineer",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
-      "location": "Kuwait City, Kuwait",
-      "countries": [],
-      "remote": null,
-      "open_to_colombia": null,
-      "employment_type": null,
-      "published": "2026-11-10",
-      "family_id": "1e834e83225e",
-      "description_sha1": "f6a4ecdbe3f79d31dad7ce84bbecb70a19e02a32",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -19826,31 +20478,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4721008005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4721008005",
-      "title": "Senior Product Design Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4721008005",
-      "location": "New York, NY",
-      "countries": [
-        "US"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-08-06",
-      "family_id": "956946efd858",
-      "description_sha1": "0e8df71d968769e1075ffcb9d2feb25d269af60a",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4729620005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -19867,6 +20494,31 @@
       "published": "2026-09-03",
       "family_id": "956946efd858",
       "description_sha1": "0db62cdd8004d0d2cb62e4248347767e5d8d77f9",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4721008005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4721008005",
+      "title": "Senior Product Design Manager, Enterprise",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4721008005",
+      "location": "New York, NY",
+      "countries": [
+        "US"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-08-06",
+      "family_id": "956946efd858",
+      "description_sha1": "0e8df71d968769e1075ffcb9d2feb25d269af60a",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -20136,7 +20788,7 @@
       "employment_type": null,
       "published": "2025-01-07",
       "family_id": "b550c122efdb",
-      "description_sha1": "441b07d06d94a3a422427feaf93c053307c334b6",
+      "description_sha1": "1f123d0a71b1377c252ca8d9f509c9eb5302048b",
       "min_years": 4,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -22458,35 +23110,6 @@
       }
     },
     {
-      "key": "greenhouse:invisibletech:4984239101",
-      "source": "greenhouse",
-      "company": "Invisible Technologies",
-      "posting_id": "4984239101",
-      "title": "Senior Software Engineer (Forward Deployed)",
-      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
-      "location": "London - Hybrid",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-23",
-      "family_id": "62f469fc2db1",
-      "description_sha1": "397e583e6ee8a73721696168e607c2fd46e96017",
-      "min_years": 6,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {
-        "min_years": "6+ years of software engineering experience, including significant time spent building data, ML, or backend systems"
-      },
-      "extracted_by": {
-        "min_years": "rules"
-      }
-    },
-    {
       "key": "greenhouse:invisibletech:4697590101",
       "source": "greenhouse",
       "company": "Invisible Technologies",
@@ -22518,6 +23141,35 @@
       }
     },
     {
+      "key": "greenhouse:invisibletech:4984239101",
+      "source": "greenhouse",
+      "company": "Invisible Technologies",
+      "posting_id": "4984239101",
+      "title": "Senior Software Engineer (Forward Deployed)",
+      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
+      "location": "London - Hybrid",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-23",
+      "family_id": "62f469fc2db1",
+      "description_sha1": "397e583e6ee8a73721696168e607c2fd46e96017",
+      "min_years": 6,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "min_years": "6+ years of software engineering experience, including significant time spent building data, ML, or backend systems"
+      },
+      "extracted_by": {
+        "min_years": "rules"
+      }
+    },
+    {
       "key": "greenhouse:invisibletech:4987597101",
       "source": "greenhouse",
       "company": "Invisible Technologies",
@@ -22535,31 +23187,6 @@
       "published": "2026-09-25",
       "family_id": "c13a74ebff70",
       "description_sha1": "e05d6f49bd97c9a80b9f0eca03ad62854638efc0",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "greenhouse:invisibletech:4979550101",
-      "source": "greenhouse",
-      "company": "Invisible Technologies",
-      "posting_id": "4979550101",
-      "title": "Software Engineer (Forward Deployed)",
-      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
-      "location": "London - Hybrid",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-17",
-      "family_id": "ee57f8c54ce7",
-      "description_sha1": "372c70ef42eecb1e77b681b0d219360743871211",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -22596,6 +23223,31 @@
       "extracted_by": {
         "pay_usd_year_max": "rules"
       }
+    },
+    {
+      "key": "greenhouse:invisibletech:4979550101",
+      "source": "greenhouse",
+      "company": "Invisible Technologies",
+      "posting_id": "4979550101",
+      "title": "Software Engineer (Forward Deployed)",
+      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
+      "location": "London - Hybrid",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-17",
+      "family_id": "ee57f8c54ce7",
+      "description_sha1": "372c70ef42eecb1e77b681b0d219360743871211",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
     },
     {
       "key": "greenhouse:invisibletech:5010247101",
