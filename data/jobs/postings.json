@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:11:59+00:00",
+  "generated_at": "2026-12-21T20:17:49+00:00",
   "boards": [
     "workable:toloka-ai",
     "workable:huggingface",
@@ -1666,6 +1666,468 @@
       "extracted_by": {}
     },
     {
+      "key": "workable:toloka-ai:9144DB576C",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "9144DB576C",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/9144DB576C",
+      "location": "United States; Anchorage, United States; Fairbanks, United States; Juneau, United States; Wasilla, United States; Sitka, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:AE13C44AA8",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "AE13C44AA8",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/AE13C44AA8",
+      "location": "United States; Huntsville, United States; Birmingham, United States; Montgomery, United States; Mobile, United States; Tuscaloosa, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:05869E4DAE",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "05869E4DAE",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/05869E4DAE",
+      "location": "United States; Little Rock, United States; Fayetteville, United States; Fort Smith, United States; Springdale, United States; Jonesboro, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:78ECADB610",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "78ECADB610",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/78ECADB610",
+      "location": "United States; Phoenix, United States; Tucson, United States; Mesa, United States; Chandler, United States; Gilbert, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:8CC0C45AA5",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8CC0C45AA5",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/8CC0C45AA5",
+      "location": "United States; Denver, United States; Colorado Springs, United States; Aurora, United States; Fort Collins, United States; Lakewood, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:395E261E86",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "395E261E86",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/395E261E86",
+      "location": "United States; Bridgeport, United States; Stamford, United States; New Haven, United States; Hartford, United States; Waterbury, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:3F5C70E49E",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3F5C70E49E",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/3F5C70E49E",
+      "location": "United States; Washington, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:8B264EA083",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8B264EA083",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/8B264EA083",
+      "location": "United States; Jacksonville, United States; Miami, United States; Tampa, United States; Orlando, United States; St. Petersburg, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:AB41E725D7",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "AB41E725D7",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/AB41E725D7",
+      "location": "United States; Atlanta, United States; Columbus, United States; Augusta, United States; Macon, United States; Savannah, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:3ADD3F5008",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "3ADD3F5008",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/3ADD3F5008",
+      "location": "United States; Honolulu, United States; Hilo, United States; Kailua, United States; Kapolei, United States; Kahului, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:8D4AF6462E",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "8D4AF6462E",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/8D4AF6462E",
+      "location": "United States; Des Moines, United States; Cedar Rapids, United States; Davenport, United States; Sioux City, United States; Iowa City, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:311871AD70",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "311871AD70",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/311871AD70",
+      "location": "United States; Boise, United States; Meridian, United States; Nampa, United States; Idaho Falls, United States; Caldwell, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:417EF0A5BA",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "417EF0A5BA",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/417EF0A5BA",
+      "location": "United States; Indianapolis, United States; Fort Wayne, United States; Evansville, United States; South Bend, United States; Carmel, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:D79E7B2D10",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "D79E7B2D10",
+      "title": "Commercial Contracts Attorney (US): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/D79E7B2D10",
+      "location": "United States; Wichita, United States; Overland Park, United States; Kansas City, United States; Olathe, United States; Topeka, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "f9116df24b80",
+      "description_sha1": "bb22ffa0f51d426ffe4d475f374f723111dc336c",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 180.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $180 per hour, depending on your experience and track (Final QA reviewers at the top of the range)."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
       "key": "workable:toloka-ai:25F9CC086A",
       "source": "workable",
       "company": "Mindrift (Toloka)",
@@ -2368,6 +2830,72 @@
       "hours_per_week": null,
       "evidence": {},
       "extracted_by": {}
+    },
+    {
+      "key": "workable:toloka-ai:B9A09AB878",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "B9A09AB878",
+      "title": "Executive Communications, Sales & Marketing Expert: AI Evaluation",
+      "url": "https://apply.workable.com/j/B9A09AB878",
+      "location": "United States; Anchorage, United States; Fairbanks, United States; Juneau, United States; Wasilla, United States; Sitka, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "810fde400b79",
+      "description_sha1": "aa61002751530881ce62eec1fa8026dced5c0040",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 70.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $70 per hour, depending on your experience and track."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:0F5EF91CB7",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "0F5EF91CB7",
+      "title": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
+      "url": "https://apply.workable.com/j/0F5EF91CB7",
+      "location": "United States; Anchorage, United States; Fairbanks, United States; Juneau, United States; Wasilla, United States; Sitka, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "6f5abbf50808",
+      "description_sha1": "8934a974126472d3f101709c5a461f275df70d24",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 90.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $90 per hour, depending on your experience and track."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
+      }
     },
     {
       "key": "workable:toloka-ai:A5F8CD63D5",
@@ -4531,31 +5059,6 @@
       "title": "Health Insurance Card Images - Freelance AI Data Contributor",
       "url": "https://apply.workable.com/j/6E47A6C1B5",
       "location": "United States; Bridgeport, United States; Stamford, United States; New Haven, United States; Hartford, United States; Waterbury, United States",
-      "countries": [
-        "US"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Part-time",
-      "published": "2026-12-18",
-      "family_id": "962f82047327",
-      "description_sha1": "ef3128e049baa1b1e6e5f8c8f02563ffcb72b7ee",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
-      "key": "workable:toloka-ai:1622B4CF4F",
-      "source": "workable",
-      "company": "Mindrift (Toloka)",
-      "posting_id": "1622B4CF4F",
-      "title": "Health Insurance Card Images - Freelance AI Data Contributor",
-      "url": "https://apply.workable.com/j/1622B4CF4F",
-      "location": "United States",
       "countries": [
         "US"
       ],
@@ -10508,6 +11011,39 @@
       },
       "extracted_by": {
         "english_level": "rules"
+      }
+    },
+    {
+      "key": "workable:toloka-ai:CB71DEB27D",
+      "source": "workable",
+      "company": "Mindrift (Toloka)",
+      "posting_id": "CB71DEB27D",
+      "title": "Presentation Designer (Google Slides): AI Evaluation Expert",
+      "url": "https://apply.workable.com/j/CB71DEB27D",
+      "location": "United States; Anchorage, United States; Fairbanks, United States; Juneau, United States; Wasilla, United States; Sitka, United States",
+      "countries": [
+        "US"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "76ae57656ea0",
+      "description_sha1": "1891a177c0c59c65d110bb583175ef320c61ed86",
+      "min_years": null,
+      "english_level": "fluent",
+      "pay_usd_hour_max": 60.0,
+      "pay_usd_year_max": null,
+      "hours_per_week": "20",
+      "evidence": {
+        "english_level": "Fluent professional English.",
+        "hours_per_week": "Fully remote and flexible: work when it suits you, with 15-20+ hours a week through the end of January 2027 (more is welcome).",
+        "pay_usd_hour_max": "Earn up to $60 per hour, depending on your experience."
+      },
+      "extracted_by": {
+        "english_level": "rules",
+        "hours_per_week": "rules",
+        "pay_usd_hour_max": "rules"
       }
     },
     {
@@ -18278,35 +18814,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4742967005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4742967005",
-      "title": "Engagement Manager, Public Sector (Miami, FL)",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4742967005",
-      "location": "Miami, FL",
-      "countries": [
-        "US"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-10-12",
-      "family_id": "932be4fc88c9",
-      "description_sha1": "43dbde80527505eeabd8f2ada600ea44ebe0b966",
-      "min_years": 10,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {
-        "min_years": "10+ years of professional experience, often in a customer-facing technical program management role in industry or government"
-      },
-      "extracted_by": {
-        "min_years": "rules"
-      }
-    },
-    {
       "key": "greenhouse:scaleai:4733702005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -18761,22 +19268,22 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4747506005",
+      "key": "greenhouse:scaleai:4743438005",
       "source": "greenhouse",
       "company": "Scale AI",
-      "posting_id": "4747506005",
+      "posting_id": "4743438005",
       "title": "Frontier Agent Engineering Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
-      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743438005",
+      "location": "London, UK",
       "countries": [
-        "US"
+        "GB"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-10-27",
+      "published": "2026-10-16",
       "family_id": "262fca07ec23",
-      "description_sha1": "5c4c5a8d0721af80ee375cbdcc67c1121d44972a",
+      "description_sha1": "8da4967d01329df60c30080d7235c1c25de54e04",
       "min_years": 5,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -18819,22 +19326,22 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4743438005",
+      "key": "greenhouse:scaleai:4747506005",
       "source": "greenhouse",
       "company": "Scale AI",
-      "posting_id": "4743438005",
+      "posting_id": "4747506005",
       "title": "Frontier Agent Engineering Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743438005",
-      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
+      "location": "New York, NY",
       "countries": [
-        "GB"
+        "US"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-10-16",
+      "published": "2026-10-27",
       "family_id": "262fca07ec23",
-      "description_sha1": "8da4967d01329df60c30080d7235c1c25de54e04",
+      "description_sha1": "5c4c5a8d0721af80ee375cbdcc67c1121d44972a",
       "min_years": 5,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -19087,7 +19594,7 @@
       "employment_type": null,
       "published": "2026-11-09",
       "family_id": "659802dad670",
-      "description_sha1": "4aff74c44f2c0db4bac506089aaa414cc0d56e42",
+      "description_sha1": "70f9e080f820b9071543ea0c2933bff8f06f6439",
       "min_years": 10,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -19768,35 +20275,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4759780005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4759780005",
-      "title": "Product Operations Lead",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4759780005",
-      "location": "San Francisco, CA; New York, NY",
-      "countries": [
-        "US"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-12-09",
-      "family_id": "737074ef9bae",
-      "description_sha1": "bf90835b0111be0dd0dc7f4101ff95eb868cfdb0",
-      "min_years": 6,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {
-        "min_years": "6+ years of experience in product operations, product management, operations efficiency, FinOps, business operations, or a closely related role at a high-growth tech company."
-      },
-      "extracted_by": {
-        "min_years": "rules"
-      }
-    },
-    {
       "key": "greenhouse:scaleai:4761121005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -20011,29 +20489,6 @@
       "extracted_by": {}
     },
     {
-      "key": "greenhouse:scaleai:4751149005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4751149005",
-      "title": "Senior Applied AI Engineer",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
-      "location": "Kuwait City, Kuwait",
-      "countries": [],
-      "remote": null,
-      "open_to_colombia": null,
-      "employment_type": null,
-      "published": "2026-11-10",
-      "family_id": "1e834e83225e",
-      "description_sha1": "f6a4ecdbe3f79d31dad7ce84bbecb70a19e02a32",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4751081005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -20050,6 +20505,29 @@
       "published": "2026-11-04",
       "family_id": "1e834e83225e",
       "description_sha1": "dd9673b63baa987e2d324e51bf7ddaf0ed484031",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4751149005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4751149005",
+      "title": "Senior Applied AI Engineer",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+      "location": "Kuwait City, Kuwait",
+      "countries": [],
+      "remote": null,
+      "open_to_colombia": null,
+      "employment_type": null,
+      "published": "2026-11-10",
+      "family_id": "1e834e83225e",
+      "description_sha1": "f6a4ecdbe3f79d31dad7ce84bbecb70a19e02a32",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -20478,31 +20956,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4729620005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4729620005",
-      "title": "Senior Product Design Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4729620005",
-      "location": "London, UK",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-03",
-      "family_id": "956946efd858",
-      "description_sha1": "0db62cdd8004d0d2cb62e4248347767e5d8d77f9",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4721008005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -20519,6 +20972,31 @@
       "published": "2026-08-06",
       "family_id": "956946efd858",
       "description_sha1": "0e8df71d968769e1075ffcb9d2feb25d269af60a",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4729620005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4729620005",
+      "title": "Senior Product Design Manager, Enterprise",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4729620005",
+      "location": "London, UK",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-03",
+      "family_id": "956946efd858",
+      "description_sha1": "0db62cdd8004d0d2cb62e4248347767e5d8d77f9",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -20852,31 +21330,6 @@
       "extracted_by": {}
     },
     {
-      "key": "greenhouse:scaleai:4730836005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4730836005",
-      "title": "Software Engineer - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "location": "San Francisco, CA",
-      "countries": [
-        "US"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-04",
-      "family_id": "7619d51d4ad0",
-      "description_sha1": "8a2a66cad2cd44238957f3d776a5711b92b8c135",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4730851005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -20893,6 +21346,31 @@
       "published": "2026-09-14",
       "family_id": "7619d51d4ad0",
       "description_sha1": "e898b15171b5234a02489d0a11df9e91a2e71637",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4730836005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4730836005",
+      "title": "Software Engineer - New Grad",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "location": "San Francisco, CA",
+      "countries": [
+        "US"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-04",
+      "family_id": "7619d51d4ad0",
+      "description_sha1": "8a2a66cad2cd44238957f3d776a5711b92b8c135",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -21089,31 +21567,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4735360005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4735360005",
-      "title": "Staff Product Designer, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735360005",
-      "location": "London, UK",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-24",
-      "family_id": "614cd584a7ff",
-      "description_sha1": "3bf412ef54c5bb7860e8baa07d668d58204da5c8",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4718917005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -21130,6 +21583,31 @@
       "published": "2026-07-29",
       "family_id": "614cd584a7ff",
       "description_sha1": "50666aa91f484519ae6cac089a6ebd1b63e77439",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4735360005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4735360005",
+      "title": "Staff Product Designer, Enterprise",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735360005",
+      "location": "London, UK",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-24",
+      "family_id": "614cd584a7ff",
+      "description_sha1": "3bf412ef54c5bb7860e8baa07d668d58204da5c8",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -22196,22 +22674,22 @@
       }
     },
     {
-      "key": "greenhouse:turing:6301629004",
+      "key": "greenhouse:turing:6192725004",
       "source": "greenhouse",
       "company": "Turing",
-      "posting_id": "6301629004",
+      "posting_id": "6192725004",
       "title": "Forward Deployed Engineer",
-      "url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
-      "location": "Gurugram, Haryana, India",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+      "location": "Bengaluru, Karnataka, India",
       "countries": [
         "IN"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-12-18",
+      "published": "2026-09-24",
       "family_id": "972b0cd59fa8",
-      "description_sha1": "3281f1b83d05d859eadd7c6f7473f86b0ef7ff6e",
+      "description_sha1": "62ae3034ddc8a35c72383c6ca27570889cf949bf",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -22246,22 +22724,22 @@
       "extracted_by": {}
     },
     {
-      "key": "greenhouse:turing:6192725004",
+      "key": "greenhouse:turing:6301629004",
       "source": "greenhouse",
       "company": "Turing",
-      "posting_id": "6192725004",
+      "posting_id": "6301629004",
       "title": "Forward Deployed Engineer",
-      "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
+      "location": "Gurugram, Haryana, India",
       "countries": [
         "IN"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-09-24",
+      "published": "2026-12-18",
       "family_id": "972b0cd59fa8",
-      "description_sha1": "62ae3034ddc8a35c72383c6ca27570889cf949bf",
+      "description_sha1": "3281f1b83d05d859eadd7c6f7473f86b0ef7ff6e",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -22563,6 +23041,31 @@
       }
     },
     {
+      "key": "greenhouse:turing:6301875004",
+      "source": "greenhouse",
+      "company": "Turing",
+      "posting_id": "6301875004",
+      "title": "Staff Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6301875004",
+      "location": "Mumbai, Maharashtra, India",
+      "countries": [
+        "IN"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "b3147d57b954",
+      "description_sha1": "9e6325ad74f3ae28e7810f37c3fa4929c8406167",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
       "key": "greenhouse:turing:6299525004",
       "source": "greenhouse",
       "company": "Turing",
@@ -22733,6 +23236,31 @@
       "extracted_by": {}
     },
     {
+      "key": "greenhouse:turing:6301692004",
+      "source": "greenhouse",
+      "company": "Turing",
+      "posting_id": "6301692004",
+      "title": "Technical Delivery Manager",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6301692004",
+      "location": "Mumbai, Maharashtra, India",
+      "countries": [
+        "IN"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-12-21",
+      "family_id": "c47a3ae436a5",
+      "description_sha1": "a7cc08cbe61aa9f20af8082c1a169f2ff6a49141",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
       "key": "greenhouse:turing:6240371004",
       "source": "greenhouse",
       "company": "Turing",
@@ -22777,7 +23305,7 @@
       "employment_type": null,
       "published": "2026-12-16",
       "family_id": "dc781e03d8d9",
-      "description_sha1": "4e830a014c52c72d1034d47741526d276f2d993f",
+      "description_sha1": "2a106ccada7ef553f0cabdfb7f3b914a48d0ea3a",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -23806,6 +24334,31 @@
       "published": "2026-10-21",
       "family_id": "79dc59368bc3",
       "description_sha1": "2b776d56d2ffe90419dd63d9860625ce2a79d654",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "lever:rws:a51371f8-d64b-488c-866f-06805815dc20",
+      "source": "lever",
+      "company": "RWS (TrainAI)",
+      "posting_id": "a51371f8-d64b-488c-866f-06805815dc20",
+      "title": "AI Conversation Recording Contributor - Catalan",
+      "url": "https://jobs.lever.co/rws/a51371f8-d64b-488c-866f-06805815dc20",
+      "location": "Andorra la Vella; Escaldes-Engordany; Encamp; Sant Julià de Lòria; La Massana; Ordino; Canillo",
+      "countries": [
+        "AD"
+      ],
+      "remote": true,
+      "open_to_colombia": false,
+      "employment_type": "Temporary/Contract",
+      "published": "2026-12-21",
+      "family_id": "79dc59368bc3",
+      "description_sha1": "abb14b0aa84fc7633fa0547a4da64bba3a7d1b8d",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -25821,35 +26374,6 @@
       "published": "2026-09-03",
       "family_id": "3e660547c8ae",
       "description_sha1": "6ce5c4e9e87aff1242da5786c6926ada6b629500",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": "10",
-      "evidence": {
-        "hours_per_week": "Work Schedule: Part-time - 10+ hours per week."
-      },
-      "extracted_by": {
-        "hours_per_week": "rules"
-      }
-    },
-    {
-      "key": "lever:rws:7912fb0c-2a12-4e3e-9150-c47096ae5fa0",
-      "source": "lever",
-      "company": "RWS (TrainAI)",
-      "posting_id": "7912fb0c-2a12-4e3e-9150-c47096ae5fa0",
-      "title": "Generative Audio Evaluation - Polish (Poland)",
-      "url": "https://jobs.lever.co/rws/7912fb0c-2a12-4e3e-9150-c47096ae5fa0",
-      "location": "Warsaw",
-      "countries": [
-        "PL"
-      ],
-      "remote": true,
-      "open_to_colombia": false,
-      "employment_type": "Temporary/Contract",
-      "published": "2026-09-03",
-      "family_id": "354363cd9557",
-      "description_sha1": "e04ef7067fc7b71f3339dffe0b7acc752b432fa5",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,

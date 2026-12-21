@@ -2,6 +2,30 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-21 · 1043 postings · +20 new · -4 closed · ~2 changed
+
+**New**
+
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 14 (US)
+- Turing · Technical Delivery Manager · 1 (IN)
+- Turing · Staff Backend Engineer · 1 (IN)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Catalan · 1 (AD)
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 1 (US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 1 (US)
+
+**Closed**
+
+- Scale AI · Engagement Manager, Public Sector (Miami, FL) · 1 (US)
+- Scale AI · Product Operations Lead · 1 (US)
+- RWS (TrainAI) · Generative Audio Evaluation - Polish (Poland) · 1 (PL)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 1 (US)
+
+**Changed**
+
+- Invisible Technologies · Account Lead, Private Equity · 1 (GB)
+- Scale AI · Head of AI Policy · 1 (US)
+
 ## 2026-12-20 · 1027 postings · +134 new · -112 closed · ~2 changed
 
 **New**
