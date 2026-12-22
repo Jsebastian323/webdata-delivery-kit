@@ -2,6 +2,42 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-22 · 1202 postings · +161 new · -2 closed · ~154 changed
+
+**New**
+
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 41 (CA, US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 41 (CA, US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 40 (CA, US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 28 (CA, US)
+- Mindrift (Toloka) · Get Paid to Record Everyday Activities | English or Spanish · 5 (BD, ET, KE, NG, PK)
+- Mindrift (Toloka) · POV Video Recording at Home - Flexible Hours · 5 (BD, ET, KE, NG, PK)
+- Turing · Engineering Lead · 1 (IN)
+
+**Closed**
+
+- RWS (TrainAI) · Search Engine Evaluator - Marathi (India) · 1 (IN)
+- RWS (TrainAI) · Search Engine Evaluator - Telugu (India) · 1 (IN)
+
+**Changed**
+
+- Scale AI · Frontier Agent Engineering Manager, Enterprise · 3 (GB, US)
+- Scale AI · Staff Product Designer, Global Public Sector · 2 (AE, GB, QA)
+- Scale AI · Product Manager of AI Applications, Global Public Sector · 2 (AE, QA, SA)
+- Scale AI · Staff Product Designer, Enterprise · 2 (GB, US)
+- Scale AI · Senior Product Design Manager, Enterprise · 2 (GB, US)
+- Scale AI · Software Engineer - New Grad · 2 (QA, US)
+- Scale AI · Senior Applied AI Engineer · 2 (GB)
+- Scale AI · Strategic Projects Lead, Generative AI · 1 (US)
+- Scale AI · Software Engineer, Frontier AI Infrastructure · 1 (US)
+- Scale AI · Forward Deployed Software Engineer, Public Sector · 1 (US)
+- Scale AI · Senior / Staff Machine Learning Research Scientist, Agents · 1 (US)
+- Scale AI · Software Engineer, Enterprise AI · 1 (US)
+- Scale AI · Machine Learning Research Scientist, Post-Training · 1 (US)
+- Scale AI · Solutions Architect, Enterprise · 1 (US)
+- Scale AI · Legal Fellow - Human Frontier Collective · 1 (CA, GB, US)
+- ... and 131 more families
+
 ## 2026-12-21 · 1043 postings · +20 new · -4 closed · ~2 changed
 
 **New**
