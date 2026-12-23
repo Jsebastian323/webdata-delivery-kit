@@ -2,6 +2,62 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-23 · 1240 postings · +135 new · -97 closed · ~136 changed
+
+**New**
+
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 42 (CA, US)
+- Scale AI · Head of Mission Success · 1 (US)
+- Turing · Product Owner, Client Data & Analytics · 1 (US)
+- Hugging Face · Trust & Safety Legal Operations Specialist - EMEA Remote · 1 (FR)
+- Hugging Face · Trust & Safety Legal Operations Specialist - US Remote · 1 (US)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Swiss German Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Finnish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Student Gig - Korean Speakers, Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Swedish Speakers, Manhattan · 1 (US)
+- Mindrift (Toloka) · Temporary Gig - Austrian German Research Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Dutch Speakers from Belgium - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Flemish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Native Swedish Speakers from Sweden - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Japanese Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Student Gig - Swiss German Speakers, Paid Study in NYC · 1 (US)
+- ... and 79 more families
+
+**Closed**
+
+- RWS (TrainAI) · Brazilian Portuguese - Arts Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Food, Drink & Culinary Culture Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Internet Culture Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Literature & Linguistics Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - TV, Film, Animation & Cartoons Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Animals & Pets Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Religion & Philosophy Subject Matter Expert (SME) · 1 (BR)
+- RWS (TrainAI) · Brazilian Portuguese - Law & Ethics Subject Matter Expert (SME) · 1 (BR)
+- Mindrift (Toloka) · Paid Study for International Students - Native German Speakers from Austria · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers from Saudi Arabia - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Polish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Earn up to $1,600 - 3-Day Flemish Language Study in NYC · 1 (US)
+- Mindrift (Toloka) · Italian Speakers from Switzerland - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Swedish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Japanese Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- ... and 82 more families
+
+**Changed**
+
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 42 (CA, US)
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 42 (CA, US)
+- Scale AI · Solutions Architect, Enterprise · 1 (US)
+- Scale AI · Staff Security Engineer, Product Security · 1 (US)
+- Scale AI · Staff Solutions Architect, Enterprise · 1 (US)
+- Scale AI · Engagement Manager (Homeland Layered Defense), Public Sector · 1 (US)
+- Turing · Senior Backend Engineer · 1 (IN)
+- Hugging Face · Open-Source Machine Learning Engineer - US Remote · 1 (US)
+- Hugging Face · Open-Source Machine Learning Engineer - EMEA Remote · 1 (FR)
+- Hugging Face · Senior Open-Source Python Engineer, ML Developer Tools - EMEA Remote · 1 (FR)
+- Hugging Face · Senior Open-Source Python Engineer, ML Developer Tools - US Remote · 1 (US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 1 (US)
+
 ## 2026-12-22 · 1202 postings · +161 new · -2 closed · ~154 changed
 
 **New**
