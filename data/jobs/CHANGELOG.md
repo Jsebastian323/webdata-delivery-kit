@@ -2,6 +2,42 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-24 · 1237 postings · +127 new · -130 closed · ~40 changed
+
+**New**
+
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- RWS (TrainAI) · Voice Recording Specialists - Taiwanese Mandarin · 1 (CN)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 1 (US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Finance & Accounting Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Strategy & Management Consulting Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): Freelance AI Project · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 23 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Scale AI · Support Systems Specialist (Zendesk, Routing & Analytics) · 1 (IN)
+- Scale AI · IT Systems Engineer · 1 (US)
+- Scale AI · Senior Infrastructure Software Engineer, Apps Platform · 1 (GB)
+- Scale AI · Enterprise Account Based Marketing Lead · 1 (US)
+- Scale AI · Infrastructure Software Engineer, Apps Platform · 1 (GB)
+- Scale AI · Account Executive, Air Force · 1 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 1 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 1 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 1 (US)
+
+**Changed**
+
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 40 (CA, US)
+
 ## 2026-12-23 · 1240 postings · +135 new · -97 closed · ~136 changed
 
 **New**
