@@ -2,6 +2,50 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-25 · 1207 postings · +266 new · -296 closed · ~131 changed
+
+**New**
+
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 36 (US)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Indonesian · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Portuguese · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Vietnamese · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - French · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Saudi Arabic · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Spanish · 1 (CN)
+- RWS (TrainAI) · Multilingual AI Data Annotator & Evaluator - Malay · 1 (CN)
+- ... and 5 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 40 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 40 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 40 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 40 (US)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+
+**Changed**
+
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 42 (CA, US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Finance & Accounting Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Strategy & Management Consulting Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): Freelance AI Project · 1 (US)
+
 ## 2026-12-24 · 1237 postings · +127 new · -130 closed · ~40 changed
 
 **New**
