@@ -2,6 +2,51 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-26 · 1253 postings · +84 new · -38 closed · ~82 changed
+
+**New**
+
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 5 (US)
+- Mindrift (Toloka) · One-Day Paid Research Study - $200, Mid-City LA · 1 (US)
+- Mindrift (Toloka) · Paid Study for Hands-On People - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Weekend Paid Study Opportunity - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Flexible Paid Study - Mornings, Evenings or Weekends, $200, LA · 1 (US)
+- Mindrift (Toloka) · $200/Day: In-Person Study in Los Angeles · 1 (US)
+- Mindrift (Toloka) · Everyday Tasks Research Study - Paid, Los Angeles · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Armenian Speakers · 1 (US)
+- Mindrift (Toloka) · Weekend Paid Study in LA - Up to $200 per Session · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Arabic Speakers · 1 (US)
+- Mindrift (Toloka) · Paid Video Recording Study - Everyday Tasks, $200, LA · 1 (US)
+- Mindrift (Toloka) · $110 Paid Group Conversation Study in Santa Clara · 1 (US)
+- Mindrift (Toloka) · Half-Day Paid Study Available - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Get Paid for Everyday Tasks - In-Person Research Study, LA · 1 (US)
+- ... and 25 more families
+
+**Closed**
+
+- Mindrift (Toloka) · $110 One-Time Paid Study - No Experience Needed (Santa Clara) · 1 (US)
+- Mindrift (Toloka) · $200 for One Day - In-Person Household Tasks Study, LA · 1 (US)
+- Mindrift (Toloka) · Household Tasks Study Participant - $200 per Session, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Paid Study in San Marino, CA - $200 per Session · 1 (US)
+- Mindrift (Toloka) · Paid Video Recording Study - Everyday Tasks, $200, LA · 1 (US)
+- Mindrift (Toloka) · Paid Study with Wearable Camera - Household Tasks, LA · 1 (US)
+- Mindrift (Toloka) · Freelance Research Participant - Home & DIY Tasks, LA · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Armenian Speakers · 1 (US)
+- Mindrift (Toloka) · Flexible One-Day Paid Study - San Marino, CA · 1 (US)
+- Mindrift (Toloka) · Paid Study for Hands-On People - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Flexible Paid Study - Mornings, Evenings or Weekends, $200, LA · 1 (US)
+- Mindrift (Toloka) · Paid DIY & Home Improvement Study - Los Angeles · 1 (US)
+- Mindrift (Toloka) · One-Day Paid Research Study - $200, Mid-City LA · 1 (US)
+- Mindrift (Toloka) · Paid Home Tasks Study - In-Person, Los Angeles · 1 (US)
+- Mindrift (Toloka) · Everyday Household Tasks Study (Los Angeles) · 1 (US)
+- ... and 23 more families
+
+**Changed**
+
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 41 (CA, US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 41 (CA, US)
+
 ## 2026-12-25 · 1207 postings · +266 new · -296 closed · ~131 changed
 
 **New**
