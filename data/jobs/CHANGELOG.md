@@ -2,6 +2,53 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-27 · 1184 postings · +117 new · -186 closed · ~4 changed
+
+**New**
+
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 9 (CA, US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 3 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 3 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 3 (US)
+- Mindrift (Toloka) · Take Part in a Paid 90-Minute In-Person Study · 2 (US)
+- Mindrift (Toloka) · Quick and Simple: Paid 90-Minute Conversation Study · 2 (US)
+- Mindrift (Toloka) · Paid Research Study: $110 for a 90-Minute In-Person Session · 2 (US)
+- Mindrift (Toloka) · One-Time Paid Research Session in Santa Clara Valley · 2 (US)
+- Mindrift (Toloka) · Take Part in a Paid In-Person Research Study: One Session · 2 (US)
+- Mindrift (Toloka) · One Session, $110: Join Our In-Person Research Study · 2 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Get Paid for Your Time · 2 (US)
+- ... and 50 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 42 (CA, US)
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 3 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 3 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 3 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 3 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 3 (US)
+- Mindrift (Toloka) · Your Voice Matters: Paid 90-Minute Research Session · 2 (US)
+- Mindrift (Toloka) · 90 Minutes of Conversation: Paid Research Study · 2 (US)
+- Mindrift (Toloka) · Easy $110: Take Part in a 90-Minute In-Person Study · 2 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Walk Away With $110 · 2 (US)
+- Mindrift (Toloka) · Earn $110 in 90 Minutes: In-Person Research Study, South Bay · 2 (US)
+- Mindrift (Toloka) · Talk About Everyday Topics, Earn $110 in 90 Minutes · 2 (US)
+- ... and 46 more families
+
+**Changed**
+
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 1 (US)
+- Mindrift (Toloka) · Strategy & Management Consulting Expert: Freelance AI Project · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): Freelance AI Project · 1 (US)
+
 ## 2026-12-26 · 1253 postings · +84 new · -38 closed · ~82 changed
 
 **New**
