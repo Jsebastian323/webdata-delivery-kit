@@ -2,6 +2,56 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-28 · 1254 postings · +281 new · -211 closed · ~8 changed
+
+**New**
+
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 42 (CA, US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 36 (CA, US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 29 (US)
+- Mindrift (Toloka) · Google Slides Presentation Designer for AI Projects · 6 (US)
+- Mindrift (Toloka) · US Commercial Contracts Attorney for AI Projects · 4 (US)
+- Scale AI · Head of Commercial Operations · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Italian Speakers - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Student Gig - Native Dutch Speakers, Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Danish Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Paid Research Study for Portuguese Speakers from Portugal - Midtown Manhattan · 1 (US)
+- Mindrift (Toloka) · Flexible Gig for Swedish Speakers - 3-Day Paid Study, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Flemish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Native Dutch Speakers from the Netherlands - Paid 3-Day Study in NYC · 1 (US)
+- ... and 72 more families
+
+**Closed**
+
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 42 (CA, US)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 42 (CA, US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 42 (CA, US)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Lao (Laos) · 1 (LA)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Assamese · 1 (IN)
+- Mindrift (Toloka) · Paid Study for Retirees and Native Swiss German Speakers - NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Finnish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Student Gig - Korean Speakers, Paid Study in NYC · 1 (US)
+- Mindrift (Toloka) · Short-Term Paid Study - Native Swedish Speakers, Manhattan · 1 (US)
+- Mindrift (Toloka) · Temporary Gig - Austrian German Research Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Dutch Speakers from Belgium - Paid Study Participant, NYC · 1 (US)
+- Mindrift (Toloka) · Bilingual Flemish-English Participant - Paid UX Study, New York · 1 (US)
+- Mindrift (Toloka) · Native Swedish Speakers from Sweden - Paid 3-Day Study in NYC ($1,200-1,600) · 1 (US)
+- Mindrift (Toloka) · Japanese Speaker Study Participant - NYC, $1,200-1,600 · 1 (US)
+- Mindrift (Toloka) · Student Gig - Swiss German Speakers, Paid Study in NYC · 1 (US)
+- ... and 73 more families
+
+**Changed**
+
+- Mindrift (Toloka) · US Commercial Contracts Attorney for AI Projects · 2 (US)
+- Scale AI · Strategic Projects Lead, Generative AI · 1 (US)
+- Scale AI · Strategic Projects Lead, Superintelligence · 1 (US)
+- Scale AI · Strategic Projects Lead, Legal Superintelligence · 1 (US)
+- Scale AI · Strategic Projects Lead, Finance Superintelligence · 1 (US)
+- Scale AI · Strategic Projects Lead, Scientific Superintelligence · 1 (US)
+- Scale AI · Strategic Projects Lead, Engineering / Design / Architecture Superintelligence · 1 (US)
+
 ## 2026-12-27 · 1184 postings · +117 new · -186 closed · ~4 changed
 
 **New**
