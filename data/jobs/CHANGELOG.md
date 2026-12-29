@@ -2,6 +2,40 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-29 · 1227 postings · +194 new · -221 closed · ~2 changed
+
+**New**
+
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 42 (AG, AL, AM, AR, BA, BB, BD, BG, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 42 (AG, AL, AM, AR, BA, BB, BD, BG, ...)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 38 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 5 (CA, DE, IE, NL, PL)
+- Mindrift (Toloka) · Executive Communications, Sales & Marketing Expert: AI Evaluation · 5 (CA, DE, IE, NL, PL)
+- Mindrift (Toloka) · AI Evaluation Expert: Strategy & Management Consulting · 5 (CA, DE, IE, NL, PL)
+- Mindrift (Toloka) · Health Insurance Card Photos - Freelance AI Project · 1 (US)
+
+**Closed**
+
+- Mindrift (Toloka) · Record First-Person Videos of Everyday Tasks · 37 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV videos at home, flexible schedule · 37 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 37 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Remote POV video recording, choose your own hours · 37 (AG, AL, AM, AR, BA, BB, BG, BO, ...)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): AI Evaluation Expert · 36 (CA, US)
+- Mindrift (Toloka) · Graba videos POV desde casa - Freelance remoto · 18 (AR, BO, CL, CO, CR, DO, EC, ES, ...)
+- Mindrift (Toloka) · Google Slides Presentation Designer for AI Projects · 6 (US)
+- Mindrift (Toloka) · Get Paid to Record Everyday Activities | English or Spanish · 5 (BD, ET, KE, NG, PK)
+- Mindrift (Toloka) · POV Video Recording at Home - Flexible Hours · 5 (BD, ET, KE, NG, PK)
+- Mindrift (Toloka) · $110 for one 90-min conversation session (South Bay) · 1 (US)
+- Mindrift (Toloka) · Multilingual Research Participant · 1 (US)
+- Mindrift (Toloka) · Presentation Designer (Google Slides): Freelance AI Project · 1 (US)
+
+**Changed**
+
+- Scale AI · Data Acquisition Lead, Frontier Environments · 1 (US)
+- Scale AI · Senior Data Analyst, Public Sector · 1 (US)
+
 ## 2026-12-28 · 1254 postings · +281 new · -211 closed · ~8 changed
 
 **New**
