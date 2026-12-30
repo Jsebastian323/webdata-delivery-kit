@@ -2,6 +2,51 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-30 · 1208 postings · +99 new · -118 closed · ~2 changed
+
+**New**
+
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Scale AI · Global Procurement Analyst · 1 (MX)
+- RWS (TrainAI) · AI Data Specialist - Estonian · 1 (EE)
+- RWS (TrainAI) · AI Data Specialist - Bulgarian · 1 (BG)
+- RWS (TrainAI) · AI Data Specialist - Punjabi · 1 (AE, GB, IN)
+- RWS (TrainAI) · AI Data Specialist - Maltese · 1 (DE, GB, MT, US)
+- RWS (TrainAI) · AI Data Specialist - Romanian · 1 (CA, DE, ES, FR, GB, RO, US)
+- RWS (TrainAI) · AI Data Specialist - Pashto · 1 (AE, CA, GB, NL, US)
+- RWS (TrainAI) · AI Data Specialist - Slovak · 1 (SK)
+- RWS (TrainAI) · Generative Audio Evaluation - Hongkong Accent English · 1 (CN)
+- Mindrift (Toloka) · Korean Speakers in NYC: Paid 3-Day Research Study · 1 (US)
+- Mindrift (Toloka) · Swiss German or Swiss Italian Speakers in NYC: Paid 3-Day Research Study · 1 (US)
+- ... and 2 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Medical Lab Report Holder - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Adult with Own Lab Test Results - Freelance AI Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Test Results - Freelance Document Data Contributor · 22 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- Mindrift (Toloka) · Health Lab Report Documents - Freelance AI Data Contributor · 20 (AE, BR, CA, CH, DE, ES, GB, ID, ...)
+- RWS (TrainAI) · AI Data Specialist - Swedish · 2 (SE)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Catalan · 2 (AD, ES)
+- Turing · Associate Research Partner, Frontier AI · 1 (US)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Kyrgyz · 1 (UZ)
+- RWS (TrainAI) · AI Conversation Recording Contributor - Slovenian (Slovenia) · 1 (SI)
+- RWS (TrainAI) · AI Conversation Specialist - (Najran) Saudi Arabic · 1 (SA)
+- RWS (TrainAI) · AI Linguistic Evaluator - Telugu · 1 (US)
+- RWS (TrainAI) · AI Data Specialist - Chinese · 1 (MY)
+- RWS (TrainAI) · AI Language Evaluators - Malay (Indonesia) · 1 (ID)
+- RWS (TrainAI) · AI Data Specialist - Telugu · 1 (IN)
+- RWS (TrainAI) · AI Language Evaluators - Tamil (India) · 1 (IN)
+- ... and 19 more families
+
+**Changed**
+
+- Mindrift (Toloka) · Dutch Speakers in NYC: Paid 3-Day Research Study · 1 (US)
+- Mindrift (Toloka) · Arabic Speakers in NYC: Paid 3-Day Research Study · 1 (US)
+
 ## 2026-12-29 · 1227 postings · +194 new · -221 closed · ~2 changed
 
 **New**
