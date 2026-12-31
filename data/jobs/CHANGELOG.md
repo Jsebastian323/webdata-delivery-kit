@@ -2,6 +2,46 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2026-12-31 · 1206 postings · +244 new · -246 closed · ~0 changed
+
+**New**
+
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 36 (CA, US)
+- Mindrift (Toloka) · One-Time Paid Research Session in Santa Clara Valley · 1 (US)
+- Mindrift (Toloka) · Talk About Everyday Topics, Earn $110 in 90 Minutes · 1 (US)
+- Mindrift (Toloka) · Get Paid to Share Your Opinion: One 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · Easy $110: Take Part in a 90-Minute In-Person Study · 1 (US)
+- Mindrift (Toloka) · Small-Group Conversation Study: $110 for One Visit · 1 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 1 (US)
+- Mindrift (Toloka) · Your Voice Matters: Paid 90-Minute Research Session · 1 (US)
+- Mindrift (Toloka) · Spend 90 Minutes With Us, Get Paid for Your Time · 1 (US)
+- Mindrift (Toloka) · In-Person Research Session in Santa Clara · 1 (US)
+- Mindrift (Toloka) · $110 One-Time Paid Study - No Experience Needed (Santa Clara) · 1 (US)
+- ... and 34 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Health Insurance Card Holder - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · US Adult with Health Insurance - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Health Insurance Card Images - Freelance AI Data Contributor · 41 (US)
+- Mindrift (Toloka) · Insured US Adult - Freelance Document Data Contributor · 41 (US)
+- Mindrift (Toloka) · Commercial Contracts Attorney (US): AI Evaluation Expert · 36 (CA, US)
+- Mindrift (Toloka) · Take Part in a Paid 90-Minute In-Person Study · 1 (US)
+- Mindrift (Toloka) · Quick and Simple: Paid 90-Minute Conversation Study · 1 (US)
+- Mindrift (Toloka) · Paid Research Study: $110 for a 90-Minute In-Person Session · 1 (US)
+- Mindrift (Toloka) · One-Time Paid Research Session in Santa Clara Valley · 1 (US)
+- Mindrift (Toloka) · Take Part in a Paid In-Person Research Study: One Session · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Armenian Speakers · 1 (US)
+- Mindrift (Toloka) · $110 for 90 Minutes: Paid Study - Arabic Speakers · 1 (US)
+- Mindrift (Toloka) · In-Person Research Session in Santa Clara · 1 (US)
+- Mindrift (Toloka) · Record POV Videos with Your Phone · 1 (KE)
+- Mindrift (Toloka) · Quick and Simple: $110 for a 90-Minute Conversation Study · 1 (US)
+- ... and 36 more families
+
 ## 2026-12-30 · 1208 postings · +99 new · -118 closed · ~2 changed
 
 **New**
