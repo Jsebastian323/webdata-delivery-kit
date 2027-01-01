@@ -2,6 +2,46 @@
 
 One entry per scheduled run: postings that appeared, closed or changed.
 
+## 2027-01-01 · 1206 postings · +133 new · -133 closed · ~0 changed
+
+**New**
+
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 45 (CA, DE, IE, NL, PL, US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 2 (US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 2 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 2 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 2 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 2 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 2 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 2 (US)
+- Turing · Principal AI Engineer · 1 (US)
+- Turing · Staff Forward Deployed Engineer · 1 (US)
+- Mindrift (Toloka) · 90 Minutes of Conversation: Paid Research Study · 1 (US)
+- Mindrift (Toloka) · $100 Half-Day Paid Study - Home & DIY Tasks, Los Angeles · 1 (US)
+- Mindrift (Toloka) · $110 Paid Group Conversation Study in Santa Clara · 1 (US)
+- Mindrift (Toloka) · Half-Day or Full-Day Paid Study - $100-$200, Los Angeles · 1 (US)
+- Mindrift (Toloka) · In-Person Paid Study - Everyday Home Tasks, Mid-City LA · 1 (US)
+- ... and 67 more families
+
+**Closed**
+
+- Mindrift (Toloka) · Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation · 45 (CA, DE, IE, NL, PL, US)
+- Mindrift (Toloka) · $110 for One Visit: Paid Research Study, No Preparation Needed · 2 (US)
+- Mindrift (Toloka) · Paid Research Study: One 90-Minute In-Person Session · 2 (US)
+- Mindrift (Toloka) · Paid Conversation Study: $110 for a Single 90-Minute Session · 2 (US)
+- Mindrift (Toloka) · Daytime Paid Research Session - $110, Santa Clara · 2 (US)
+- Mindrift (Toloka) · Get Paid $110 to Share Your Opinion: One 90-Minute In-Person Session · 2 (US)
+- Mindrift (Toloka) · Research Participants Needed: $110 for One 90-Minute Session · 2 (US)
+- Mindrift (Toloka) · Research Participants Wanted in South Bay: $110 · 2 (US)
+- Turing · Staff Forward Deployed Engineer · 1 (US)
+- Turing · Principal AI Engineer · 1 (US)
+- Mindrift (Toloka) · One-Day Paid Research Study - $200, Mid-City LA · 1 (US)
+- Mindrift (Toloka) · Paid Study for Hands-On People - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Weekend Paid Study Opportunity - Los Angeles · 1 (US)
+- Mindrift (Toloka) · Flexible Paid Study - Mornings, Evenings or Weekends, $200, LA · 1 (US)
+- Mindrift (Toloka) · $200/Day: In-Person Study in Los Angeles · 1 (US)
+- ... and 67 more families
+
 ## 2026-12-31 · 1206 postings · +244 new · -246 closed · ~0 changed
 
 **New**
