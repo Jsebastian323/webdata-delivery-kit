@@ -1,6 +1,6 @@
 # QA report: remote AI-data jobs tracker
 
-**READY** · 1206 rows delivered (1206 collected) · generated 2027-01-01T18:53:57+00:00
+**READY** · 1206 rows delivered (1206 collected) · generated 2027-01-02T17:26:33+00:00
 
 | Check | Result | Detail |
 |---|---|---|
@@ -40,7 +40,7 @@
 
 ## Fetch
 
-8 requests · 0 retries · 0 failures · status {200: 8} · 2.0 s · 3.9 req/s
+8 requests · 0 retries · 0 failures · status {200: 8} · 4.1 s · 2.0 req/s
 
 ## Notes
 
@@ -49,4 +49,4 @@
 - open to Colombia: yes 5, unclear 11, no 1190
 - rules found (per distinct description): min_years 121, english_level 37, pay_usd_hour_max 14, pay_usd_year_max 31, hours_per_week 100
 - LLM: off (no OPENROUTER_API_KEY or --no-llm)
-- since last snapshot: +133 new, -133 closed, ~0 changed
+- since last snapshot: +0 new, -0 closed, ~0 changed

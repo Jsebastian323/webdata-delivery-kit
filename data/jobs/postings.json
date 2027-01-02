@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:53:57+00:00",
+  "generated_at": "2027-01-02T17:26:33+00:00",
   "boards": [
     "workable:toloka-ai",
     "workable:huggingface",
@@ -25156,22 +25156,22 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4743438005",
+      "key": "greenhouse:scaleai:4747506005",
       "source": "greenhouse",
       "company": "Scale AI",
-      "posting_id": "4743438005",
+      "posting_id": "4747506005",
       "title": "Frontier Agent Engineering Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743438005",
-      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
+      "location": "New York, NY",
       "countries": [
-        "GB"
+        "US"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-10-16",
+      "published": "2026-10-27",
       "family_id": "262fca07ec23",
-      "description_sha1": "aad29931f9fade6310a5a165f0b3a80c9291d95a",
+      "description_sha1": "48373a613fd56fb44f57194eca4554fa88ed16b9",
       "min_years": 5,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -25214,22 +25214,22 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4747506005",
+      "key": "greenhouse:scaleai:4743438005",
       "source": "greenhouse",
       "company": "Scale AI",
-      "posting_id": "4747506005",
+      "posting_id": "4743438005",
       "title": "Frontier Agent Engineering Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
-      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743438005",
+      "location": "London, UK",
       "countries": [
-        "US"
+        "GB"
       ],
       "remote": null,
       "open_to_colombia": false,
       "employment_type": null,
-      "published": "2026-10-27",
+      "published": "2026-10-16",
       "family_id": "262fca07ec23",
-      "description_sha1": "48373a613fd56fb44f57194eca4554fa88ed16b9",
+      "description_sha1": "aad29931f9fade6310a5a165f0b3a80c9291d95a",
       "min_years": 5,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -26819,31 +26819,6 @@
       }
     },
     {
-      "key": "greenhouse:scaleai:4729620005",
-      "source": "greenhouse",
-      "company": "Scale AI",
-      "posting_id": "4729620005",
-      "title": "Senior Product Design Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4729620005",
-      "location": "London, UK",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-03",
-      "family_id": "956946efd858",
-      "description_sha1": "3f77e68c2edd0753d127b812b77da60cf8367b58",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:scaleai:4721008005",
       "source": "greenhouse",
       "company": "Scale AI",
@@ -26860,6 +26835,31 @@
       "published": "2026-08-06",
       "family_id": "956946efd858",
       "description_sha1": "ce0c593486daf6bbf9ed27c6ee8229baf63c70d1",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:scaleai:4729620005",
+      "source": "greenhouse",
+      "company": "Scale AI",
+      "posting_id": "4729620005",
+      "title": "Senior Product Design Manager, Enterprise",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4729620005",
+      "location": "London, UK",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-03",
+      "family_id": "956946efd858",
+      "description_sha1": "3f77e68c2edd0753d127b812b77da60cf8367b58",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -28682,31 +28682,6 @@
       }
     },
     {
-      "key": "greenhouse:turing:6192725004",
-      "source": "greenhouse",
-      "company": "Turing",
-      "posting_id": "6192725004",
-      "title": "Forward Deployed Engineer",
-      "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-      "location": "Bengaluru, Karnataka, India",
-      "countries": [
-        "IN"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-24",
-      "family_id": "972b0cd59fa8",
-      "description_sha1": "62ae3034ddc8a35c72383c6ca27570889cf949bf",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
-    },
-    {
       "key": "greenhouse:turing:6301666004",
       "source": "greenhouse",
       "company": "Turing",
@@ -28723,6 +28698,31 @@
       "published": "2026-12-18",
       "family_id": "972b0cd59fa8",
       "description_sha1": "43a7422c3668c635c3f013d16d12a534c8f70312",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:turing:6192725004",
+      "source": "greenhouse",
+      "company": "Turing",
+      "posting_id": "6192725004",
+      "title": "Forward Deployed Engineer",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+      "location": "Bengaluru, Karnataka, India",
+      "countries": [
+        "IN"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-24",
+      "family_id": "972b0cd59fa8",
+      "description_sha1": "62ae3034ddc8a35c72383c6ca27570889cf949bf",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -29679,6 +29679,35 @@
       }
     },
     {
+      "key": "greenhouse:invisibletech:4984239101",
+      "source": "greenhouse",
+      "company": "Invisible Technologies",
+      "posting_id": "4984239101",
+      "title": "Senior Software Engineer (Forward Deployed)",
+      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
+      "location": "London - Hybrid",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-23",
+      "family_id": "62f469fc2db1",
+      "description_sha1": "397e583e6ee8a73721696168e607c2fd46e96017",
+      "min_years": 6,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {
+        "min_years": "6+ years of software engineering experience, including significant time spent building data, ML, or backend systems"
+      },
+      "extracted_by": {
+        "min_years": "rules"
+      }
+    },
+    {
       "key": "greenhouse:invisibletech:4697590101",
       "source": "greenhouse",
       "company": "Invisible Technologies",
@@ -29710,35 +29739,6 @@
       }
     },
     {
-      "key": "greenhouse:invisibletech:4984239101",
-      "source": "greenhouse",
-      "company": "Invisible Technologies",
-      "posting_id": "4984239101",
-      "title": "Senior Software Engineer (Forward Deployed)",
-      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
-      "location": "London - Hybrid",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-23",
-      "family_id": "62f469fc2db1",
-      "description_sha1": "397e583e6ee8a73721696168e607c2fd46e96017",
-      "min_years": 6,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {
-        "min_years": "6+ years of software engineering experience, including significant time spent building data, ML, or backend systems"
-      },
-      "extracted_by": {
-        "min_years": "rules"
-      }
-    },
-    {
       "key": "greenhouse:invisibletech:4987597101",
       "source": "greenhouse",
       "company": "Invisible Technologies",
@@ -29756,6 +29756,31 @@
       "published": "2026-09-25",
       "family_id": "c13a74ebff70",
       "description_sha1": "e05d6f49bd97c9a80b9f0eca03ad62854638efc0",
+      "min_years": null,
+      "english_level": null,
+      "pay_usd_hour_max": null,
+      "pay_usd_year_max": null,
+      "hours_per_week": null,
+      "evidence": {},
+      "extracted_by": {}
+    },
+    {
+      "key": "greenhouse:invisibletech:4979550101",
+      "source": "greenhouse",
+      "company": "Invisible Technologies",
+      "posting_id": "4979550101",
+      "title": "Software Engineer (Forward Deployed)",
+      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
+      "location": "London - Hybrid",
+      "countries": [
+        "GB"
+      ],
+      "remote": null,
+      "open_to_colombia": false,
+      "employment_type": null,
+      "published": "2026-09-17",
+      "family_id": "ee57f8c54ce7",
+      "description_sha1": "372c70ef42eecb1e77b681b0d219360743871211",
       "min_years": null,
       "english_level": null,
       "pay_usd_hour_max": null,
@@ -29792,31 +29817,6 @@
       "extracted_by": {
         "pay_usd_year_max": "rules"
       }
-    },
-    {
-      "key": "greenhouse:invisibletech:4979550101",
-      "source": "greenhouse",
-      "company": "Invisible Technologies",
-      "posting_id": "4979550101",
-      "title": "Software Engineer (Forward Deployed)",
-      "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
-      "location": "London - Hybrid",
-      "countries": [
-        "GB"
-      ],
-      "remote": null,
-      "open_to_colombia": false,
-      "employment_type": null,
-      "published": "2026-09-17",
-      "family_id": "ee57f8c54ce7",
-      "description_sha1": "372c70ef42eecb1e77b681b0d219360743871211",
-      "min_years": null,
-      "english_level": null,
-      "pay_usd_hour_max": null,
-      "pay_usd_year_max": null,
-      "hours_per_week": null,
-      "evidence": {},
-      "extracted_by": {}
     },
     {
       "key": "greenhouse:invisibletech:5010247101",
